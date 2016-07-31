@@ -1,3 +1,10 @@
+# Version Differences
+
+**CreateSurfaceFromHostNative**  
+Copies the frame data into an intermediate buffer and lets AMF handle the copying to GPU memory. More crash resistant, higher CPU usage due to dual-copy instructions.
+
+**AllocSurface**  
+Directly copies the frame data to an allocated AMF Surface, reducing the CPU load. In case of crashing, this might cause more issues.
 
 # Static Properties
 
@@ -11,5 +18,6 @@ It is recommended to set this to Transcoding for Streaming.
 Sets up additional Encoding parameters for a specific quality. Speed is usually used for high-performance encoding (surveillance, desktop sharing, ...), Balanced for streaming and Quality for recording.
 
 ## Profile & Profile Level
-Defines which h264 Profile and level should be used for encoding. This defines some limits in quality.
+Defines which h264 Profile and level should be used for encoding, this defines some limits in quality. Scalable profiles are supported from 3rd Generation GCN.
+
 
