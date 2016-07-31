@@ -1,10 +1,10 @@
 # Version Differences
 
+**AllocSurface** (Recommened)  
+Directly copies the frame data to an allocated AMF Surface, reducing the CPU load. In case of crashing, this might cause more issues.
+
 **CreateSurfaceFromHostNative**  
 Copies the frame data into an intermediate buffer and lets AMF handle the copying to GPU memory. More crash resistant, higher CPU usage due to dual-copy instructions.
-
-**AllocSurface**  
-Directly copies the frame data to an allocated AMF Surface, reducing the CPU load. In case of crashing, this might cause more issues.
 
 # Static Properties
 
