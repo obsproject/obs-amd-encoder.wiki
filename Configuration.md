@@ -1,0 +1,1 @@
+Page dedicated to configurations
