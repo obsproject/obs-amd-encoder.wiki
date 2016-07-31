@@ -2,8 +2,8 @@ Have you spent thousand hours testing settings, making sure that they fit your n
 
 # Tested Setting
 
-| CPU | GPU | RAM | SSD/RAID | Configuration | Works for | By  | Result |
-| --- | --- | --- | -------- | ------------- | --------- | --- | ------ |
-| / | / | / | / | Template | / | / | / |
-| AMD-FX6100 | AMD R9 285 | 16GB DDR3 1333Mhz | HDD RAID | 1920x1080, 60fps, Usage Type: Transcoding, Quality Preset: Quality, Profile: High, Scan Type: Progressive, Rate Control Method: Constrained QP, Enable Filler Data: Yes, VBV Buffer Size: 8192, VBV Buffer Fullness: 1.00, Minimum QP: 31, Maximum QP: 41, I-Frame QP: 35, P-Frame QP: 35, B-Frame QP: 35, De-Blocking Filter: Enable, Keyframe Period: 300, Predict half Pixel motion: Yes, Predict quarter Pixel motion: Yes | Full HD Streaming, LQ Recording | Xaymar | Between 2800kbit/s and 3500kbit/s. [Video](https://youtu.be/FdMSXt5QaYQ?t=363) |
+| System | Configuration | By  | Result |
+| ------ | ------------- | --- | ------ |
+| CPU<br> GPU<br> RAM<br> DISK | Template | / | / | / |
+| AMD-FX6100<br> AMD R9 285<br> 16GB DDR3 1333Mhz<br> HDD RAID | 1920x1080, 60fps<br>Usage Type: Transcoding, Quality Preset: Quality<br> Profile: High, Scan Type: Progressive<br>Rate Control: Constrained QP, Filler Data: Enabled<br>VBV Buffer Size: 8192, VBV Buffer Fullness: 1.00<br>Minimum QP: 31, Maximum QP: 41<br>I-Frame QP: 35, P-Frame QP: 35, B-Frame QP: 35<br>De-Blocking Filter: Enable<br>Keyframe Period: 300<br>Predict Pixel motion: Half & Quarter | Xaymar | Streaming & Recording in decent Quality.<br>Between 2800kbit/s and 3500kbit/s.<br> [Video](https://youtu.be/FdMSXt5QaYQ?t=363) |
 
