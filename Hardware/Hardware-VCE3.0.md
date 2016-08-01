@@ -9,7 +9,7 @@ Found in the following devices:
 
 Is your GPU not listed? If you're on Version 1.1.3 or newer, submit an Issue with your GPU (and full vendor-specific name) and the lastest OBS log!
 
-## R9 285 (VCE 3.0)
+## R9 285 (3rd Generation GCN)
 
 ### AVC
 
