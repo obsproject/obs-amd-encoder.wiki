@@ -28,7 +28,7 @@ APUS: Steamroller-Kaveri (AX - 7xxx), Steamroller-Godavai (AX 7xxx), Jaguar-Kabi
 * 1280x720 30,60,90,120,144 fps
 * Supports: High-Quality Scaling
 
-GPUS: R9 285, R9 380, R9 380X, R9 Fury, R9 Nano, R9 Fury X, Radeon Pro Duo, R9 295X (only VCE upgraded), R9 M390X, R9 M395X, R9 M485X, FirePro W7100, FirePro S7100X, FirePro S7150, FirePro S7150 X2, R9 Fury, R9 Fury X, R9 Nano, Pro Duo, FirePro S9300, W7170M
+GPUS: [R9 285](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Hardware-R9-285), R9 380, R9 380X, R9 Fury, R9 Nano, R9 Fury X, Radeon Pro Duo, R9 295X (only VCE upgraded), R9 M390X, R9 M395X, R9 M485X, FirePro W7100, FirePro S7100X, FirePro S7150, FirePro S7150 X2, R9 Fury, R9 Fury X, R9 Nano, Pro Duo, FirePro S9300, W7170M
 
 ## GCN 1.3 / VCE 3.1
 
