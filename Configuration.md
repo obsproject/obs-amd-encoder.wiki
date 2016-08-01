@@ -1,3 +1,5 @@
+If you want to skip all this and just use a working discovered one, [click here](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Tested-Configurations).
+
 # Static Properties
 
 The following Properties can't be changed while encoding and will just be ignored if attempted.
