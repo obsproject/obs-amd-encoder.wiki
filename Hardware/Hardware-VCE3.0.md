@@ -29,7 +29,7 @@ Is your GPU not listed? If you're on Version 1.1.3 or newer, submit an Issue wit
 #### Output:
 
 * Width Range: 64 to 4096
-* Height Range: 64 to 4096
+* Height Range: 64 to 2160
 * Supports Interlaced: No
 * Vertical Buffer Alignement: 32
 * Surface Formats: NV12 (Native)
