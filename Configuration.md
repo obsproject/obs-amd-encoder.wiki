@@ -1,31 +1,49 @@
 If you want to skip all this and just use a working discovered one, [click here](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Tested-Configurations).
 
 # Static Properties
-
 The following Properties can't be changed while encoding and will just be ignored if attempted.
 
 ## Frame Size, Frame Rate
-Determines the Frame Size and Rate that should be attempted to encode at.
+Determines the Frame Size and Rate that should be attempted to encode at. Recommendations depend on your Hardware, if you aren't sure what to use make sure to open an Issue and ask or ask in one of the forums this plugin is (officially) in.
+
+## Type
+AMF currently supports Advanced Video Coding (AVC) and Scalable Video Coding (SVC). It is unknown on which GPUs SVC actually works or if it works at all.  
+Recommended: Advanced Video Coding
 
 ## Usage Type
 Completely sets up the Encoder for a specific type of usage, including output codec and headers.  
-Recommended Value: Transcoding
+Recommended: Transcoding
 
 ## Quality Preset
 Sets up additional Encoding parameters for a specific quality. Speed is usually used for high-performance encoding (surveillance, desktop sharing, ...), Balanced for streaming and Quality for recording.
-Recommended Value: Quality
+Recommended: Quality
 
 ## Profile & Profile Level
 Defines which h264 Profile and level should be used for encoding, this defines some limits in quality. Scalable profiles are supported from 3rd Generation GCN.
-Recommended Value: Default, Default
+Recommended: <From Preset & Usage>, <From Preset & Usage>
 
 ## Maximum LTR Frames
 Long-Term-Reference (LTR) Frames are used in Hierarchical B-Picture-Based Video Coding.  
-Recommended Value: -1/Default
+Recommended Value: -1
 
 ## Scan Type
 AMF VCE supports Progressive and Interlaced stream types. Many GPUs only support Progressive.  
-Recommended Value: Progressive
+Recommended: <From Preset & Usage>
 
 # Dynamic Properties
+These Properties can be changed during encoding and will not require restarting the stream or recording.
 
+## Rate Control Method
+Defines how AMF should attempt to limit the bitrate and quality of the encoded files. Recommendations depend on what you intend to do.  
+Recommended (High Quality -Recording): VBR (Latency Constrained), CBR or Constrained QP
+Recommended (Streaming): VBR (Peak Constrained), CBR or Constrained QP
+
+## Frame Skipping
+Weether or not to skip frames if the encoder can't keep up. AMF will dynamically set this to Enabled or Disabled if not modified.
+Recommended: <From Preset & Usage>
+
+## Filler Data
+Use unknown, seems to be ignored by anything but VBR (Peak Constrained). Supposedly used to fill up the bitstream up to Target Bitrate with void data.
+
+## Enforce HRD Compatability
+One of the more obscure options that seems to have no effect. Enforces Hypothetical Reference Decoder compatability.
