@@ -85,10 +85,19 @@ Sets the Peak Bitrate for peak constrained VBR
 ## Header Insertion Spacing
 
 ## Number of B-Pictures
+Known to cause issues, might be fixed in the next SDK.
+
+Recommended: 0
 
 ## De-Blocking Filter
+Applies a filter to the output stream that slightly increases quality.
+
+Recommended: Enabled
 
 ## B-Picture Reference
+Known to cause issues, might be fixed in the next SDK.
+
+Recommended: Disabled
 
 ## IDR Period
 
