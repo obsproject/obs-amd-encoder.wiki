@@ -17,6 +17,18 @@ Is your GPU not listed? If you're on Version 1.1.3 or newer, submit an Issue wit
 * Maximum Bitrate: 1000000000 bits (1000000 kbit, 1000 mbit, 1gbit)
 * Maximum Stream Count: 16
 
+#### H264 Capabilities:
+
+* B-Pictures Supported: Yes
+* Fixed Byte Slice Mode Supported: No
+* Can Output 3D: No
+* Max Num of Temporal Layers: 1
+* Max Supported Job Priority: Level 2
+* Num of Reference Frames: 1 - 16 (min, max)
+* Profiles: Baseline, Main, High
+* Levels: 1.0, 1.1, 1.2, 1.3, 2.0, 2.1, 2.2, 3.0, 3.1, 3.2, 4.0, 4.1, 4.2, 5.0, 5.1, 5.2
+* Rate Control Methods: Constrained QP, Constant Bitrate, Variable Bitrate (Peak), Variable Bitrate (Latency)
+
 #### Input:
 
 * Width Range: 64 to 4096
@@ -40,6 +52,18 @@ Is your GPU not listed? If you're on Version 1.1.3 or newer, submit an Issue wit
 * Hardware Accelerated
 * Maximum Bitrate: 1000000000 bits (1000000 kbit, 1000 mbit, 1gbit)
 * Maximum Stream Count: 16
+
+#### H264 Capabilities:
+
+* B-Pictures Supported: No
+* Fixed Byte Slice Mode Supported: No
+* Can Output 3D: No
+* Max Num of Temporal Layers: 3
+* Max Supported Job Priority: Level 2
+* Num of Reference Frames: 1 - 16 (min, max)
+* Profiles: Baseline, Main, High
+* Levels: 1.0, 1.1, 1.2, 1.3, 2.0, 2.1, 2.2, 3.0, 3.1, 3.2, 4.0, 4.1, 4.2, 5.0, 5.1
+* Rate Control Methods: Constrained QP, Constant Bitrate, Variable Bitrate (Peak), Variable Bitrate (Latency)
 
 #### Input:
 
