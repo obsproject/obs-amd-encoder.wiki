@@ -44,7 +44,14 @@ Weether or not to skip frames if the encoder can't keep up. AMF will dynamically
 Recommended: <From Preset & Usage>
 
 ## Filler Data
-Use unknown, seems to be ignored by anything but VBR (Peak Constrained). Supposedly used to fill up the bitstream up to Target Bitrate with void data.
+Use unknown, seems to be ignored by anything but VBR (Peak Constrained). Supposedly used to fill up the bitstream up to Target Bitrate with void data.  
+Described in AMF pipelineEncoder: "Enables filler data to handle decoder buffer overflow. Works only with CBR rate control mode"
 
 ## Enforce HRD Compatability
-One of the more obscure options that seems to have no effect. Enforces Hypothetical Reference Decoder compatability.
+One of the more obscure options that seems to have no effect. Enforces Hypothetical Reference Decoder compatability.  
+Described in AMF pipelineEncoder: "Disables/Enables constraints on QP variation within a picture to meet HRD requirements"
+
+## Intra-Refresh MBs Number Per Slot
+No. of Intra-refresh MBs/slot (Min: 0 to Max: # MBs in Picture)  
+Setting to '0' DISABLES IntraRefreshMBsNumberPerSlot
+IntraRefreshMBsNumberPerSlot is NOT compatible with Interlaced Content (set ScanType to PROGRESSIVE), B-Frames (set BPicturesPattern to '0'), LTR frames (set MaxOfLTRFrames to '0')
