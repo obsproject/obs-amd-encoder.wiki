@@ -15,8 +15,9 @@ Completely sets up the Encoder for a specific type of usage, including output co
 Recommended: Transcoding
 
 ## Quality Preset
-Sets up additional Encoding parameters for a specific quality. Speed is usually used for high-performance encoding (surveillance, desktop sharing, ...), Balanced for streaming and Quality for recording.
-Recommended: Quality
+Sets up additional Encoding parameters for a specific quality. Some values may not be available for all GPUs.
+Recommended (Recording): Quality, Speed
+Recommended (Streaming): Speed
 
 ## Profile & Profile Level
 Defines which h264 Profile and level should be used for encoding, this defines some limits in quality. Scalable profiles are supported from 3rd Generation GCN.
