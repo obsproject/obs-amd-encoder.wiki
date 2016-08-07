@@ -3,9 +3,6 @@ If you want to skip all this and just use a working discovered one, [click here]
 # Static Properties
 The following Properties can't be changed while encoding and will just be ignored if attempted.
 
-## Frame Size, Frame Rate
-Determines the Frame Size and Rate that should be attempted to encode at. Recommendations depend on your Hardware, if you aren't sure what to use make sure to open an Issue and ask or ask in one of the forums this plugin is (officially) in.
-
 ## Type
 AMF currently supports Advanced Video Coding (AVC) and Scalable Video Coding (SVC). It is unknown on which GPUs SVC actually works or if it works at all.  
 Recommended: Advanced Video Coding  
@@ -115,3 +112,16 @@ AMF Description:
 
 ## Temporal Enhancement Layers
 
+# Open Broadcaster Settings
+
+## Video - Frame Size, Frame Rate
+Determines the Frame Size and Rate that should be attempted to encode at. Recommendations depend on your Hardware, if you aren't sure what to use make sure to open an Issue and ask or ask in one of the forums this plugin is (officially) in.
+
+## Advanced - Color Format
+Determines which color format to use while encoding. NV12 and I420 are supported, I444 and RGB have issues.
+
+## Advanced - Color Space
+Both 601 and 709 work, so it doesn't really matter.
+
+## Advanced - Color Range
+Leave this at Partial, as VCE will try to correct your color range to be full anyway. There's no way to turn this behaviour off.
