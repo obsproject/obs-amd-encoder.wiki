@@ -11,6 +11,6 @@ My System:
 * DSK: Striped RAID (2x7200rpm HDD)
 
 | Configuration | Result |
-| ------------- | ------ |
+| ------------------------------- | ------ |
 | Version: 1.2.0pre3<br>1920x1080 -> 1280x720, 60fps<br>Type: Advanced Video Coding<br>Usage Type: Transcoding<br>Quality Preset: Balanced<br>Profile: High<br>Profile Level: 5.1<br>Maximum LTR Frames: 0<br>Scan Type: Progressive<br>Rate Control Method: VBR (Peak Constrained)<br>Frame Skipping: Enabled<br>Filler Data: Enabled<br>Enforce HRD: No<br>GOP Size: 60<br>VBV Buffer Size: 4000000<br>Maximum AU Size: 100000000<br>Target Bitrate: 2500000<br>Peak Bitrate: 4000000<br>Number of B-Pictures: 0<br>IDR Period: 120<br>Slices Per Frame: 1<br>Motion Estimation: Both<br>Leave the rest at Default | Ideal for:<br>- Twitch.TV |
 
