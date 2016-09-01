@@ -11,74 +11,13 @@ Is your GPU not listed? If you're on Version 1.1.3 or newer, submit an Issue wit
 
 ## R9 285 (3rd Generation GCN)
 
-### AVC
-
-* Hardware Accelerated
-* Maximum Bitrate: 1000000000 bits (1000000 kbit, 1000 mbit, 1gbit)
-* Maximum Stream Count: 16
-
-#### H264 Capabilities:
-
-* B-Pictures Supported: Yes
-* Fixed Byte Slice Mode Supported: No
-* Can Output 3D: No
-* Max Num of Temporal Layers: 1
-* Max Supported Job Priority: Level 2
-* Num of Reference Frames: 1 - 16 (min, max)
-* Profiles: Baseline, Main, High
-* Levels: 1.0, 1.1, 1.2, 1.3, 2.0, 2.1, 2.2, 3.0, 3.1, 3.2, 4.0, 4.1, 4.2, 5.0, 5.1, 5.2
-* Rate Control Methods: Constrained QP, Constant Bitrate, Variable Bitrate (Peak), Variable Bitrate (Latency)
-
-#### Input:
-
-* Width Range: 64 to 4096
-* Height Range: 64 to 2160
-* Supports Interlaced: No
-* Vertical Buffer Alignement: 32
-* Surface Formats: NV12 (Native), YUV420P, YV12, BRGA, RGBA, ARGB
-* Memory Types: DirectX11 (Native), OpenCL, OpenGL, Host
-
-#### Output:
-
-* Width Range: 64 to 4096
-* Height Range: 64 to 2160
-* Supports Interlaced: No
-* Vertical Buffer Alignement: 32
-* Surface Formats: NV12 (Native)
-* Memory Types: DirectX11 (Native), OpenCL, OpenGL, Host
-
-### SVC (Scalable Profiles)
-
-* Hardware Accelerated
-* Maximum Bitrate: 1000000000 bits (1000000 kbit, 1000 mbit, 1gbit)
-* Maximum Stream Count: 16
-
-#### H264 Capabilities:
-
-* B-Pictures Supported: No
-* Fixed Byte Slice Mode Supported: No
-* Can Output 3D: No
-* Max Num of Temporal Layers: 3
-* Max Supported Job Priority: Level 2
-* Num of Reference Frames: 1 - 16 (min, max)
-* Profiles: Baseline, Main, High
-* Levels: 1.0, 1.1, 1.2, 1.3, 2.0, 2.1, 2.2, 3.0, 3.1, 3.2, 4.0, 4.1, 4.2, 5.0, 5.1
-* Rate Control Methods: Constrained QP, Constant Bitrate, Variable Bitrate (Peak), Variable Bitrate (Latency)
-
-#### Input:
-
-* Width Range: 64 to 1920
-* Height Range: 64 to 1920
-* Supports Interlaced: No
-* Vertical Buffer Alignement: 32
-* Surface Formats: NV12 (Native), YUV420P, YV12, BRGA, RGBA, ARGB
-* Memory Types: DirectX11 (Native), OpenCL, OpenGL, Host
-
-#### Output:
-
-* Width Range: 64 to 1920
-* Height Range: 64 to 1920
-* Supports Interlaced: No
-* Vertical Buffer Alignement: 32
-* Surface Formats: NV12 (Native)
-* Memory Types: DirectX11 (Native), OpenCL, OpenGL, Host
+```
+ Type | Acc.Type | Max Bitrate | Stream # | Max Profile | Max Level | BFrames | Ref. Frames | Layer # | FSM | Instance # 
+  AVC | Hardware |   100000000 |       16 |         100 |        52 |     Yes |    1 -   16 |       1 |  No |          1 
+  SVC | Hardware |   100000000 |       16 |         100 |        51 |      No |    1 -   16 |       3 |  No |          1 
+ Type |   Flow | Min. Res. | Max. Res. | S.I | Align | Formats | Memory Types
+  AVC |  Input |   64x  64 | 4096x2160 |  No |    32 | NV12 (Native), YUV420P, YV12, BGRA, RGBA, ARGB | DX11 (Native), OPENCL, OPENGL, HOST
+  AVC | Output |   64x  64 | 4096x2160 |  No |    32 | NV12 (Native) | DX11 (Native), OPENCL, OPENGL, HOST
+  SVC |  Input |   64x  64 | 1920x1920 |  No |    32 | NV12 (Native), YUV420P, YV12, BGRA, RGBA, ARGB | DX11 (Native), OPENCL, OPENGL, HOST
+  SVC | Output |   64x  64 | 1920x1920 |  No |    32 | NV12 (Native) | DX11 (Native), OPENCL, OPENGL, HOST
+```
