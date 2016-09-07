@@ -1,127 +1,71 @@
-If you want to skip all this and just use a working discovered one, [click here](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Tested-Configurations).
+The Plugin offers two different interfaces: A simple one for those just wanting to get it working quick and an advanced one for the quality freaks. Which one you use is up to you, it is generally recommended to always start with the Simple Interface.
 
-# Static Properties
-The following Properties can't be changed while encoding and will just be ignored if attempted.
+# Simple Interface
+## Preset
+The only field most people have to touch at all, depending on what you choose here it will set up the encoder for a specific use case.
 
-## Type
-AMF currently supports Advanced Video Coding (AVC) and Scalable Video Coding (SVC). It is unknown on which GPUs SVC actually works or if it works at all.  
-Recommended: Advanced Video Coding  
-
-## Usage Type
-Completely sets up the Encoder for a specific type of usage, including output codec and headers.  
-Recommended: Transcoding  
-AMF Description: Encoder Usage.  When set, enforces PROFILE to MAIN, PROFILELEVEL to 4.2. ~~Hence cannot be set by the user.~~
+## Keyframe Interval
+Defines how many seconds should pass between this and the next keyframe.  
+Recommended: 1
 
 ## Quality Preset
-Sets up additional Encoding parameters for a specific quality. Some values may not be available for all GPUs.
-Recommended (Recording): Quality, Speed  
-Recommended (Streaming): Speed  
+Exposed directly from AMF, this property sets up some internal settings that can't be changed using normal means.  
+Recommended: Balanced or Speed
 
-## Profile & Profile Level
-Defines which h264 Profile and level should be used for encoding, this defines some limits in quality. Scalable profiles are supported from 3rd Generation GCN.  
-Recommended: Default, Default (or 5.1 at 4k)  
+## Profile
+Which H264 Profile to use.  
+Recommended: Main
 
-## Maximum LTR Frames
-Long-Term-Reference (LTR) Frames are used in Hierarchical B-Picture-Based Video Coding.  
-Recommended Value: -1  
-AMF Description: No. of Long Term Reference Frames (Range: 0 - 2)
-
-## Scan Type
-AMF VCE supports Progressive and Interlaced stream types. Many GPUs only support Progressive.  
-Recommended: Default  
-
-# Dynamic Properties
-These Properties can be changed during encoding and will not require restarting the stream or recording.
+## Profile Level
+Which H264 Profile Level to use.  
+Recommended: 5.1, or for Twitch 4.1
 
 ## Rate Control Method
-Defines how AMF should attempt to limit the bitrate and quality of the encoded files. Recommendations depend on what you intend to do.  
-Recommended (High Quality Recording): VBR (Latency Constrained), CBR or Constrained QP  
-Recommended (Streaming): VBR (Peak Constrained), CBR or Constrained QP  
+Which Rate Control Method to use to meet a certain Quality/Bitrate setting.
+Recommended: CBR or VBR for streaming, CQP or VBR_LAT for recording.
 
-## Frame Skipping
-Weether or not to skip frames if the encoder can't keep up. AMF will dynamically set this to Enabled or Disabled if not modified.  
-Recommended: Default
+## Target Bitrate, Peak Bitrate
+The target and maximum bitrate to use when using CBR, VBR or VBR_LAT Rate Control.  
+Recommended: (Twitch) 3000, (YouTube) 6000, (Recording) 10000
+
+## Use Custom Buffer Size, Buffer Size
+Overrides the automatically calculated Buffer Size. Can have an effect on compression efficiency and quality.  
+Recommended: Off
 
 ## Filler Data
-Use unknown, seems to be ignored by anything but VBR (Peak Constrained). Supposedly used to fill up the bitstream up to Target Bitrate with void data.  
-Recommended: Enabled (CBR), Disabled (everything else)  
-AMF Description: Enables filler data to handle decoder buffer overflow. Works only with CBR rate control mode
-
-## Enforce HRD Compatability
-One of the more obscure options that seems to have no effect. Enforces Hypothetical Reference Decoder compatability.  
-Recommended: Default  
-AMF Description: Disables/Enables constraints on QP variation within a picture to meet HRD requirements
-
-## Group Of Pictures Size
-AMF Description: Rate control GOP size (0 - 1000)
-
-## VBV Buffer Size
-AMF Description: VBV buffer size in Bits (1000 - 100 000 000)
-
-## Initial VBV Buffer Fullness
-AMF Description: Initial VBV buffer fullness
-
-## Maximum AU Size
-AMF Description: Max AU size in bits (0 - 100 000 000)
-
-## B-Picture Delta QP, Reference B-Picture Delta QP
-AMF Description: Selects the delta QP of non-ref/ref B pictures with reference to I pictures (-10 to +10)
-
-## Minimum QP, Maximum QP
-Sets the minimum and maximum QP. (0 - 51)
-
-## I-Frame QP, P-Frame QP, B-Frame QP
-Sets the constant QP for the type of frame. (0 - 51)
-
-## Target Bitrate
-Sets the Target Bitrate for CBR and VBR.
-
-## Peak Bitrate
-Sets the Peak Bitrate for peak constrained VBR
-
-## Header Insertion Spacing
-
-## Number of B-Pictures
-Known to cause issues, might be fixed in the next SDK.
-
-Recommended: 0
-
-## De-Blocking Filter
-Applies a filter to the output stream that slightly increases quality.
-
+CBR Only: Allows the encoder to fill up the remaining bitrate with empty data.  
 Recommended: Enabled
 
-## B-Picture Reference
-Known to cause issues, might be fixed in the next SDK.
-
+## Frame Skipping
 Recommended: Disabled
 
-## IDR Period
+## B-Picture Pattern (Advanced)
+Recommended: 3
 
-## Intra-Refresh Memory Per Slot in Macroblocks
+## B-Picture Reference (Advanced)
+Recommended: Enabled
 
-AMF Description:
+## B-Picture Delta QP (Advanced)
+Recommended: 0
 
-> No. of Intra-refresh MBs/slot (Min: 0 to Max: # MBs in Picture)  
-> Setting to '0' DISABLES IntraRefreshMBsNumberPerSlot
-> IntraRefreshMBsNumberPerSlot is NOT compatible with Interlaced Content (set ScanType to PROGRESSIVE), B-Frames (set BPicturesPattern to '0'), LTR frames (set MaxOfLTRFrames to '0')
+## Reference B-Picture Delta QP (Advanced)
+Recommended: 0
 
-## Slices Per Frame
+## Deblocking Filter (Advanced)
+Enables a flag in the output that allows the decoder to smooth the border between blocks.  
+Recommended: On
 
-## Motion Estimation
+## Enforce HRD Compatibility (Advanced)
+Recommended: Off
 
-## Temporal Enhancement Layers
+## Use Custom GOP Size, GOP Size (Advanced)
+Overrides the default GOP size with a custom one. Has an effect on compression efficiency. [Wikipedia Entry](https://en.wikipedia.org/wiki/Group_of_pictures)  
+Recommended: Off
 
-# Open Broadcaster Settings
+## CABAC (Advanced)
+[Wikipedia Entry](https://en.wikipedia.org/wiki/Context-adaptive_binary_arithmetic_coding)  
+Recommended: On
 
-## Video - Frame Size, Frame Rate
-Determines the Frame Size and Rate that should be attempted to encode at. Recommendations depend on your Hardware, if you aren't sure what to use make sure to open an Issue and ask or ask in one of the forums this plugin is (officially) in.
-
-## Advanced - Color Format
-Determines which color format to use while encoding. NV12 and I420 are supported, I444 and RGB have issues.
-
-## Advanced - Color Space
-Both 601 and 709 work, so it doesn't really matter.
-
-## Advanced - Color Range
-Leave this at Partial, as VCE will try to correct your color range to be full anyway. There's no way to turn this behaviour off.
+## Debug Tracing
+Enables full Debug Traces in log files. Can severely degrade performance.  
+Recommended: Off
