@@ -17,16 +17,16 @@ If you're having issues, the first step is to check the log file. If it doesn't 
 ## Frequently Asked Questions
 
 ### Q: I can't find the Encoder!
-
 You need to select "Advanced" as the Output Mode for it to show up. If it still doesn't show up, see the Installation part of this wiki.
 
 ### Q: There are two encoders called the same, what do I do?!
-
 Select the one that is called "H264 Encoder (AMD Advanced Media Framework)".
 
 ### Q: My Video is blocky or has a low framerate!
-
 The first step is to increase the bitrate or lower the QP values. Additionally make sure that you enter the values in the correct format, advanced interface needs bits/s while simple interface needs kbit/s. Occasionally increasing the GOP Size can help with this.
+
+### Q: My colors look dark or weird!
+The encoder expects a certain input for the video, namely that Color Range is set to Partial and that Color Space is 601 for resolutions at or below 1280x720 and 709 for resolutions above that. This should normally be done automatically, but for some reason OBS currently doesn't accept the override.
 
 ## Reporting Issues
 Before reporting an Issue, please [read this first](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Reporting-Issues). You will not get help unless you include all necessary information listed on that page.
