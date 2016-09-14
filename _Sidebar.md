@@ -13,4 +13,4 @@
 * [VCE 3.1](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Hardware-VCE3.1)
 
 # [Contributing](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Contributing)
-* 
+* [Commit Messages](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Contributing#commit-messages)
