@@ -1,9 +1,7 @@
-
-
-
+# Translating
+Translation is now handled by the OBS Studio CrowdIn project. You can find it here: https://crowdin.com/project/obs-studio
 
 # Commit Messages
-
 There is a standard way for github commit messages which will be enforced for pull requests too. Here is the format:
 
 `module: Message to be given to developers. (Comma seperated issue list)`
