@@ -1,8 +1,8 @@
-The third Generation of the Video Coding Engine. Added High-Quality Scaling and h265/HEVC (waiting for SDK update) support.
+The third Generation of the Video Coding Engine. Added High-Quality Scaling.
 
 Found in the following devices:
 
-* GPUS: [R9 285](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Hardware-VCE3.0#r9-285-vce-30), R9 380, R9 380X, R9 Fury, R9 Nano, R9 Fury X, Radeon Pro Duo, R9 295X (only VCE upgraded), R9 M390X, R9 M395X, R9 M485X, FirePro W7100, FirePro S7100X, FirePro S7150, FirePro S7150 X2, R9 Fury, R9 Fury X, R9 Nano, Pro Duo, FirePro S9300, W7170M
+* GPUS: [R9 285](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Hardware-VCE3.0#r9-285-vce-30), [R9 380](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Hardware-VCE3.0#r9-380-3rd-generation-gcn), R9 380X, R9 Fury, R9 Nano, R9 Fury X, Radeon Pro Duo, R9 295X (only VCE upgraded), R9 M390X, R9 M395X, R9 M485X, FirePro W7100, FirePro S7100X, FirePro S7150, FirePro S7150 X2, R9 Fury, R9 Fury X, R9 Nano, Pro Duo, FirePro S9300, W7170M
 * APUS: None?
 
 # Hardware Limits
