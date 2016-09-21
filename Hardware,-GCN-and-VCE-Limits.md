@@ -22,7 +22,7 @@ Found in the following devices:
 
 ## [VCE 3.0](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Hardware-VCE3.0)
 
-The third Generation of the Video Coding Engine. Added High-Quality Scaling and h265/HEVC (waiting for SDK update) support.
+The third Generation of the Video Coding Engine. Added High-Quality Scaling.
 
 Found in the following devices:
 
@@ -31,7 +31,7 @@ Found in the following devices:
 
 ## [VCE 3.1](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Hardware-VCE3.1)
 
-Still technically the third generation, but sub-generation 1. 
+Still technically the third generation, but sub-generation 1. Added H265 support which was previously announced for VCE3.0.
 
 Found in the following devices:
 
