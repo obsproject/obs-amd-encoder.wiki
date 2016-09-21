@@ -43,3 +43,4 @@ Found in the following devices:
 1. /u/AMD_Robert talking about limits. - https://www.reddit.com/r/Amd/comments/4y10gr/today_we_released_a_new_version_of_the_amd_media/d6kkje0
 2. Log files uploaded by users.
 3. Wikipedia - https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units
+4. Wikipedia - https://en.wikipedia.org/wiki/Video_Coding_Engine
