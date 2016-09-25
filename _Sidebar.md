@@ -10,7 +10,7 @@
 * [VCE 1.0](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Hardware-VCE1.0)
 * [VCE 2.0](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Hardware-VCE2.0)
 * [VCE 3.0](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Hardware-VCE3.0)
-* [VCE 3.1](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Hardware-VCE3.1)
+* [VCE 3.4](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Hardware-VCE3.4)
 
 # [Contributing](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Contributing)
 * [Translating](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Contributing#translating)
