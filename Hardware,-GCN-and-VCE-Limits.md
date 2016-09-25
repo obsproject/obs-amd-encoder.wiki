@@ -29,9 +29,9 @@ Found in the following devices:
 * GPUS: R9 285, R9 380, R9 380X, R9 Fury, R9 Nano, R9 Fury X, Radeon Pro Duo, R9 295X (only VCE upgraded), R9 M390X, R9 M395X, R9 M485X, FirePro W7100, FirePro S7100X, FirePro S7150, FirePro S7150 X2, R9 Fury, R9 Fury X, R9 Nano, Pro Duo, FirePro S9300, W7170M
 * APUS: None?
 
-## [VCE 3.1](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Hardware-VCE3.1)
+## [VCE 3.4](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Hardware-VCE3.4)
 
-Still technically the third generation, but sub-generation 1. Added H265 support which was previously announced for VCE3.0.
+VCE 3.4 adds HDR encoding (Rec. 2020 through 10-bit integer or 16-bit floats) and H.265/HEVC.
 
 Found in the following devices:
 
