@@ -1,4 +1,4 @@
-The third Generation of the Video Coding Engine. Added High-Quality Scaling.
+The third Generation of the Video Coding Engine, which added High-Quality Scaling. Also includes VCE 3.1 (Pirate Islands GPU family).
 
 Found in the following devices:
 
