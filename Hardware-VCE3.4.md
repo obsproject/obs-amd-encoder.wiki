@@ -1,8 +1,8 @@
-Still technically the third generation, but sub-generation 1. 
+VCE 3.4 added support for HDR encoding and H.265/HEVC.
 
 Found in the following devices:
 
-* GPUS: RX 460, RX 470, [RX 480](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Hardware-VCE3.1#rx-480)
+* GPUS: RX 460, RX 470, [RX 480](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Hardware-VCE3.4#rx-480)
 * APUS: None?
 
 # Hardware Limits
