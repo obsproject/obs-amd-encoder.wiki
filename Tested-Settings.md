@@ -1,7 +1,34 @@
 Have you spent thousand hours testing settings, making sure that they fit your needs and quality but could never find the one configuration? Then this page is for you! Here you can look up what other people are using and see examples on how they would look on YouTube too!
 
-| System | Configuration | Result |
-| ------ | ------------- | ------ |
-| Version: 1.3.0pre8<br>Driver: 16.8.3<br>OBS Version: 0.15.4 64-Bit<br>CPU: AMD FX-6100<br>GPU: AMD Radeon R9 285<br>RAM: 16GB DDR-1333<br>HDD: Striped RAID (2xHDD)<br>By: Xaymar | **Simple Interface**<br>1920x1080, 60fps<br>Preset: Recording | [Raw File](http://cdn.xaymar.com/private/2016/09/2016-09-07%2005-24-31.mkv), [MediaInfo](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/files/458212/2016-09-07.05-24-31.txt) |
-| Version: 1.3.0pre8<br>Driver: 16.8.3<br>OBS Version: 0.15.4 64-Bit<br>CPU: AMD FX-6100<br>GPU: AMD Radeon R9 285<br>RAM: 16GB DDR-1333<br>HDD: Striped RAID (2xHDD)<br>By: Xaymar | **Simple Interface**<br>1920x1080, 60fps<br>Preset: Twitch | [Raw File](http://cdn.xaymar.com/private/2016/09/2016-09-07%2005-30-50.mkv), [MediaInfo](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/files/458225/2016-09-07.05-30-50.txt) |
-| Version: 1.3.0pre8<br>Driver: 16.8.3<br>OBS Version: 0.15.4 64-Bit<br>CPU: AMD FX-6100<br>GPU: AMD Radeon R9 285<br>RAM: 16GB DDR-1333<br>HDD: Striped RAID (2xHDD)<br>By: Xaymar | **Simple Interface**<br>1920x1080, 60fps<br>Preset: YouTube | [Raw File](http://cdn.xaymar.com/private/2016/09/2016-09-07%2005-34-50.mkv), [MediaInfo](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/files/458229/2016-09-07.05-34-50.txt) |
+# Simple Interface
+
+# Advanced Interface
+
+## Lossless
+Usage Type: Transcoding  
+Profile: High  
+Profile Level: 5.2  
+Rate Control Method: CQP  
+Frame Skipping: Disabled  
+Target Bitrate: 100000000 (Maximum)  
+Peak Bitrate: 100000000 (Maximum)  
+Minimum QP: 0  
+Maximum QP: 51  
+I-Frame QP: 0  
+P-Frame QP: 0  
+B-Frame QP: 0  
+B-Picture Delta QP: 0  
+Reference B-Picture Delta QP: 0  
+VBV Buffer Size: 100000000 (Maximum)  
+Initial VBV Buffer Fullness: 1.00  
+Enforce HRD COmpatibility: Disabled  
+Filler Data: Disabled  
+Keyframe Period: 1  
+Deblocking Filter: Enabled  
+B-Picture Pattern: 3 (Maximum)  
+B-Picture Reference: Enabled (If Possible)  
+Scan Type: Progressive  
+Quality Preset: Quality  
+Motion Estimation: Both  
+
+Links: [MediaInfo](http://cdn.xaymar.com/private/2016/09/Lossless_2016-09-27%2000-55-54.txt), No Example Video (Too Large)
