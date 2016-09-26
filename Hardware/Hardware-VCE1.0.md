@@ -10,7 +10,6 @@ Found in the following devices:
 Is your GPU not listed? If you're on Version 1.1.3 or newer, submit an Issue with your GPU (and full vendor-specific name) and the lastest OBS log!
 
 ## R7 370
-(1st Generation GCN)
 ```
 Type | Acc.Type | Max Bitrate | Stream # | Max Profile | Max Level | BFrames | Ref. Frames | Layer # | FSM | Instance #
  AVC | Hardware |   100000000 |       16 |         100 |        51 |      No |    1 -   16 |       1 |  No |          1
