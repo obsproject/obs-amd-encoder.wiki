@@ -9,6 +9,7 @@ The Plugin is available in both *Output Modes*. Simple calls it 'Hardware (AMD)'
 ### There are too many options!
 If there are too many options for you, you probably checked "Show Advanced Options" and/or "Show Expert Options". These options are not meant to be touched unless you know what you're doing - and let's be honest here, 99% of you don't.
 
-### 
+### Why does Constant Bitrate not work?
+This has been reported on Drivers before 16.9.2, please upgrade. Nobody can help you with this until you upgrade.
 
 
