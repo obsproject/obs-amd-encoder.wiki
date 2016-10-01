@@ -4,15 +4,24 @@ Having issues now, are we? Well, you came to the right page! This page will guid
 You can't use this with an Nvidia GPU or a Intel CPU alone. You need to have a supported device in your system and have the latest AMD driver installed. If your hardware is in the following page, it is supported.  
 [Hardware Support](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Hardware,-GCN-and-VCE-Limits)
 
-## Step 2: Look through the FAQ
+## Step 2: Upgrade your Drivers, upgrade your OBS, upgrade the Plugin!
+Many issues can be fixed by simply upgrading to the latest version:
+
+* [AMD Driver Updates](https://support.amd.com/en-us/download)
+* [OBS Studio Download](https://obsproject.com/download#mp)
+* [Plugin Updates](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/releases)
+
+And yes, it is okay to install plugin updates over the normal obs install. Just make sure to remove the plugin first before installing a new OBS version or you might end up without the plugin!
+
+## Step 3: Look through the FAQ
 Often people have asked things many times before you, or encountered the same issue. These cases are documented in the FAQ!  
 [Read the FAQ](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Frequently-Asked-Questions)
 
-## Step 3: Are you using the Presets or Simple encoder?
+## Step 4: Are you using the Presets or Simple encoder?
 If you are using the Encoder called [Advanced], you will not receive support unless it's a crash or a bug. Nobody will hold your hand for that interface - it is for people who need to touch all options after all, so you kinda brought this on yourself.
 
-## Step 4: Ask in IRC or the OBS Project forum!
-Someone else might know the answer to your problem and will happily share the solution.
+## Step 5: Look through the Issue Tracker
+Someone else might have already encountered the same issue as you and had it answered. That usually ends up in the FAQ but there
 
 ## Finally: Report an Issue
 So you actually made it down here. Darnit and I thought I could get away with less work. Well, here's what I'll need of you:
