@@ -1,7 +1,7 @@
 Having issues now, are we? Well, you came to the right page! This page will guide you through the steps needed to be taken seriously by any user of this plugin! Let's get started.
 
 ## Step 1: Is your Hardware even supported?
-You can't use this with an Nvidia GPU or a Intel CPU alone. You need to have a supported device in your system and have the latest AMD driver installed. If your hardware is in the following page, it is supported.
+You can't use this with an Nvidia GPU or a Intel CPU alone. You need to have a supported device in your system and have the latest AMD driver installed. If your hardware is in the following page, it is supported.  
 [Hardware Support](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Hardware,-GCN-and-VCE-Limits)
 
 ## Step 2: Look through the FAQ
