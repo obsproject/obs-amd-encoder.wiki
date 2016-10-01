@@ -1,8 +1,7 @@
 # [Home](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki)
 * [Configuration](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Configuration)
 * [Tested Setttings](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Tested-Settings)
-
-# [Troubleshooting](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Troubleshooting)
+* [Troubleshooting](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Troubleshooting)
 * [F.A.Q.](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Frequently-Asked-Questions)
 
 # [Hardware Restrictions](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Hardware,-GCN-and-VCE-Limits)  
