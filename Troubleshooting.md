@@ -7,7 +7,8 @@ Often people have asked things many times before you, or encountered the same is
 ## Step 2: Are you using the Presets or Simple encoder?
 If you are using the Encoder called [Advanced], you will not receive support unless it's a crash or a bug. Nobody will hold your hand for that interface - it is for people who need to touch all options after all, so you kinda brought this on yourself.
 
-## Step 3: 
+## Step 3: Ask in IRC or the OBS Project forum!
+Someone else might know the answer to your problem and will happily share the solution.
 
 ## Finally: Report an Issue
 So you actually made it down here. Darnit and I thought I could get away with less work. Well, here's what I'll need of you:
