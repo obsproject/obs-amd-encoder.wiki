@@ -40,7 +40,7 @@ This has been reported on Drivers before 16.9.2, please upgrade. Nobody can help
 ### Q: I don't have a Discrete GPU or my GPU isn't supported by the newest drivers!
 Fear not, a solution exists:
 
-1. Download the latest Driver Package
+1. Download the [latest Driver Package](https://support.amd.com/en-us/download)
 2. Extract it using an Archive Manager like WinRar or 7-Zip
 3. The files you need are called amfrt32.dll and amfrt64.dll, you will find them in the extracted directory under \Packages\Drivers\Display\WT6A_INF\B307117. (The final directory may vary, 'B307117' is the one for 16.9.2)
 4. Copy amfrt32.dll to <obs-studio installation folder>\bin\32bit
