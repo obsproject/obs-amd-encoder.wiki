@@ -10,7 +10,7 @@ The Plugin is available in both *Output Modes*. Simple calls it 'Hardware (AMD)'
 That depends on if you want support or full control:
 
 * 'H264 Encoder (AMD Advanced Media Framework)' will get you support but is limited in control since it is aimed at people who just want to get started with hardware encoding.
-* 'H264 Encoder [Advanced] (AMD Advanced Media Framework)' will not get you support but offers a much larger customization - some of those might actually hurt your GPU if you aren't careful. Don't say I didn't warn you.
+* 'H264 Encoder \[Advanced\] (AMD Advanced Media Framework)' will not get you support but offers a much larger customization - some of those might actually hurt your GPU if you aren't careful. Don't say I didn't warn you.
 
 ### Q: There are too many options!
 If there are too many options for you, you probably checked "Show Advanced Options" and/or "Show Expert Options". These options are not meant to be touched unless you know what you're doing - and let's be honest here, 99% of you don't.
