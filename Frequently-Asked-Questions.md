@@ -49,3 +49,5 @@ Fear not, a solution exists:
 
 Note that if you want to receive future updates through the driver themselves, you'll have to undo this.
 
+# This didn't help!
+Then continue on with [the Troubleshooting guide](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Troubleshooting)!
