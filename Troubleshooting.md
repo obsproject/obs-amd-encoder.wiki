@@ -6,6 +6,7 @@ You can't use this with an Nvidia GPU or a Intel CPU alone. You need to have a s
 ## Step 2: Upgrade your Drivers, upgrade your OBS, upgrade the Plugin!
 Many issues can be fixed by simply upgrading to the latest version:
 
+* [Visual Studio 2015 Redistributables](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
 * [AMD Driver Updates](https://support.amd.com/en-us/download) ([Solution for non-discrete GPUs](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Frequently-Asked-Questions#q-i-dont-have-a-discrete-gpu-or-my-gpu-isnt-supported-by-the-newest-drivers))
 * [OBS Studio Download](https://obsproject.com/download#mp)
 * [Plugin Updates](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/releases)
