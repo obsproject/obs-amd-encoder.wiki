@@ -34,9 +34,18 @@ This is usually caused by the encoder not keeping up, but there is no go-to solu
 * Reduce Resolution and Framerate (you might be hitting the limits of your motherboard).
 * Lower the Quality Preset to 'Balanced' or 'Speed' (warning, massive quality difference).
 
-# Fixed Issues
-
 ### Q: Why does Constant Bitrate not work?
 This has been reported on Drivers before 16.9.2, please upgrade. Nobody can help you with this until you upgrade.
 
+### Q: I have a Discrete GPU or a GPU not supported by the newest drivers!
+Fear not, a solution exists:
+
+1. Download the 16.9.2 Driver Package
+2. Extract it using an Archive Manager like WinRar or 7-Zip
+3. The files you need are called amfrt32.dll and amfrt64.dll, you will find them in the extracted directory under \Packages\Drivers\Display\WT6A_INF\B307117.
+4. Copy amfrt32.dll to <obs-studio installation folder>\bin\32bit
+5. Copy amfrt64.dll to <obs-studio installation folder>\bin\64bit
+6. Start OBS Studio and verify that it worked, the log should have something like "[AMF Encoder] <Plugin::AMD::AMF::AMF> Runtime is on Version 1.3.0.5" at the top.
+
+Note that if you want to receive future updates through the driver themselves, you'll have to undo this.
 
