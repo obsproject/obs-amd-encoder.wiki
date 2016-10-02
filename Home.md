@@ -7,6 +7,7 @@ You need the following to be installed before being able to use this:
 
 * [Visual Studio 2015 Redistributables](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
 * [Latest AMD Driver](http://support.amd.com/en-us/download)
+* [OBS Studio Download](https://obsproject.com/download#mp)
 
 The Installer should be capable of finding your OBS Studio directory, in the event that it doesn't you need to install this plugin to the root of your OBS Studio installation (Ex: *C:\Program Files (x86)\obs-studio*).
 
