@@ -29,7 +29,7 @@ This is usually caused by the encoder not keeping up, but there is no go-to solu
 
 * Change 'Memory Type' (Expert) to 'Host'.
 * Change 'Compute Type' (Expert) to 'Disabled'.
-* Change 'Surface Format' (Expert) to 'NV12'.
+* Change 'Surface Format' (Expert) to 'NV12' and also do this in OBSs Advanced Settings.
 * Disable B-Picture Reference.
 * Reduce Resolution and Framerate (you might be hitting the limits of your motherboard).
 * Lower the Quality Preset to 'Balanced' or 'Speed' (warning, massive quality difference).
