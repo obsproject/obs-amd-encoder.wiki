@@ -4,7 +4,7 @@ Ever wondered if the question you bugged someone with has already been answered?
 If you are on a version before OBS 0.16.0, yes. If you are on a version after OBS 0.16.0, you only need to do that if you wish to receive the latest fixes. They will always be included eventually in a OBS Studio update or Hotfix.
 
 ### Q: How do I use this plugin?
-The Plugin is available in both *Output Modes*. Simple calls it 'Hardware (AMD)' while Advanced has two additional selections for you: 'H264 Encoder (AMD Advanced Media Framework)' for those wanting to just get going and 'H264 Encoder [Advanced] (AMD Advanced Media Framework)' for those who can't keep their fingers off every option available. Generally it is recommended to start with Simple Output Mode, but if that doesn't work for you use the Encoder called 'H264 Encoder (AMD Advanced Media Framework)'.
+The Plugin is available in both *Output Modes*. Simple calls it 'Hardware (AMD)' while Advanced has two additional selections for you: 'H264 Encoder (AMD Advanced Media Framework)' for those wanting to just get going and 'H264 Encoder \[Advanced\] (AMD Advanced Media Framework)' for those who can't keep their fingers off every option available. Generally it is recommended to start with Simple Output Mode, but if that doesn't work for you use the Encoder called 'H264 Encoder (AMD Advanced Media Framework)'.
 
 ### Q: I'm using Advanced Output Mode, which one do I select?
 That depends on if you want support or full control:
