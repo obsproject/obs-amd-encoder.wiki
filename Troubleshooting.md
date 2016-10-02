@@ -21,7 +21,8 @@ Often people have asked things many times before you, or encountered the same is
 If you are using the Encoder called [Advanced], you will not receive support unless it's a crash or a bug. Nobody will hold your hand for that interface - it is for people who need to touch all options after all, so you kinda brought this on yourself.
 
 ## Step 5: Look through the Issue Tracker
-Someone else might have already encountered the same issue as you and had it answered. That usually ends up in the FAQ but there are some Issues that are too specific for that.
+Someone else might have already encountered the same issue as you and had it answered. That usually ends up in the FAQ but there are some Issues that are too specific for that.  
+[View all Issues in the Issue Tracker](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/issues?utf8=%E2%9C%93&q=is%3Aissue)
 
 ## Finally: Report an Issue
 So you actually made it down here. Darnit and I thought I could get away with less work. Well, here's what I'll need of you:
