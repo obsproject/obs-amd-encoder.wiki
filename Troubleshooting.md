@@ -30,7 +30,7 @@ So you actually made it down here. Darnit and I thought I could get away with le
 * Full System Specifications (Motherboard, CPU, GPU, RAM, HDD, etc.) (You can generate this with the free [Speccy](https://www.piriform.com/speccy) tool)
 * Currently Installed OBS Version
 * Currently Installed Plugin Version
-* Last 3 log files and in case of a crash, last 3 crash files
+* Log Files for each Video included in the Issue with Debug Tracing active
 * Full Description of the Issue
 
 Once you have all of that, [click this link](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/issues/new) and start writing your Description, include links to the log and recording and don't forget your full system specifications.
