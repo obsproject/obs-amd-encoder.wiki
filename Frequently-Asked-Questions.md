@@ -43,11 +43,11 @@ AKA: I don't have a GPU/APU supported by the latest driver!
 Fear not, a solution exists:
 
 1. Download the [latest Driver Package](https://support.amd.com/en-us/download)
-2. Extract it using an Archive Manager like WinRar or 7-Zip
-3. The files you need are called amfrt32.dll and amfrt64.dll, you will find them in the extracted directory under \Packages\Drivers\Display\WT6A_INF\B307117. (The final directory may vary, 'B307117' is the one for 16.9.2)
-4. Copy amfrt32.dll to <obs-studio installation folder>\bin\32bit
-5. Copy amfrt64.dll to <obs-studio installation folder>\bin\64bit
-6. Start OBS Studio and verify that it worked, the log should have something like "[AMF Encoder] <Plugin::AMD::AMF::AMF> Runtime is on Version 1.3.0.5" at the top.
+2. Extract it using an \Archive Manager like WinRar or 7-Zip
+3. The files you need are called amfrt32.dll and amfrt64.dll, you will find them in the extracted directory under /Packages/Drivers/Display/WT6A_INF/B307117. (The final directory may vary, 'B307117' is the one for 16.9.2)
+4. Copy amfrt32.dll to \<obs-studio installation folder\>/bin/32bit/.
+5. Copy amfrt64.dll to \<obs-studio installation folder\>/bin/64bit/.
+6. Start OBS Studio and verify that it worked, the log should have something like "\[AMF Encoder\] \<Plugin::AMD::AMF::AMF\> Runtime is on Version 1.3.0.5" at the top.
 
 Note that if you want to receive future updates through the driver themselves, you'll have to undo this.
 
