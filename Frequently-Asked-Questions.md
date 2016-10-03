@@ -37,7 +37,7 @@ This is usually caused by the encoder not keeping up, but there is no go-to solu
 ### Q: Why does Constant Bitrate not work?
 This has been reported on Drivers before 16.9.2, please upgrade. Nobody can help you with this until you upgrade.
 
-### Q: I don't have a Discrete GPU or my GPU isn't supported by the newest drivers!
+### Q: I want the latest AMF Runtime but not the Driver!<br>or: I can't use the latest driver!<br>or: I don't have a discrete GPU!
 Fear not, a solution exists:
 
 1. Download the [latest Driver Package](https://support.amd.com/en-us/download)
