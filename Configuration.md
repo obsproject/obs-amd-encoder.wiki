@@ -1,71 +1,29 @@
 The Plugin offers two different interfaces: A simple one for those just wanting to get it working quick and an advanced one for the quality freaks. Which one you use is up to you, it is generally recommended to always start with the Simple Interface.
 
-# Simple Interface
-## Preset
-The only field most people have to touch at all, depending on what you choose here it will set up the encoder for a specific use case.
+# H264 Encoder (AMD Advanced Media Framework)
+This is the interface aimed at those that just want to get it going, it provides presets and a cleaner version of the complete parameter setup.
 
-## Keyframe Interval
-Defines how many seconds should pass between this and the next keyframe.  
-Recommended: 1
+## Preset
+Fully configures the Encoder for a specific use case, useful if you just want to start off somewhere. Available Presets change over time and their exact settings can always be found in code or by applying it.  
+Will continuously replace other settings until disabled again.
+
+## Keyframe Interval (Seconds)
+The interval at which Keyframes appear, it is generally recommended to keep this at 2 for streaming and 1 for recording.
 
 ## Quality Preset
-Exposed directly from AMF, this property sets up some internal settings that can't be changed using normal means.  
-Recommended: Balanced or Speed
+Weether to favor Speed, stay Balanced or favor Quality. All three options provide different results, with Speed being closer to x264 ultrafast and Quality being closer to x264 fast.
 
-## Profile
-Which H264 Profile to use.  
-Recommended: Main
-
-## Profile Level
-Which H264 Profile Level to use.  
-Recommended: 5.1, or for Twitch 4.1
+## Profile, Profile Level
+Defines the h.264 Profile and Profile Level, which define encoding limits that the Encoder will rather strictly follow. Using the wrong Profile and Profile Level can result in drastic quality and streaming issues.  
+Profile: Main for Twitch, High for YouTube.
+Profile Level: 4.1 for 1280x720 30 FPS, 4.2 for 1280x720 60 FPS or 1920x1080 30 FPS, 5.1 for 1920x1080 60 FPS.
 
 ## Rate Control Method
-Which Rate Control Method to use to meet a certain Quality/Bitrate setting.
-Recommended: CBR or VBR for streaming, CQP or VBR_LAT for recording.
+Controls which rate control method is to be used. There are four total available RCMs:
 
-## Target Bitrate, Peak Bitrate
-The target and maximum bitrate to use when using CBR, VBR or VBR_LAT Rate Control.  
-Recommended: (Twitch) 3000, (YouTube) 6000, (Recording) 10000
+* Constant QP (CQP): Assigns a fixed QP value to the given frame type, respects 'I-Frame QP', 'P-Frame QP' and 'B-Frame QP'. Possibly affected by B-Picture Delta QP.
+* Constant Bitrate (CBR): Tries to get to the 'Target Bitrate' if possible, never going over it. Uses 'Filler Data' (if enabled) to fill up the remaining space so that it (on average) matches the 'Target Bitrate'.
+* Variable Bitrate Peak Constrained (VBR): Standard Variable Bitrate without any minimum restrictions, will only aim to stay below the given 'Peak Bitrate' - basically CBR without 'Filler Data' enabled.
+* Variable Bitrate Latency Constrained (VBR_LAT): One of the stranger methods, it behaves like a combination of Constant Bitrate and Constrained QP. It respects 'Minimum QP', 'Maximum QP' and 'Target Bitrate' and will aim to stay around the given Bitrate as much as possible.
 
-## Use Custom Buffer Size, Buffer Size
-Overrides the automatically calculated Buffer Size. Can have an effect on compression efficiency and quality.  
-Recommended: Off
 
-## Filler Data
-CBR Only: Allows the encoder to fill up the remaining bitrate with empty data.  
-Recommended: Enabled
-
-## Frame Skipping
-Recommended: Disabled
-
-## B-Picture Pattern (Advanced)
-Recommended: 3
-
-## B-Picture Reference (Advanced)
-Recommended: Enabled
-
-## B-Picture Delta QP (Advanced)
-Recommended: 0
-
-## Reference B-Picture Delta QP (Advanced)
-Recommended: 0
-
-## Deblocking Filter (Advanced)
-Enables a flag in the output that allows the decoder to smooth the border between blocks.  
-Recommended: On
-
-## Enforce HRD Compatibility (Advanced)
-Recommended: Off
-
-## Use Custom GOP Size, GOP Size (Advanced)
-Overrides the default GOP size with a custom one. Has an effect on compression efficiency. [Wikipedia Entry](https://en.wikipedia.org/wiki/Group_of_pictures)  
-Recommended: Off
-
-## CABAC (Advanced)
-[Wikipedia Entry](https://en.wikipedia.org/wiki/Context-adaptive_binary_arithmetic_coding)  
-Recommended: On
-
-## Debug Tracing
-Enables full Debug Traces in log files. Can severely degrade performance.  
-Recommended: Off
