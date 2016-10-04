@@ -35,7 +35,7 @@ This is usually caused by the encoder not keeping up, but there is no go-to solu
 * Lower the Quality Preset to 'Balanced' or 'Speed' (warning, massive quality difference).
 
 ### Q: Why does Constant Bitrate not work?
-This has been reported on Drivers before 16.9.2, please upgrade. Nobody can help you with this until you upgrade.
+Some Cards experience this problem on Driver versions before 16.9.2. Please upgrade your drivers or follow the guide on how to use a newer AMF runtime on an older driver.
 
 ### Q: How do I use the latest AMF Runtime without upgrading my Drivers?
 AKA: I don't have a GPU/APU supported by the latest driver!
