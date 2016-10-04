@@ -16,7 +16,7 @@ That depends on if you want support or full control:
 If there are too many options for you, you probably checked "Show Advanced Options" and/or "Show Expert Options". These options are not meant to be touched unless you know what you're doing - and let's be honest here, 99% of you don't.
 
 ### Q: My colors look dark or weird!
-You might have set 'YUV Color Range' to 'Full' or 'YUV Color Space' to something the plugin does not expect, normally this should be automaticall overridden by the encoder. VCE requires the 'Partial' color range and the color space depends on the resolution. 1280x720 and below require '601' while resolutions larger than that require '709' color space.
+You might have set 'YUV Color Range' to 'Full' or 'YUV Color Space' to something the plugin does not expect, normally this should be automatically overridden by the encoder. VCE requires the 'Partial' color range and the color space depends on the resolution: 1280x720 and below require '601' while resolutions larger than that require '709' color space.
 
 ### Q: How do I make it look like x264?
 Simple, you don't. It is not possible to get identical results, but you will get good results by increasing the target bitrate by 500kbit/s over what you would use for x264.
@@ -34,9 +34,6 @@ This is usually caused by the encoder not keeping up, but there is no go-to solu
 * Reduce Resolution and Framerate (you might be hitting the limits of your motherboard).
 * Lower the Quality Preset to 'Balanced' or 'Speed' (warning, massive quality difference).
 
-### Q: Why does Constant Bitrate not work?
-Some Cards experience this problem on Driver versions before 16.9.2. Please upgrade your drivers or follow the guide on how to use a newer AMF runtime on an older driver.
-
 ### Q: How do I use the latest AMF Runtime without upgrading my Drivers?
 AKA: I don't have a GPU/APU supported by the latest driver!
 
@@ -53,6 +50,12 @@ Note that if you want to receive future updates through the driver themselves, y
 
 ### Q: My recorded file only works up until 20:50!
 This Issue has been fixed completely in 1.3.2.3, please follow the Troubleshooting Guide properly.
+
+### Q: Why does Constant Bitrate not work?
+Some Cards experience this problem on Driver versions before 16.9.2. Please upgrade your drivers or follow the guide on how to use a newer AMF runtime on an older driver.
+
+### Q: My recording or stream is made of green blocks!
+Check 'Show Expert Parameters' and set 'CABAC' (exact name may vary) to 'Default'. RTMP/FLV does not support CABAC-type compression.
 
 # This didn't help!
 Then continue on with [the Troubleshooting guide](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Troubleshooting)!
