@@ -52,7 +52,7 @@ Fear not, a solution exists:
 Note that if you want to receive future updates through the driver themselves, you'll have to undo this.
 
 ### Q: My recorded file only works up until 20:50!
-This is a known issue, a fix is being worked on. In the mean time, it is not recommended to record more than 15 minutes in a single file.
+This Issue has been fixed completely in 1.3.2.3, please follow the Troubleshooting Guide properly.
 
 # This didn't help!
 Then continue on with [the Troubleshooting guide](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Troubleshooting)!
