@@ -37,7 +37,7 @@ Range: (best) 0 - 51 (worst)
 ## Use Custom Buffer Size, Custom Buffer Size, Initial Buffer Fullness
 Allows overriding of the built in per-second buffer used to calculate the remaining data needed to reach the given settings. Big effect on Constant Bitrate (CBR), less effect on other rate control methods. Initial Buffer Fullness defines how full the VCE buffer is at the start of encoding.  
 Range: 10 - 10000  
-Recommended: 'Target Bitrate' or not set.
+Recommended: 'Target Bitrate' or not set.  
 
 ## Filler Data
 If enabled, tells Constant Bitrate (CBR) to fill up the remaining buffer with filler data so that it meets the 'Target Bitrate'. No effect on any other Rate Control Methods.
@@ -48,11 +48,11 @@ Range: (worst) 0 - 3 (best, only if supported)
 *Warning: High Performance Impact!*
 
 ## B-Picture Reference (Advanced, only available if supported)
-Allow the encoder to reference B-Pictures in the decoded stream, instead of limiting B-Pictures to only I- & P-Frames. Increases overall stream compression and quality at lower bitrates.
+Allow the encoder to reference B-Pictures in the decoded stream, instead of limiting B-Pictures to only I- & P-Frames. Increases overall stream compression and quality at lower bitrates.  
 *Warning: High Performance Impact!*
 
 ## B-Picture Delta QP, Reference B-Picture Delta QP (Advanced, only available if supported)
-Delta QP from the P-Frame QP to use for B-Frames. Used to further control compression with B-Pictures.
+Delta QP from the P-Frame QP to use for B-Frames. Used to further control compression with B-Pictures.  
 *Warning: Incorrect values can cause slower encoding and worse quality! Modify with caution.*
 
 ##
