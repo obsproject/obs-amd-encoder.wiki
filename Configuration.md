@@ -16,7 +16,15 @@ Options: (best) Quality, Balanced, Speed (worst)
 ## Profile, Profile Level
 Defines the h.264 Profile and Profile Level, which define encoding limits that the Encoder will rather strictly follow. Using the wrong Profile and Profile Level can result in drastic quality and streaming issues.  
 Profile: Main for Twitch, High for YouTube.  
-Profile Level: 4.1 for 1280x720 30 FPS, 4.2 for 1280x720 60 FPS or 1920x1080 30 FPS, 5.1 for 1920x1080 60 FPS.  
+
+| Level | Resolution@FPS |
+| --- | --- |
+| 4.1 | 1920x1080@30.0, 1280x720@68.3, 1024x768@80.0, 800x600@129.3, 640x480@172.0 |
+| 4.2 | 1920x1080@60.0, 1280x720@145.1, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
+| 5.0 | 1920x1080@72.3, 1280x720@163.8, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
+| 5.1 | 3840x2160@30.3, 1920x1080@120.5, 1280x720@172.0, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
+| 5.2 | 3840x2160@64.0, 1920x1080@172.0, 1280x720@172.0, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
+| ... | [For a full list, see Rec. ITU-T H.264 (02/2016), Page 304-306](https://www.itu.int/rec/T-REC-H.264-201602-I/en) |
 
 ## Rate Control Method
 Controls which rate control method is to be used. There are four total available RCMs:
