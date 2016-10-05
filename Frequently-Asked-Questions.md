@@ -4,13 +4,10 @@ Ever wondered if the question you bugged someone with has already been answered?
 If you are on a version before OBS 0.16.0, yes. If you are on a version after OBS 0.16.0, you only need to do that if you wish to receive the latest fixes. They will always be included eventually in a OBS Studio update or Hotfix.
 
 ### Q: How do I use this plugin?
-The Plugin is available in both *Output Modes*. Simple calls it 'Hardware (AMD)' while Advanced has two additional selections for you: 'H264 Encoder (AMD Advanced Media Framework)' for those wanting to just get going and 'H264 Encoder \[Advanced\] (AMD Advanced Media Framework)' for those who can't keep their fingers off every option available. Generally it is recommended to start with Simple Output Mode, but if that doesn't work for you use the Encoder called 'H264 Encoder (AMD Advanced Media Framework)'.
+The plugin is officially supported in both Simple Output Mode and Advanced Output Mode. In Simple Output Mode it is called 'Hardware (AMD)', while in Advanced Output Mode it is called 'H264 Encoder (AMD Advanced Media Framework)'.
 
 ### Q: I'm using Advanced Output Mode, which one do I select?
-That depends on if you want support or full control:
-
-* 'H264 Encoder (AMD Advanced Media Framework)' will get you support but is limited in control since it is aimed at people who just want to get started with hardware encoding.
-* 'H264 Encoder \[Advanced\] (AMD Advanced Media Framework)' will not get you support but offers a much larger customization - some of those might actually hurt your GPU if you aren't careful. Don't say I didn't warn you.
+Select 'H264 Encoder (AMD Advanced Media Framework)', it will have everything you need. Do not use the \[Advanced\] one unless you absolutely know what you are doing and do not want any support.
 
 ### Q: There are too many options!
 If there are too many options for you, you probably checked "Show Advanced Options" and/or "Show Expert Options". These options are not meant to be touched unless you know what you're doing - and let's be honest here, 99% of you don't.
@@ -56,10 +53,6 @@ Some Cards experience this problem on Driver versions before 16.9.2. Please upgr
 
 ### Q: My recording or stream is made of green blocks!
 Check 'Show Expert Parameters' and set 'CABAC' (exact name may vary) to 'Default'. RTMP/FLV does not support CABAC-type compression.
-
-### Q: How do I enable the \[Advanced\] Interface?
-Starting with 1.3.2.4, the plugin hides the \[Advanced\] interface by default to avoid situations in which the user is ~~too stupid to read the FAQ~~ incorrectly using the more complex interface over the simpler one.  
-In order to enable it, you must create a file called 'enable-advanced-encoder.vce' inside the %appdata%\obs-studio directory (and make sure that [this](http://cdn.xaymar.com/private/2016/10/explorer_2016-10-05_02-45-35.png) is unchecked).
 
 # This didn't help!
 Then continue on with [the Troubleshooting guide](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Troubleshooting)!
