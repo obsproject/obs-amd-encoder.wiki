@@ -27,57 +27,67 @@ Controls which rate control method is to be used. There are four total available
 * **Variable Bitrate Latency Constrained (VBR_LAT)**: Basically Constrained QP that tries to stay at the given 'Target Bitrate' on average. Uses 'Minimum QP', 'Maximum QP' and 'Target Bitrate'.
 
 ## Target Bitrate, Peak Bitrate
-Bitrate targets for Constant Bitrate (CBR) and Variable Bitrate (VBR, VBR_LAT).  
-Range: 10 - 100000
+Bitrate targets for Constant Bitrate (CBR) and Variable Bitrate (VBR, VBR_LAT). Range: 10 - 100000.
 
 ## I-Frame QP, P-Frame QP, B-Frame QP
-QP Values to use for Constant QP (CQP) rate control method.  
-Range: (best) 0 - 51 (worst)
+QP Values to use for Constant QP (CQP) rate control method. Range: (best) 0 - 51 (worst).
 
-## Use Custom Buffer Size, Custom Buffer Size, Initial Buffer Fullness
-Allows overriding of the built in per-second buffer used to calculate the remaining data needed to reach the given settings. Big effect on Constant Bitrate (CBR), less effect on other rate control methods. Initial Buffer Fullness defines how full the VCE buffer is at the start of encoding.  
-Range: 10 - 10000  
+## Use Custom Buffer Size, Custom Buffer Size
+Allows overriding of the built in per-second buffer used to calculate the remaining data needed to reach the given settings. Big effect on Constant Bitrate (CBR), less effect on other rate control methods. Range: 10 - 100000.  
 Recommended: 'Target Bitrate' or not set.  
+
+## Initial Buffer Fullness
+Initial Buffer Fullness defines how full the VCE buffer is at the start of encoding. Range: (empty) 0% - 100% (full).  
+Recommended: 100%
 
 ## Filler Data
 If enabled, tells Constant Bitrate (CBR) to fill up the remaining buffer with filler data so that it meets the 'Target Bitrate'. No effect on any other Rate Control Methods.
 
 ## B-Picture Pattern (Advanced, only available if supported)
 Defines how many B-Pictures should be used to encode. Generally, more B-Pictures mean higher quality but slower encoding. For VCE 2 cards, it is recommended to set this to 0 as there is a Driver bug causing issues.  
-Range: (worst) 0 - 3 (best, only if supported)  
+Range: (worst) 0 - 3 (best, only if supported)
+
 *Warning: High Performance Impact!*
 
 ## B-Picture Reference (Advanced, only available if supported)
-Allow the encoder to reference B-Pictures in the decoded stream, instead of limiting B-Pictures to only I- & P-Frames. Increases overall stream compression and quality at lower bitrates.  
+Allow the encoder to reference B-Pictures in the decoded stream, instead of limiting B-Pictures to only I- & P-Frames. Increases overall stream compression and quality at lower bitrates.
+
 *Warning: High Performance Impact!*
 
 ## B-Picture Delta QP, Reference B-Picture Delta QP (Advanced, only available if supported)
-Delta QP from the P-Frame QP to use for B-Frames. Used to further control compression with B-Pictures.  
+Delta QP from the P-Frame QP to use for B-Frames. Used to further control compression with B-Pictures.
+
 *Warning: Incorrect values can cause slower encoding and worse quality! Modify with caution.*
 
 ## Deblocking Filter (Advanced)
 If enabled, sets a flag in the output that the individual h.264 blocks may be smoothing together to reduce the blocking artifacts. Only affects the edges of the blocks, which can improve overall visual quality.
 
 ## Enforce HRD Compatibility (Advanced)
-If enabled, limits the QP variation within a frame so that weaker devices and devices that use a stricter decoder can decode properly.  
+If enabled, limits the QP variation within a frame so that weaker devices and devices that use a stricter decoder can decode properly.
+
 *Warning: This setting will affect the overall quality and compression of the output negatively since changes can't be represented as good as with it disabled. Only enable if absolutely necessary.*
 
 ## Memory Type (Expert)
-Which Backend to use for the plugin, defaults to Host for maximum speed until OBS support for shared DirectX and OpenGL devices and surfaces is implemented. It is not recommended that this is changed.  
+Which Backend to use for the plugin, defaults to Host for maximum speed until OBS support for shared DirectX and OpenGL devices and surfaces is implemented. It is not recommended that this is changed.
+
 *Warning: High Performance Impact!*
 
 ## Compute Type (Expert)
-Which Compute Backend to use for the plugin, defaults to Disabled which makes everything run on the Software side instead. Due to a Driver bug, OpenCL is currently massively slower and much more unstable than the Software solution.  
+Which Compute Backend to use for the plugin, defaults to Disabled which makes everything run on the Software side instead. Due to a Driver bug, OpenCL is currently massively slower and much more unstable than the Software solution.
+
 *Warning: High Performance Impact!*
 
 ## Surface Format (Expert)
-Allows you to override the Surface Format that the Encoder will use, defaults to Automatic so it will use whatever format OBS gives it. Will only list supported options by the GPU and setting this to something else than what is set in OBS incurs an additional conversion cost. It is recommended to keep this on Automatic or NV12.  
+Allows you to override the Surface Format that the Encoder will use, defaults to Automatic so it will use whatever format OBS gives it. Will only list supported options by the GPU and setting this to something else than what is set in OBS incurs an additional conversion cost. It is recommended to keep this on Automatic or NV12.
+
 *Warning: High Performance Impact!*
 
 ## Use Custom GOP Size, GOP Size (Expert)
-Experimental parameter that allows you to override the automatically calculated GOP Size.  
+Experimental parameter that allows you to override the automatically calculated GOP Size.
+
 *Warning: Extreme impact on Quality and Compression! __No support if changed.__ Do not change this option unless you know what you are doing! Here there be dragons!*
 
 ## Context Adaptive Binary Arithmetic Coding (CABAC)
-Experimental parameter that allows enabling and disabling CABAC entropy coding. Not supported by many decoders, streaming servers, file formats (FLV, ...), protocols (RTMP, HTTP) and editing software. Only YouTube recommends using CABAC, but use with caution anyway.  
+Experimental parameter that allows enabling and disabling CABAC entropy coding. Not supported by many decoders, streaming servers, file formats (FLV, ...), protocols (RTMP, HTTP) and editing software. Only YouTube recommends using CABAC, but use with caution anyway.
+
 *Warning: Unexpected behavior may happen if you use this! __No support if changed.__ Do not change this option unless you know what you are doing! Here there be dragons!*
