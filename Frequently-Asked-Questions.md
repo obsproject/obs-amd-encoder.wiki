@@ -1,4 +1,4 @@
-Ever wondered if the question you bugged someone with has already been answered? Wonder no longer! This page is the page for answer that have been asked over and over again!
+Ever wondered if the question you bugged someone with has already been answered? Wonder no longer! This page is the page for questions that have been asked over and over again!
 
 ## Index
 
