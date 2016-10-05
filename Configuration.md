@@ -76,8 +76,8 @@ Allows you to override the Surface Format that the Encoder will use, defaults to
 
 ## Use Custom GOP Size, GOP Size (Expert)
 Experimental parameter that allows you to override the automatically calculated GOP Size.  
-*Warning: Extreme impact on Quality and Compression! **No support if changed.** Do not change this option unless you know what you are doing! Here there be dragons!*
+*Warning: Extreme impact on Quality and Compression! __No support if changed.__ Do not change this option unless you know what you are doing! Here there be dragons!*
 
 ## Context Adaptive Binary Arithmetic Coding (CABAC)
 Experimental parameter that allows enabling and disabling CABAC entropy coding. Not supported by many decoders, streaming servers, file formats (FLV, ...), protocols (RTMP, HTTP) and editing software. Only YouTube recommends using CABAC, but use with caution anyway.  
-*Warning: Unexpected behavior may happen if you use this! **No support if changed.** Do not change this option unless you know what you are doing! Here there be dragons!*
+*Warning: Unexpected behavior may happen if you use this! __No support if changed.__ Do not change this option unless you know what you are doing! Here there be dragons!*
