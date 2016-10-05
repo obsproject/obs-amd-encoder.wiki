@@ -55,4 +55,29 @@ Allow the encoder to reference B-Pictures in the decoded stream, instead of limi
 Delta QP from the P-Frame QP to use for B-Frames. Used to further control compression with B-Pictures.  
 *Warning: Incorrect values can cause slower encoding and worse quality! Modify with caution.*
 
-##
+## Deblocking Filter (Advanced)
+If enabled, sets a flag in the output that the individual h.264 blocks may be smoothing together to reduce the blocking artifacts. Only affects the edges of the blocks, which can improve overall visual quality.
+
+## Enforce HRD Compatibility (Advanced)
+If enabled, limits the QP variation within a frame so that weaker devices and devices that use a stricter decoder can decode properly.  
+*Warning: This setting will affect the overall quality and compression of the output negatively since changes can't be represented as good as with it disabled. Only enable if absolutely necessary.*
+
+## Memory Type (Expert)
+Which Backend to use for the plugin, defaults to Host for maximum speed until OBS support for shared DirectX and OpenGL devices and surfaces is implemented. It is not recommended that this is changed.  
+*Warning: High Performance Impact!*
+
+## Compute Type (Expert)
+Which Compute Backend to use for the plugin, defaults to Disabled which makes everything run on the Software side instead. Due to a Driver bug, OpenCL is currently massively slower and much more unstable than the Software solution.  
+*Warning: High Performance Impact!*
+
+## Surface Format (Expert)
+Allows you to override the Surface Format that the Encoder will use, defaults to Automatic so it will use whatever format OBS gives it. Will only list supported options by the GPU and setting this to something else than what is set in OBS incurs an additional conversion cost. It is recommended to keep this on Automatic or NV12.  
+*Warning: High Performance Impact!*
+
+## Use Custom GOP Size, GOP Size (Expert)
+Experimental parameter that allows you to override the automatically calculated GOP Size.  
+*Warning: Extreme impact on Quality and Compression! **No support if changed.** Do not change this option unless you know what you are doing! Here there be dragons!*
+
+## Context Adaptive Binary Arithmetic Coding (CABAC)
+Experimental parameter that allows enabling and disabling CABAC entropy coding. Not supported by many decoders, streaming servers, file formats (FLV, ...), protocols (RTMP, HTTP) and editing software. Only YouTube recommends using CABAC, but use with caution anyway.  
+*Warning: Unexpected behavior may happen if you use this! **No support if changed.** Do not change this option unless you know what you are doing! Here there be dragons!*
