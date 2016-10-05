@@ -1,5 +1,22 @@
 Ever wondered if the question you bugged someone with has already been answered? Wonder no longer! This page is the page for answer that have been asked over and over again!
 
+## Index
+
+* [Do I need to install this plugin?](#q-do-i-need-to-install-this-plugin)
+* [How do I use this plugin?](#q-how-do-i-use-this-plugin)
+* [I'm using Advanced Output Mode, which one do I select?](#q-im-using-advanced-output-mode-which-one-do-i-select)
+* [There are too many options!](#q-there-are-too-many-options)
+* [My colors look dark or weird!](#q-my-colors-look-dark-or-weird)
+* [How do I make it look like x264?](#q-how-do-i-make-it-look-like-x264)
+* [My video is blocky!](#q-my-video-is-blocky)
+* [I'm getting low framerate or frame drops!](#q-im-getting-low-framerate-or-frame-drops)
+* [How do I use the latest AMF Runtime without upgrading my Drivers?](#q-how-do-i-use-the-latest-amf-runtime-without-upgrading-my-drivers)<br>[I don't have a discrete GPU, how do I use this?](#q-how-do-i-use-the-latest-amf-runtime-without-upgrading-my-drivers)
+* [My recorded file only works up until 20:50!](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Frequently-Asked-Questions#q-my-recorded-file-only-works-up-until-2050)
+* [Why does Constant Bitrate not work?](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Frequently-Asked-Questions#q-why-does-constant-bitrate-not-work)
+* [My recording or stream is made of green blocks!](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Frequently-Asked-Questions#q-my-recording-or-stream-is-made-of-green-blocks)
+
+## Questions & Answers
+
 ### Q: Do I need to install this plugin?
 If you are on a version before OBS 0.16.0, yes. If you are on a version after OBS 0.16.0, you only need to do that if you wish to receive the latest fixes. They will always be included eventually in a OBS Studio update or Hotfix.
 
@@ -53,6 +70,9 @@ Some Cards experience this problem on Driver versions before 16.9.2. Please upgr
 
 ### Q: My recording or stream is made of green blocks!
 Check 'Show Expert Parameters' and set 'CABAC' (exact name may vary) to 'Default'. RTMP/FLV does not support CABAC-type compression.
+
+### Q: What do all the Options do?
+I have written an explanation here: https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Configuration
 
 # This didn't help!
 Then continue on with [the Troubleshooting guide](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Troubleshooting)!
