@@ -27,17 +27,21 @@ Controls which rate control method is to be used. There are four total available
 * **Variable Bitrate Latency Constrained (VBR_LAT)**: Basically Constrained QP that tries to stay at the given 'Target Bitrate' on average. Uses 'Minimum QP', 'Maximum QP' and 'Target Bitrate'.
 
 ## Target Bitrate, Peak Bitrate
-Bitrate targets for Constant Bitrate (CBR) and Variable Bitrate (VBR, VBR_LAT). Range: 10 - 100000.
+Bitrate targets for Constant Bitrate (CBR) and Variable Bitrate (VBR, VBR_LAT).  
+Range: 10 - 100000.
 
 ## I-Frame QP, P-Frame QP, B-Frame QP
-QP Values to use for Constant QP (CQP) rate control method. Range: (best) 0 - 51 (worst).
+QP Values to use for Constant QP (CQP) rate control method.  
+Range: (best) 0 - 51 (worst).
 
 ## Use Custom Buffer Size, Custom Buffer Size
-Allows overriding of the built in per-second buffer used to calculate the remaining data needed to reach the given settings. Big effect on Constant Bitrate (CBR), less effect on other rate control methods. Range: 10 - 100000.  
+Allows overriding of the built in per-second buffer used to calculate the remaining data needed to reach the given settings. Big effect on Constant Bitrate (CBR), less effect on other rate control methods.  
+Range: 10 - 100000.  
 Recommended: 'Target Bitrate' or not set.  
 
 ## Initial Buffer Fullness
-Initial Buffer Fullness defines how full the VCE buffer is at the start of encoding. Range: (empty) 0% - 100% (full).  
+Initial Buffer Fullness defines how full the VCE buffer is at the start of encoding.  
+Range: (empty) 0% - 100% (full).  
 Recommended: 100%
 
 ## Filler Data
