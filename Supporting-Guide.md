@@ -1,2 +1,1 @@
-Thank you for attempting to help the less fortunate with their lowly issues.
-
+Thank you for attempting to help the less fortunate with their lowly issues. This page is still being worked on and will eventually be a complete guide to supporting users.
