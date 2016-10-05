@@ -59,7 +59,8 @@ If enabled, tells Constant Bitrate (CBR) to fill up the remaining buffer with fi
 Defines how many B-Pictures should be used to encode. Generally, more B-Pictures mean higher quality but slower encoding. For VCE 2 cards, it is recommended to set this to 0 as there is a Driver bug causing issues.  
 Range: (worst) 0 - 3 (best, only if supported)
 
-*Warning: High Performance Impact!*
+*Warning: High Performance Impact!*  
+*Attention:** Cards with VCE 2 should set this to 0, there is a Driver bug which worsens Quality.
 
 ## B-Picture Reference (Advanced, only available if supported)
 Allow the encoder to reference B-Pictures in the decoded stream, instead of limiting B-Pictures to only I- & P-Frames. Increases overall stream compression and quality at lower bitrates.
