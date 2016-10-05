@@ -1,7 +1,7 @@
 The Plugin offers two different interfaces: A simple one for those just wanting to get it working quick and an advanced one for the quality freaks. Which one you use is up to you, it is generally recommended to always start with the Simple Interface.
 
 # H264 Encoder (AMD Advanced Media Framework)
-This is the interface aimed at those that just want to get it going, it provides presets and a cleaner version of the complete parameter setup.
+This is the interface aimed at those that just want to get it going, it provides presets and a cleaner version of the complete parameter setup. In Version 1.3.2.3 it looked like [this](http://cdn.xaymar.com/private/2016/10/obs64_2016-10-05_02-02-32.png).
 
 ## Preset
 Fully configures the Encoder for a specific use case, useful if you just want to start off somewhere. Available Presets change over time and their exact settings can always be found in code or by applying it. Will continuously replace other settings until disabled again.
