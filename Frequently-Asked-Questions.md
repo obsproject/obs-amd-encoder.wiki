@@ -57,5 +57,9 @@ Some Cards experience this problem on Driver versions before 16.9.2. Please upgr
 ### Q: My recording or stream is made of green blocks!
 Check 'Show Expert Parameters' and set 'CABAC' (exact name may vary) to 'Default'. RTMP/FLV does not support CABAC-type compression.
 
+### Q: How do I enable the \[Advanced\] Interface?
+Starting with 1.3.2.4, the plugin hides the \[Advanced\] interface by default to avoid situations in which the user is ~~too stupid to read the FAQ~~ incorrectly using the more complex interface over the simpler one.  
+In order to enable it, you must create a file called 'enable-advanced-encoder.vce' inside the %appdata%\obs-studio directory (and make sure that [this](http://cdn.xaymar.com/private/2016/10/explorer_2016-10-05_02-45-35.png) is unchecked).
+
 # This didn't help!
 Then continue on with [the Troubleshooting guide](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Troubleshooting)!
