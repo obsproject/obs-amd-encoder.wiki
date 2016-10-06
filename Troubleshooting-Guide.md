@@ -24,6 +24,9 @@ If you are using the Encoder called [Advanced], you will not receive support unl
 Someone else might have already encountered the same issue as you and had it answered. That usually ends up in the FAQ but there are some Issues that are too specific for that.  
 [View all Issues in the Issue Tracker](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/issues?utf8=%E2%9C%93&q=is%3Aissue)
 
+## Step 6: Verify your configuration!
+A lot of issues stem from incorrect configurations, so make sure that it doesn't break the guidelines shown on the [Configuration](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Configuration) page.
+
 ## Finally: Report an Issue
 So you actually made it down here. Darnit and I thought I could get away with less work. Well, here's what I'll need of you:
 
