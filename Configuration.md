@@ -81,12 +81,13 @@ If enabled, limits the QP variation within a frame so that weaker devices and de
 **Warning:** *This setting will affect the overall quality and compression of the output negatively since changes can't be represented as good as with it disabled. Only enable if absolutely necessary.*
 
 ## Memory Type (Expert)
-Which Backend to use for the plugin, defaults to Host for maximum speed until OBS support for shared DirectX and OpenGL devices and surfaces is implemented. It is not recommended that this is changed.
+Which Backend to use for the plugin, defaults to Host for maximum speed until OBS support for shared DirectX and OpenGL devices and surfaces is implemented.
 
 **Warning:** *High Performance Impact!*
 
 ## Compute Type (Expert)
-Which Compute Backend to use for the plugin, defaults to Disabled which makes everything run on the Software side instead. Due to a Driver bug, OpenCL is currently massively slower and much more unstable than the Software solution.
+Which Compute Backend to use for the plugin, defaults to Disabled which makes everything run on the Software side instead.  
+Starting with Version 1.3.3.1 and Driver 16.10.1, OpenCL performance is now nearly identical to software. When using OpenCL Memory Type must not be Host.
 
 **Warning:** *High Performance Impact!*
 
