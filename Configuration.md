@@ -24,7 +24,7 @@ Profile: Main for Twitch, High for YouTube.
 | 5.0 | 1920x1080@72.3, 1280x720@163.8, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
 | 5.1 | 3840x2160@30.3, 1920x1080@120.5, 1280x720@172.0, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
 | 5.2 | 3840x2160@64.0, 1920x1080@172.0, 1280x720@172.0, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
-| ... | [For a full list, see Rec. ITU-T H.264 (02/2016), Page 304-306](https://www.itu.int/rec/T-REC-H.264-201602-I/en) |
+| ... | [For a full list, see Rec. ITU-T H.264 (02/2016), Page 304-306](https://www.itu.int/itu-t/recommendations/rec.aspx?rec=12904) |
 
 ## Rate Control Method
 Controls which rate control method is to be used. There are four total available RCMs:
