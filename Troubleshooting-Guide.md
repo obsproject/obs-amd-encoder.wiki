@@ -33,6 +33,7 @@ So you actually made it down here. Darnit and I thought I could get away with le
 * Full System Specifications (Motherboard, CPU, GPU, RAM, HDD, etc.) (You can generate this with the free [Speccy](https://www.piriform.com/speccy) tool)
 * Currently Installed OBS Version
 * Currently Installed Plugin Version
+* Currently installed AMD Driver (if beta/preview version, include full download name)
 * Log Files for each Video included in the Issue with Debug Tracing active
 * Full Description of the Issue
 
