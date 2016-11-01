@@ -11,9 +11,9 @@ You need the following to be installed before being able to use this:
 
 The Installer should be capable of finding your OBS Studio directory, in the event that it doesn't you need to install this plugin to the root of your OBS Studio installation (Ex: *C:\Program Files (x86)\obs-studio*).
 
-# [Troubleshooting](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Troubleshooting)
+# [Troubleshooting](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Troubleshooting-Guide)
 
-If you're having issues, the first step is to check the log file. If it doesn't show any obvious error messages, try one of the following frequently asked questions.
+The first step to a solution is to follow all the steps outlined in the [Troubleshooting Guide](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Troubleshooting-Guide). It was written for the exact purpose of reducing support tickets in cases where the answer is already known.
 
 # Contributing
 If you wish to contribute to the code, see the main README.md file and the one under #ThirdParty.
