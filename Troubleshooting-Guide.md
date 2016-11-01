@@ -28,7 +28,8 @@ Someone else might have already encountered the same issue as you and had it ans
 A lot of issues stem from incorrect configurations, so make sure that it doesn't break the guidelines shown on the [Configuration](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Configuration) page.
 
 ## Finally: Report an Issue
-So you actually made it down here. Darnit and I thought I could get away with less work. Well, here's what I'll need of you:
+So you actually made it down here, either by skipping all of the above (like many people before you) or by actually having an issue that isn't yet fixed by one of the above. And here I thought I could get away with less work.  
+Ah well, here is what I'll need from you:
 
 * Full System Specifications (Motherboard, CPU, GPU, RAM, HDD, etc.) (You can generate this with the free [Speccy](https://www.piriform.com/speccy) tool)
 * Currently Installed OBS Version
@@ -36,5 +37,7 @@ So you actually made it down here. Darnit and I thought I could get away with le
 * Currently installed AMD Driver (if beta/preview version, include full download name)
 * Log Files for each Video included in the Issue with Debug Tracing active
 * Full Description of the Issue
+
+If you do include Videos, make sure it is the raw file uploaded to [MediaFire](http://mediafire.com), [Mega](http://mega.co.nz) or another free hoster. YouTube, Twitch, HitBox and similar VoDs are usually recompressed and remuxed, so they do not reflect the original output by the plugin.
 
 Once you have all of that, [click this link](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/issues/new) and start writing your Description, include links to the log and recording and don't forget your full system specifications.
