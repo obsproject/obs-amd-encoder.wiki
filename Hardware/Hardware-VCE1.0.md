@@ -4,8 +4,17 @@ Is your GPU not listed? If you're on Version 1.1.3 or newer, submit an Issue wit
 * APUS: Piledriver based, Trinity (AX - 5xxx), Richland(Ax 6xxxx)
 
 ## Limits
+### Quality
+* 1920x1080, 30 FPS
+* 1280x720, 60 FPS
 
-VCE 1.0 cards can do 1920x1080 at 30 FPS on Speed preset or 1280x720 at 60 FPS on Balanced preset. Quality preset has varying results depending on card vendor and manufacturer, but often does not work as expected.
+### Balanced
+* 1920x1080, 48 FPS
+* 1280x720, 72 FPS
+
+### Speed
+* 1920x1080, 60 FPS
+* 1280x720, 90 FPS
 
 # Devices
 ## R7 370
