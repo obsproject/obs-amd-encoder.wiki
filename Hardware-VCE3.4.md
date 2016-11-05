@@ -3,6 +3,21 @@ Is your GPU not listed? If you're on Version 1.1.3 or newer, submit an Issue wit
 * GPUS: [RX 460](#rx-460), [RX 470](rx#470), [RX 480](#rx-480)
 * APUS: None
 
+## Limits
+Accurate data is still missing, but the encoder sits inbetween VCE1.0 and VCE2.0 performance. This is most likely due to the HEVC encoder also taking up space.
+
+### Quality
+* 1920x1080, up to 60 FPS
+* 1280x720, 60 FPS
+
+### Balanced
+* 1920x1080, 60 FPS
+* 1280x720, 90 FPS
+
+### Speed
+* 1920x1080, 60 FPS
+* 1280x720, 120 FPS
+
 ## RX 480
 ```
 Type | Acc.Type | Max Bitrate | Stream # | Max Profile | Max Level | BFrames | Ref. Frames | Layer # | FSM | Instance #
