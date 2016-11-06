@@ -34,30 +34,25 @@ It's integrated with both Output Modes in OBS Studio. In simple mode select 'Har
 Good that you asked, since starting with 1.4 you can now hover over the option itself to learn more about it in a tooltip. On versions before 1.4, this [wiki page](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Configuration) might be of help.
 
 ## Problems & Solutions
+* [Colors in my Stream/Recording are wrong/too dark!]()
+* [I want to get the same quality as x264!]()
+* [The output isn't in the same Framerate I set OBS Studio to!]()
+* [I have an APU, how do I use the latest Runtime?]()
+* [My stream/recording doesn't start!]()
+* [I only have green blocks in my stream/recording!]()
+* [OpenCL does not work!]()
 
-### Q: My colors look dark or weird!
-You might have set 'YUV Color Range' to 'Full' or 'YUV Color Space' to something the plugin does not expect, normally this should be automatically overridden by the encoder. VCE requires the 'Partial' color range and the color space depends on the resolution: 1280x720 and below require '601' while resolutions larger than that require '709' color space.
+### Q: Colors in my Stream/Recording are wrong/too dark!
+The AMD encoder relies on OBS to feed it the proper color range and space, so you must make sure that YUV Color Range is set to Partial and YUV Color Space is set to .601 or .709, depending on resolution. The plugin actually tells OBS Studio what to use, but there are rare cases where it doesn't work right.
 
-### Q: How do I make it look like x264?
-Simple, you don't. It is not possible to get identical results, but you will get good results by increasing the target bitrate by 500kbit/s over what you would use for x264.
+### Q: I want to get the same quality as x264!
+It's not possible to get the same quality as x264, but you can get very close by using B-Pictures if available and increasing the bitrate by ~200-500kbit over what you would have used for x264.
 
-### Q: My video is blocky!
-If you are using the Advanced Output Mode, you may need to lower the Minimum QP and lower the Maximum QP. These two parameters are used to define how compressed a block can be at maximum - which is what occasionally can cause blockyness.
+### Q: The output isn't in the same Framerate I set OBS Studio to!
+Make sure that you have disabled 'Frame Skipping' and that you don't get any 'Encoding overloaded!' messages, otherwise you might end up with a Variable Framerate file. The steps to solving the 'Encoding overloaded!' message usually include reducing the load on the encoder.
 
-### Q: I'm getting low framerate or frame drops!
-This is usually caused by the encoder not keeping up, but there is no go-to solution. You will have to try one or more of the following:
-
-* Change 'Memory Type' (Expert) to 'Host'.
-* Change 'Compute Type' (Expert) to 'Disabled'.
-* Change 'Surface Format' (Expert) to 'NV12' and also do this in OBSs Advanced Settings.
-* Disable B-Picture Reference.
-* Reduce Resolution and Framerate (you might be hitting the limits of your motherboard).
-* Lower the Quality Preset to 'Balanced' or 'Speed' (warning, massive quality difference).
-
-### Q: How do I use the latest AMF Runtime without upgrading my Drivers?
-AKA: I don't have a GPU/APU supported by the latest driver!
-
-Fear not, a solution exists:
+### Q: I have an APU, how do I use the latest Runtime?
+It is rather simple to use the latest runtime, however results may vary:
 
 1. Download the [latest Driver Package](https://support.amd.com/en-us/download)
 2. Extract it using an \Archive Manager like WinRar or 7-Zip
@@ -68,21 +63,14 @@ Fear not, a solution exists:
 
 Note that if you want to receive future updates through the driver themselves, you'll have to undo this.
 
-### Q: My recorded file only works up until 20:50!
-This Issue has been fixed completely in 1.3.2.3, please follow the Troubleshooting Guide properly.
+### Q: My stream/recording doesn't start!
+That means that one or more settings you have configured aren't supported on your system. The log file OBS Studio creates should give you an idea which option it is.
 
-### Q: Why does Constant Bitrate not work?
-Some Cards experience this problem on Driver versions before 16.9.2. Please upgrade your drivers or follow the guide on how to use a newer AMF runtime on an older driver.
-
-### Q: My recording or stream is made of green blocks!
-Check 'Show Expert Parameters' and set 'CABAC' (exact name may vary) to 'Default'. RTMP/FLV does not support CABAC-type compression.
-
-### Q: What do all the Options do?
-You can find an explanation about all currently known options [here](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Configuration) or by reading the tooltip that appears by hovering over the option in the settings for a second.
+### Q: I only have green blocks in my stream/recording!
+Disable the CABAC option.
 
 ### Q: OpenCL does not work!
-OpenCL relies on your systems opencl.dll, which can exist multiple times if you have a multi-GPU system (example: Intel CPU with dedicated AMD GPU).  
-**Solution:** Uninstall any other GPU-Driver installed in your system so that only the critical ones remain. Ideally you will only have AMD GPU-Drivers installed.
+OpenCL relies on your systems opencl.dll, which can exist multiple times if you have a multi-GPU system (example: Intel CPU with dedicated AMD GPU). Uninstall any other GPU-Driver installed in your system so that only the critical ones remain. Ideally you will only have AMD GPU-Drivers installed.
 
 # This didn't help!
 Then continue on with [the Troubleshooting guide](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Troubleshooting)!
