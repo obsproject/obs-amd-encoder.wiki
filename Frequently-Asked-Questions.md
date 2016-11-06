@@ -14,6 +14,7 @@ Ever wondered if the question you bugged someone with has already been answered?
 * [My recorded file only works up until 20:50!](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Frequently-Asked-Questions#q-my-recorded-file-only-works-up-until-2050)
 * [Why does Constant Bitrate not work?](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Frequently-Asked-Questions#q-why-does-constant-bitrate-not-work)
 * [My recording or stream is made of green blocks!](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Frequently-Asked-Questions#q-my-recording-or-stream-is-made-of-green-blocks)
+* [OpenCL doesn't work!](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Frequently-Asked-Questions#q-opencl-does-not-work)
 
 ## Questions & Answers
 
