@@ -14,6 +14,7 @@ Ever wondered if the question you bugged someone with has already been answered?
 * [My recorded file only works up until 20:50!](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Frequently-Asked-Questions#q-my-recorded-file-only-works-up-until-2050)
 * [Why does Constant Bitrate not work?](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Frequently-Asked-Questions#q-why-does-constant-bitrate-not-work)
 * [My recording or stream is made of green blocks!](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Frequently-Asked-Questions#q-my-recording-or-stream-is-made-of-green-blocks)
+* [Explain the options to me!](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Frequently-Asked-Questions#q-what-do-all-the-options-do)
 * [OpenCL doesn't work!](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Frequently-Asked-Questions#q-opencl-does-not-work)
 
 ## Questions & Answers
@@ -73,7 +74,7 @@ Some Cards experience this problem on Driver versions before 16.9.2. Please upgr
 Check 'Show Expert Parameters' and set 'CABAC' (exact name may vary) to 'Default'. RTMP/FLV does not support CABAC-type compression.
 
 ### Q: What do all the Options do?
-I have written an explanation here: https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Configuration
+You can find an explanation about all currently known options [here](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Configuration) or by reading the tooltip that appears by hovering over the option in the settings for a second.
 
 ### Q: OpenCL does not work!
 OpenCL relies on your systems opencl.dll, which can exist multiple times if you have a multi-GPU system (example: Intel CPU with dedicated AMD GPU).  
