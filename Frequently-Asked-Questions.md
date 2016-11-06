@@ -2,7 +2,7 @@ Ever wondered if the question you bugged someone with has already been answered?
 
 # Questions & Answers
 
-* [Q&A for Basic Stuff]()
+* [Q&A for the Basics](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Frequently-Asked-Questions#basics)
 * [Q&A for Problems & Solutions]()
 * [Q&A for Other Stuff]()
 
@@ -34,7 +34,7 @@ It's integrated with both Output Modes in OBS Studio. In simple mode select 'Har
 ### Q: There's too many options, what do they all do?
 Good that you asked, since starting with 1.4 you can now hover over the option itself to learn more about it in a tooltip. On versions before 1.4, this [wiki page](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Configuration) might be of help.
 
-## Problems
+## Problems & Solutions
 
 ### Q: My colors look dark or weird!
 You might have set 'YUV Color Range' to 'Full' or 'YUV Color Space' to something the plugin does not expect, normally this should be automatically overridden by the encoder. VCE requires the 'Partial' color range and the color space depends on the resolution: 1280x720 and below require '601' while resolutions larger than that require '709' color space.
