@@ -74,5 +74,9 @@ Check 'Show Expert Parameters' and set 'CABAC' (exact name may vary) to 'Default
 ### Q: What do all the Options do?
 I have written an explanation here: https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Configuration
 
+### Q: OpenCL does not work!
+OpenCL relies on your systems opencl.dll, which can exist multiple times if you have a multi-GPU system (example: Intel CPU with dedicated AMD GPU).  
+**Solution:** Uninstall any other GPU-Driver installed in your system so that only the critical ones remain. Ideally you will only have AMD GPU-Drivers installed.
+
 # This didn't help!
 Then continue on with [the Troubleshooting guide](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Troubleshooting)!
