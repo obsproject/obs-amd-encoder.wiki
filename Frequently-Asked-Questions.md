@@ -1,22 +1,5 @@
 Ever wondered if the question you bugged someone with has already been answered? Wonder no longer! This page is the page for questions that have been asked over and over again!
 
-## Index
-
-* [Do I need to install this plugin?](#q-do-i-need-to-install-this-plugin)
-* [How do I use this plugin?](#q-how-do-i-use-this-plugin)
-* [I'm using Advanced Output Mode, which one do I select?](#q-im-using-advanced-output-mode-which-one-do-i-select)
-* [There are too many options!](#q-there-are-too-many-options)
-* [My colors look dark or weird!](#q-my-colors-look-dark-or-weird)
-* [How do I make it look like x264?](#q-how-do-i-make-it-look-like-x264)
-* [My video is blocky!](#q-my-video-is-blocky)
-* [I'm getting low framerate or frame drops!](#q-im-getting-low-framerate-or-frame-drops)
-* [How do I use the latest AMF Runtime without upgrading my Drivers?](#q-how-do-i-use-the-latest-amf-runtime-without-upgrading-my-drivers)<br>[I don't have a discrete GPU, how do I use this?](#q-how-do-i-use-the-latest-amf-runtime-without-upgrading-my-drivers)
-* [My recorded file only works up until 20:50!](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Frequently-Asked-Questions#q-my-recorded-file-only-works-up-until-2050)
-* [Why does Constant Bitrate not work?](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Frequently-Asked-Questions#q-why-does-constant-bitrate-not-work)
-* [My recording or stream is made of green blocks!](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Frequently-Asked-Questions#q-my-recording-or-stream-is-made-of-green-blocks)
-* [Explain the options to me!](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Frequently-Asked-Questions#q-what-do-all-the-options-do)
-* [OpenCL doesn't work!](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Frequently-Asked-Questions#q-opencl-does-not-work)
-
 # Questions & Answers
 
 * [Q&A for Basic Stuff]()
