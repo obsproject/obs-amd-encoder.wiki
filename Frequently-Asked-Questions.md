@@ -34,13 +34,13 @@ It's integrated with both Output Modes in OBS Studio. In simple mode select 'Har
 Good that you asked, since starting with 1.4 you can now hover over the option itself to learn more about it in a tooltip. On versions before 1.4, this [wiki page](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Configuration) might be of help.
 
 ## Problems & Solutions
-* [Colors in my Stream/Recording are wrong/too dark!]()
-* [I want to get the same quality as x264!]()
-* [The output isn't in the same Framerate I set OBS Studio to!]()
-* [I have an APU, how do I use the latest Runtime?]()
-* [My stream/recording doesn't start!]()
-* [I only have green blocks in my stream/recording!]()
-* [OpenCL does not work!]()
+* [Colors in my Stream/Recording are wrong/too dark!](#q-colors-in-my-streamrecording-are-wrongtoo-dark)
+* [I want to get the same quality as x264!](#q-i-want-to-get-the-same-quality-as-x264)
+* [The output isn't in the same Framerate I set OBS Studio to!](#q-the-output-isnt-in-the-same-framerate-i-set-obs-studio-to)
+* [I have an APU, how do I use the latest Runtime?](#q-i-have-an-apu-how-do-i-use-the-latest-runtime)
+* [My stream/recording doesn't start!](#q-my-streamrecording-doesnt-start)
+* [I only have green blocks in my stream/recording!](#q-i-only-have-green-blocks-in-my-streamrecording)
+* [OpenCL does not work!](#q-opencl-does-not-work)
 
 ### Q: Colors in my Stream/Recording are wrong/too dark!
 The AMD encoder relies on OBS to feed it the proper color range and space, so you must make sure that YUV Color Range is set to Partial and YUV Color Space is set to .601 or .709, depending on resolution. The plugin actually tells OBS Studio what to use, but there are rare cases where it doesn't work right.
