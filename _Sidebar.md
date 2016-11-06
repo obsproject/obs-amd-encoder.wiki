@@ -4,7 +4,7 @@
 * [Configuration](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Configuration)
 * [Supporting Guide](https://github.com//Xaymar/obs-studio_amf-encoder-plugin/wiki/Supporting-Guide)
 
-# [Hardware Restrictions](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware,-GCN-and-VCE-Limits)  
+# [Hardware Support](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware,-GCN-and-VCE-Limits)  
 * [VCE 1.0](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE1.0)
 * [VCE 2.0](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE2.0)
 * [VCE 3.0](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE3.0)
