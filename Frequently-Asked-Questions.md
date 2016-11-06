@@ -73,4 +73,4 @@ Disable the CABAC option.
 OpenCL relies on your systems opencl.dll, which can exist multiple times if you have a multi-GPU system (example: Intel CPU with dedicated AMD GPU). Uninstall any other GPU-Driver installed in your system so that only the critical ones remain. Ideally you will only have AMD GPU-Drivers installed.
 
 # This didn't help!
-Then continue on with [the Troubleshooting guide](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/wiki/Troubleshooting)!
+Then continue on with [the Troubleshooting guide](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Troubleshooting-Guide)!
