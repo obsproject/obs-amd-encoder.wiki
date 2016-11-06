@@ -39,4 +39,4 @@ Ah well, here is what I'll need from you:
 
 If you do include Videos, make sure it is the raw file uploaded to [MediaFire](http://mediafire.com), [Mega](http://mega.co.nz) or another free hoster. YouTube, Twitch, HitBox and similar VoDs are usually recompressed and remuxed, so they do not reflect the original output by the plugin.
 
-Once you have all of that, [click this link](https://github.com/Xaymar/OBS-AMD-Advanced-Media-Framework/issues/new) and start writing your Description, include links to the log and recording and don't forget your full system specifications.
+Once you have all of that, [click this link](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/issues/new) and start writing your Description, include links to the log and recording and don't forget your full system specifications.
