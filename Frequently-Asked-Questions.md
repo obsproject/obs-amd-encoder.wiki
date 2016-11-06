@@ -2,18 +2,17 @@ Ever wondered if the question you bugged someone with has already been answered?
 
 # Questions & Answers
 
-* [Q&A for the Basics](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Frequently-Asked-Questions#basics)
-* [Q&A for Problems & Solutions]()
-* [Q&A for Other Stuff]()
+* [Q&A for the Basics](#basics)
+* [Q&A for Problems & Solutions](#problems--solutions)
+* [Q&A for Other Stuff](#other-stuff)
 
 ## Basics
-* [Why does this plugin exist?]()
-* [What does this allow me to do?]()
-* [Do I need to manually install this plugin?]()
-* [Is this free? Can I use this in commercial environments?]()
-* [I have the plugin, how do I use it now?]()
-* [Is this free? Can I use this in commercial environments?]()
-* [Is this free? Can I use this in commercial environments?]()
+* [Why does this plugin exist?](#q-why-does-this-plugin-exist)
+* [What does this allow me to do?](#q-what-does-this-allow-me-to-do)
+* [Do I need to manually install this plugin?](#q-do-i-need-to-manually-install-this-plugin)
+* [Is this free? Can I use this in commercial environments?](#q-is-this-free-can-i-use-this-in-commercial-environments)
+* [I have the plugin, how do I use it now?](#q-i-have-the-plugin-how-do-i-use-it-now)
+* [There's too many options, what do they all do?](#q-theres-too-many-options-what-do-they-all-do)
 
 ### Q: Why does this plugin exist?
 This plugin exists because the default Media Foundation implementation had massively varying results, often underperforming on systems or outright refusing to work.
