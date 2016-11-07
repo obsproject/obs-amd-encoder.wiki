@@ -13,7 +13,7 @@ Ever wondered if the question you bugged someone with has already been answered?
 * [Is this free? Can I use this in commercial environments?](#q-is-this-free-can-i-use-this-in-commercial-environments)
 * [I have the plugin, how do I use it now?](#q-i-have-the-plugin-how-do-i-use-it-now)
 * [There's too many options, what do they all do?](#q-theres-too-many-options-what-do-they-all-do)
-* [Q: My settings keep getting changed!](#q-my-settings-keep-getting-changed)
+* [My settings keep getting changed!](#q-my-settings-keep-getting-changed)
 
 ### Q: Why does this plugin exist?
 This plugin exists because the default Media Foundation implementation had massively varying results, often underperforming on systems or outright refusing to work.
