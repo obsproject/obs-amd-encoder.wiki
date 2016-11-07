@@ -13,6 +13,7 @@ Ever wondered if the question you bugged someone with has already been answered?
 * [Is this free? Can I use this in commercial environments?](#q-is-this-free-can-i-use-this-in-commercial-environments)
 * [I have the plugin, how do I use it now?](#q-i-have-the-plugin-how-do-i-use-it-now)
 * [There's too many options, what do they all do?](#q-theres-too-many-options-what-do-they-all-do)
+* [Q: My settings keep getting changed!](#q-my-settings-keep-getting-changed)
 
 ### Q: Why does this plugin exist?
 This plugin exists because the default Media Foundation implementation had massively varying results, often underperforming on systems or outright refusing to work.
@@ -32,6 +33,13 @@ It's integrated with both Output Modes in OBS Studio. In simple mode select 'Har
 
 ### Q: There's too many options, what do they all do?
 Good that you asked, since starting with 1.4 you can now hover over the option itself to learn more about it in a tooltip. On versions before 1.4, this [wiki page](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Configuration) might be of help.
+
+### Q: My settings keep getting changed!
+You probably have a preset selected, which will constantly overwrite your settings with the ones from the preset. Some presets allow you to change the Bitrate within certain limits while others are more strict about that.
+
+* Twitch: Bitrate within 1 and 4 mbit
+* YouTube: Bitrate within 1 and 25 mbit
+* Recording: Bitrate must be above 10 mbit
 
 ## Problems & Solutions
 * [Colors in my Stream/Recording are wrong/too dark!](#q-colors-in-my-streamrecording-are-wrongtoo-dark)
