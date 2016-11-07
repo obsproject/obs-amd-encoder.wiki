@@ -41,6 +41,7 @@ Good that you asked, since starting with 1.4 you can now hover over the option i
 * [My stream/recording doesn't start!](#q-my-streamrecording-doesnt-start)
 * [I only have green blocks in my stream/recording!](#q-i-only-have-green-blocks-in-my-streamrecording)
 * [OpenCL does not work!](#q-opencl-does-not-work)
+* [My stream/recording is pixelated!](#q-my-streamrecording-is-pixelated)
 
 ### Q: Colors in my Stream/Recording are wrong/too dark!
 The AMD encoder relies on OBS to feed it the proper color range and space, so you must make sure that YUV Color Range is set to Partial and YUV Color Space is set to .601 or .709, depending on resolution. The plugin actually tells OBS Studio what to use, but there are rare cases where it doesn't work right.
@@ -71,6 +72,9 @@ Disable the CABAC option.
 
 ### Q: OpenCL does not work!
 OpenCL relies on your systems opencl.dll, which can exist multiple times if you have a multi-GPU system (example: Intel CPU with dedicated AMD GPU). Uninstall any other GPU-Driver installed in your system so that only the critical ones remain. Ideally you will only have AMD GPU-Drivers installed.
+
+### Q: My stream/recording is pixelated!
+There is a bug in AMDs current stable driver with VCE 2 encoding that prevents B-Pictures from working. Select View Mode 'Advanced' and then set B-Pictures Pattern to 0, then your stream/recording should be fine again.
 
 # This didn't help!
 Then continue on with [the Troubleshooting guide](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Troubleshooting-Guide)!
