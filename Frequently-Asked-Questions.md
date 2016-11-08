@@ -14,8 +14,6 @@ Ever wondered if the question you bugged someone with has already been answered?
 * [I have the plugin, how do I use it now?](#q-i-have-the-plugin-how-do-i-use-it-now)
 * [There's too many options, what do they all do?](#q-theres-too-many-options-what-do-they-all-do)
 * [My settings keep getting changed!](#q-my-settings-keep-getting-changed)
-* [The quality doesn't match the bitrate set!](#q-the-quality-doesnt-match-the-bitrate-set)
-* [The encoder is ignoring my settings!](#q-the-encoder-is-ignoring-my-settings)
 
 ### Q: Why does this plugin exist?
 This plugin exists because the default Media Foundation implementation had massively varying results, often underperforming on systems or outright refusing to work.
@@ -52,6 +50,8 @@ You probably have a preset selected, which will constantly overwrite your settin
 * [I only have green blocks in my stream/recording!](#q-i-only-have-green-blocks-in-my-streamrecording)
 * [OpenCL does not work!](#q-opencl-does-not-work)
 * [My stream/recording is pixelated!](#q-my-streamrecording-is-pixelated)
+* [The quality doesn't match the bitrate set!](#q-the-quality-doesnt-match-the-bitrate-set)
+* [The encoder is ignoring my settings!](#q-the-encoder-is-ignoring-my-settings)
 
 ### Q: Colors in my Stream/Recording are wrong/too dark!
 The AMD encoder relies on OBS to feed it the proper color range and space, so you must make sure that YUV Color Range is set to Partial and YUV Color Space is set to .601 or .709, depending on resolution. The plugin actually tells OBS Studio what to use, but there are rare cases where it doesn't work right.
