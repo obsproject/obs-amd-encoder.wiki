@@ -14,6 +14,8 @@ Ever wondered if the question you bugged someone with has already been answered?
 * [I have the plugin, how do I use it now?](#q-i-have-the-plugin-how-do-i-use-it-now)
 * [There's too many options, what do they all do?](#q-theres-too-many-options-what-do-they-all-do)
 * [My settings keep getting changed!](#q-my-settings-keep-getting-changed)
+* [The quality doesn't match the bitrate set!](#q-the-quality-doesnt-match-the-bitrate-set)
+* [The encoder is ignoring my settings!](#q-the-encoder-is-ignoring-my-settings)
 
 ### Q: Why does this plugin exist?
 This plugin exists because the default Media Foundation implementation had massively varying results, often underperforming on systems or outright refusing to work.
@@ -83,6 +85,23 @@ OpenCL relies on your systems opencl.dll, which can exist multiple times if you 
 
 ### Q: My stream/recording is pixelated!
 There is a bug in AMDs current stable driver with VCE 2 encoding that prevents B-Pictures from working. Select View Mode 'Advanced' and then set B-Pictures Pattern to 0, then your stream/recording should be fine again.
+
+### Q: The quality doesn't match the bitrate set!
+You most likely have a VBV Buffer Strictness set too high or a VBV Buffer Size set too low, ideal values are around 70-85% or Bitrate/(FrameRate/4) kbits.
+
+### Q: The encoder is ignoring my settings!
+If you don't have a Preset selected and the encoder does this, you most likely failed to uninstall a Driver completely before. This happens and tools like DDU or AMDs Clean Uninstall Utlity won't be able to find the driver for removing it. I have written down the steps needed to solve this problem below:
+
+**Performing a clean Driver Install**
+
+1. Uninstall the AMD Driver normally
+2. Make sure that the Video Adapter in the Device Manager says "Microsoft Basic Display Adapter"
+3. Reboot to Safe Mode
+4. Navigate to C:\Windows\System32\DriverStore\FileRepository
+5. Delete the folders containing ativce0*.dat
+6. Reboot to Normal Mode
+7. Install latest AMD Driver again
+8. Reboot
 
 # This didn't help!
 Then continue on with [the Troubleshooting guide](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Troubleshooting-Guide)!
