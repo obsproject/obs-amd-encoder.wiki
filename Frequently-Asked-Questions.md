@@ -98,7 +98,7 @@ If you don't have a Preset selected and the encoder does this, you most likely f
 2. Make sure that the Video Adapter in the Device Manager says "Microsoft Basic Display Adapter"
 3. Reboot to Safe Mode
 4. Navigate to C:\Windows\System32\DriverStore\FileRepository
-5. Delete the folders containing ativce0*.dat
+5. Delete the folders containing ativce*.dat, amdave*.dll or ATIOD*.exe
 6. Reboot to Normal Mode
 7. Install latest AMD Driver again
 8. Reboot
