@@ -9,7 +9,7 @@ The first generation Video Coding Engine which supported YUV 4:2:0 for I & P Fra
 * APUS: Piledriver based, Trinity (AX - 5xxx), Richland(Ax 6xxxx)
 
 ## [VCE 2.0](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Hardware-VCE2.0)
-Second generation of the Video Coding Engine which added support for B-Frames in YUV 4:2:0 encoding and YUV 4:4:4 support for I-Frames.
+Second generation of the Video Coding Engine which added support for B-Frames in YUV 4:2:0 encoding.
 
 * GPUS: R7 260, R7 260X, R9 290, R9 290X, R9 295X2, R7 360, R9 390, R9 390X, HD 7790, HD 8770, R9 M280X, R9 295X (VCE Version 3.0), R9 M280X, R9 M385, R9 M285X, R9 M470, R9 M470X, FirePro 2nd Generation
 * APUS: Steamroller-Kaveri (AX - 7xxx), Steamroller-Godavai (AX 7xxx), Jaguar-Kabini, Jaguar-Temash, Puma-Beema, Puma-Mullins
