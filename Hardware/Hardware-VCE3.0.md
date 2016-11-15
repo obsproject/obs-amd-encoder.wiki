@@ -6,9 +6,12 @@ Is your GPU not listed? If you're on Version 1.1.3 or newer, submit an Issue wit
 ## Framerate Limits
 |           |   Speed | Balanced | Quality |
 |:---------:|--------:|---------:|--------:|
+| 3840x2160 |  46 FPS |   35 FPS |  27 FPS |
 | 1920x1080 | 159 FPS |  130 FPS |  95 FPS |
 |  1280x720 | 327 FPS |  268 FPS | 199 FPS |
 |  720x480  | 621 FPS |  572 FPS | 450 FPS |
+
+(Test above was done with PCI-E2.0 x4 mode, better results can be expected on PCI-E2.0 x16 mode)
 
 # Devices
 ## R9 285
