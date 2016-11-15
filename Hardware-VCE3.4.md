@@ -6,17 +6,11 @@ Is your GPU not listed? If you're on Version 1.1.3 or newer, submit an Issue wit
 ## Limits
 Accurate data is still missing, but the encoder sits inbetween VCE1.0 and VCE2.0 performance. This is most likely due to the HEVC encoder also taking up space.
 
-### Quality
-* 1920x1080, up to 60 FPS
-* 1280x720, 60 FPS
-
-### Balanced
-* 1920x1080, 60 FPS
-* 1280x720, 90 FPS
-
-### Speed
-* 1920x1080, 60 FPS
-* 1280x720, 120 FPS
+|           | Speed | Balanced | Quality |
+|-----------|-------|----------|---------|
+| 1920x1080 | 136   | 101      | 51      |
+| 1280x720  | 292   | 220      | 114     |
+| 720x480   | 611   | 512      | 284     |
 
 ## RX 480
 ```
