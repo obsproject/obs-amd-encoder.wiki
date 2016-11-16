@@ -23,7 +23,7 @@ Is your GPU not listed? If you're on Version 1.1.3 or newer, submit an Issue wit
 * Interlaced Supported: No
 
 # Limits
-All FPS values are to be read as "up to <x> FPS". There are no guarantees that you will achieve this value.  
+All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that you will achieve this value.  
 Tests were done without B-Pictures to achieve comparable values to other generations.
 
 ## R9 285
