@@ -7,6 +7,7 @@ Is your GPU not listed? If you're on Version 1.1.3 or newer, submit an Issue wit
 |           |   Speed | Balanced | Quality |
 |:---------:|--------:|---------:|--------:|
 | 3840x2160 |  35 FPS |   26 FPS |  18 FPS |
+| 2560x1440 |  80 FPS |   59 FPS |  33 FPS |
 | 1920x1080 | 136 FPS |  101 FPS |  51 FPS |
 |  1280x720 | 291 FPS |  220 FPS | 114 FPS |
 |  720x480  | 602 FPS |  519 FPS | 293 FPS |
