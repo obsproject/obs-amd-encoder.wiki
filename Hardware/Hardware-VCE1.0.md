@@ -3,21 +3,6 @@ Is your GPU not listed? If you're on Version 1.1.3 or newer, submit an Issue wit
 * GPUS: R5 240, R7 240, R7 250, R7 250E, R7 250X, R7 265, R9 270, R9 270X, R9 280, R9 280X, R5 330, R5 340, R7 340, R7 350, [R7 370](#r7-370), R7 370X, HD7700, HD7800, HD 7900, HD 8570 to HD 8990, HD 7700M to HD 7970M, HD 8000, RX M2xx, R5 M330 to R9 380, R9 M390, FirePro 1st Generation
 * APUS: Piledriver based, Trinity (AX - 5xxx), Richland(Ax 6xxxx)
 
-## Limits
-### Quality
-* 1920x1080, 30 FPS
-* 1280x720, 60 FPS
-
-### Balanced
-* 1920x1080, 48 FPS
-* 1280x720, 72 FPS
-
-### Speed
-* 1920x1080, 60 FPS
-* 1280x720, 90 FPS
-
-# Devices
-## R7 370
 ```
 Type | Acc.Type | Max Bitrate | Stream # | Max Profile | Max Level | BFrames | Ref. Frames | Layer # | FSM | Instance #
  AVC | Hardware |   100000000 |       16 |         100 |        51 |      No |    1 -   16 |       1 |  No |          1
@@ -33,4 +18,3 @@ Type |   Flow | Min. Res. | Max. Res. | S.I | Align | Formats | Memory Types
 HEVC |  Input |    0x   0 |    0x   0 |  No |     0 |         |            
 HEVC | Output |    0x   0 |    0x   0 |  No |     0 |         |
 ```
-
