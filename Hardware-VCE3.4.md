@@ -1,6 +1,6 @@
 Is your GPU not listed? If you're on Version 1.1.3 or newer, submit an Issue with your GPU (and full vendor-specific name) and the lastest OBS log!
 
-* GPUS: [RX 460](#rx-460), [RX 470](rx#470), [RX 480](#rx-480)
+* GPUS: [RX 460](#rx-460), [RX 470](#rx-470), [RX 480](#rx-480)
 * APUS: None
 
 # Capabilities
