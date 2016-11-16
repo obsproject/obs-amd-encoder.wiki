@@ -3,26 +3,55 @@ Is your GPU not listed? If you're on Version 1.1.3 or newer, submit an Issue wit
 * GPUS: [RX 460](#rx-460), [RX 470](rx#470), [RX 480](#rx-480)
 * APUS: None
 
-## Framerate Limits
-|           |   Speed | Balanced | Quality |
-|:---------:|--------:|---------:|--------:|
-| 3840x2160 |  35 FPS |   26 FPS |  18 FPS |
-| 2560x1440 |  80 FPS |   59 FPS |  33 FPS |
-| 1920x1080 | 136 FPS |  101 FPS |  51 FPS |
-|  1280x720 | 291 FPS |  220 FPS | 114 FPS |
-|  720x480  | 602 FPS |  519 FPS | 293 FPS |
+# Capabilities
+* Acceleration: Hardware
+* Profiles: High, Main, Baseline
+* Maximum Level: 5.2
+* B-Pictures Supported: No
+* Maximum Simultaneous Streams: 16
+
+## Input
+* Resolution: 64x64 - 4096x2160
+* Formats: NV12, YUV420P, YV12, BGRA, RGBA, ARGB
+* Memory Types: DX11, OpenCL, OpenGL, Host
+* Interlaced Supported: No
+
+## Output
+* Resolution: 64x64 - 4096x2160
+* Formats: NV12
+* Memory Types: DX11, OpenCL, OpenGL, Host
+* Interlaced Supported: No
+
+# Limits
+All FPS values are to be read as "up to <x> FPS". There are no guarantees that you will achieve this value.
 
 ## RX 480
-```
-Type | Acc.Type | Max Bitrate | Stream # | Max Profile | Max Level | BFrames | Ref. Frames | Layer # | FSM | Instance #
- AVC | Hardware |   100000000 |       16 |         100 |        52 |      No |    1 -   16 |       1 |  No |          1
- SVC | Hardware |   100000000 |       16 |         100 |        51 |      No |    1 -   16 |       3 |  No |          1
-HEVC |     None |           0 |        0 |           0 |         0 |      No |    0 -    0 |       0 |  No |          0
-```
-```
-Type |   Flow | Min. Res. | Max. Res. | S.I | Align | Formats | Memory Types
- AVC |  Input |   64x  64 | 4096x2160 |  No |    32 | NV12 (Native), YUV420P, YV12, BGRA, RGBA, ARGB | DX11 (Native), OPENCL, OPENGL, HOST
- AVC | Output |   64x  64 | 4096x2160 |  No |    32 | NV12 (Native) | DX11 (Native), OPENCL, OPENGL, HOST
- SVC |  Input |   64x  64 | 4096x2160 |  No |    32 | NV12 (Native), YUV420P, YV12, BGRA, RGBA, ARGB | DX11 (Native), OPENCL, OPENGL, HOST
- SVC | Output |   64x  64 | 4096x2160 |  No |    32 | NV12 (Native) | DX11 (Native), OPENCL, OPENGL, HOST
-```
+| Resolution |    Speed | Balanced |  Quality |
+|:----------:|---------:|---------:|---------:|
+|   160x120  | 2507 FPS | 2337 FPS | 2359 FPS |
+|   240x160  | 2464 FPS | 2212 FPS | 1752 FPS |
+|   256x160  | 2434 FPS | 2242 FPS | 1638 FPS |
+|   320x240  | 1926 FPS | 1642 FPS | 1162 FPS |
+|   480x320  | 1295 FPS | 1053 FPS |  661 FPS |
+|   640x460  |  786 FPS |  610 FPS |  369 FPS |
+|   640x480  |  764 FPS |  588 FPS |  356 FPS |
+|   854x480  |  592 FPS |  460 FPS |  273 FPS |
+|   800x600  |  511 FPS |  392 FPS |  231 FPS |
+|   960x540  |  477 FPS |  369 FPS |  218 FPS |
+|  1024x768  |  336 FPS |  257 FPS |  147 FPS |
+|  1280x720  |  296 FPS |  222 FPS |  126 FPS |
+|  1152x864  |  275 FPS |  208 FPS |  117 FPS |
+|  1280x800  |  265 FPS |  200 FPS |  113 FPS |
+|  1366x768  |  257 FPS |  197 FPS |  110 FPS |
+|  1280x1024 |  213 FPS |  160 FPS |   89 FPS |
+|  1440x900  |  213 FPS |  159 FPS |   89 FPS |
+|  1600x1200 |  149 FPS |  111 FPS |   61 FPS |
+|  1920x1080 |  138 FPS |  102 FPS |   56 FPS |
+|  2048x1080 |  129 FPS |   96 FPS |   53 FPS |
+|  1920x1200 |  125 FPS |   93 FPS |   51 FPS |
+|  1920x1440 |  105 FPS |   78 FPS |   43 FPS |
+|  1920x1920 |   79 FPS |   59 FPS |   32 FPS |
+|  2560x1440 |   79 FPS |   59 FPS |   32 FPS |
+|  3440x1440 |   59 FPS |   44 FPS |   24 FPS |
+|  3840x2160 |   35 FPS |   26 FPS |   18 FPS |
+|  4096x2160 |   33 FPS |   24 FPS |   17 FPS |
