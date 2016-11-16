@@ -31,7 +31,7 @@ All FPS values are to be read as "up to <x> FPS". There are no guarantees that y
 |   160x120  | 1849 FPS | 1957 FPS |  1735 FPS |
 |   240x160  | 1614 FPS | 1648 FPS |  1547 FPS |
 |   256x160  | 1641 FPS | 1506 FPS |  1592 FPS |
-|   320x240  | 1324 FPS | 1256 FPS | 1141- FPS |
+|   320x240  | 1324 FPS | 1256 FPS |  1141 FPS |
 |   480x320  |  860 FPS |  819 FPS |   735 FPS |
 |   640x460  |  509 FPS |  487 FPS |   432 FPS |
 |   640x480  |  495 FPS |  475 FPS |   417 FPS |
