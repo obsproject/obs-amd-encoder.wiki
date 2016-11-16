@@ -1,30 +1,16 @@
-The Plugin offers two different interfaces: A simple one for those just wanting to get it working quick and an advanced one for the quality freaks. Which one you use is up to you, it is generally recommended to always start with the Simple Interface.
-
-# H264 Encoder (AMD Advanced Media Framework)
-This is the interface aimed at those that just want to get it going, it provides presets and a cleaner version of the complete parameter setup. In Version 1.3.2.3 it looked like [this](http://cdn.xaymar.com/private/2016/10/obs64_2016-10-05_02-02-32.png).
+# View Mode: Basic
+The initial View Mode, users are recommended to start with this one
 
 ## Preset
 Fully configures the Encoder for a specific use case, useful if you just want to start off somewhere. Available Presets change over time and their exact settings can always be found in code or by applying it. Will continuously replace other settings until disabled again.
-
-## Keyframe Interval (Seconds)
-The interval at which Keyframes appear, it is generally recommended to keep this at 2 for streaming and 1 for recording.
 
 ## Quality Preset
 Favor Speed, stay Balanced or favor Quality. All three options provide different results, with Speed being closer to x264 ultrafast and Quality being closer to x264 fast.  
 Options: (best) Quality, Balanced, Speed (worst)
 
-## Profile, Profile Level
-Defines the h.264 Profile and Profile Level, which define encoding limits that the Encoder will rather strictly follow. Using the wrong Profile and Profile Level can result in drastic quality and streaming issues.  
+## Profile
+Defines the H.264 Profile, which define encoding limits that the Encoder will rather strictly follow. Using the wrong Profile and Profile Level can result in drastic quality and streaming issues.  
 Profile: Main for Twitch, High for YouTube.  
-
-| Level | Resolution@FPS |
-| --- | --- |
-| 4.1 | 1920x1080@30.0, 1280x720@68.3, 1024x768@80.0, 800x600@129.3, 640x480@172.0 |
-| 4.2 | 1920x1080@60.0, 1280x720@145.1, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
-| 5.0 | 1920x1080@72.3, 1280x720@163.8, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
-| 5.1 | 3840x2160@30.3, 1920x1080@120.5, 1280x720@172.0, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
-| 5.2 | 3840x2160@64.0, 1920x1080@172.0, 1280x720@172.0, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
-| ... | [For a full list, see Rec. ITU-T H.264 (02/2016), Page 304-306](https://www.itu.int/itu-t/recommendations/rec.aspx?rec=12904) |
 
 ## Rate Control Method
 Controls which rate control method is to be used. There are four total available RCMs:
@@ -38,19 +24,68 @@ Controls which rate control method is to be used. There are four total available
 Bitrate targets for Constant Bitrate (CBR) and Variable Bitrate (VBR, VBR_LAT).  
 Range: 10 - 100000.
 
-## I-Frame QP, P-Frame QP, B-Frame QP
+## I-/P-/B-Frame QP
 QP Values to use for Constant QP (CQP) rate control method.  
 Range: (best) 0 - 51 (worst).
 
-## Use Custom Buffer Size, Custom Buffer Size
-Allows overriding of the built in per-second buffer used to calculate the remaining data needed to reach the given settings. Big effect on Constant Bitrate (CBR), less effect on other rate control methods.  
-Range: 10 - 100000.  
-Recommended: 'Target Bitrate' or not set.  
+## Keyframe Interval
+The interval at which Keyframes appear, it is generally recommended to keep this at 2 for streaming and 1 for recording.
 
-## Initial Buffer Fullness
-Initial Buffer Fullness defines how full the VCE buffer is at the start of encoding.  
+## Debug
+
+# View Mode: Advanced
+## Target Bitrate
+## Peak Bitrate
+## VBV Buffer
+## VBV Buffer Strictness
+## VBV Buffer Size
+## Frame Skipping
+## Deblocking Filter
+If enabled, sets a flag in the output that the individual h.264 blocks may be smoothing together to reduce the blocking artifacts. Only affects the edges of the blocks, which can improve overall visual quality.
+
+## Device
+
+# View Mode: Expert
+## Profile Level
+| Level | Resolution@FPS |
+| --- | --- |
+| Automatic | Automatically chooses best available (Recommended Setting). |
+| 4.1 | 1920x1080@30.0, 1280x720@68.3, 1024x768@80.0, 800x600@129.3, 640x480@172.0 |
+| 4.2 | 1920x1080@60.0, 1280x720@145.1, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
+| 5.0 | 1920x1080@72.3, 1280x720@163.8, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
+| 5.1 | 3840x2160@30.3, 1920x1080@120.5, 1280x720@172.0, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
+| 5.2 | 3840x2160@64.0, 1920x1080@172.0, 1280x720@172.0, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
+| ... | [For a full list, see Rec. ITU-T H.264 (02/2016), Page 304-306](https://www.itu.int/itu-t/recommendations/rec.aspx?rec=12904) |
+
+## VBV Buffer Fullness
+VBV Buffer Fullness defines how full the VCE buffer is at the start of encoding.  
 Range: (empty) 0% - 100% (full).  
 Recommended: 100%
+
+## Enforce HRD Compatibility
+If enabled, limits the QP variation within a frame so that weaker devices and devices that use a stricter decoder can decode properly.
+
+**Warning:** *This setting will affect the overall quality and compression of the output negatively since changes can't be represented as good as with it disabled. Only enable if absolutely necessary.*
+
+## Motion Estimation
+## CABAC
+Experimental parameter that allows enabling and disabling CABAC entropy coding. Not supported by many decoders, streaming servers, file formats (FLV, ...), protocols (RTMP, HTTP) and editing software. Only YouTube recommends using CABAC, but use with caution anyway.
+
+## Use OpenCL
+
+# View Mode: Master
+Using this View Mode will disqualify you from any support. You have been warned.
+## Usage
+## Maximum LTR Frames
+## Maximum Access Unit Size
+## IDR Period (Replaces Keyframe Interval)
+## Intra-Refresh Number of Macroblocks Per Slot
+## Scan Type
+## Unlock Properties
+
+
+
+## Initial Buffer Fullness
 
 ## Filler Data
 If enabled, tells Constant Bitrate (CBR) to fill up the remaining buffer with filler data so that it meets the 'Target Bitrate'. No effect on any other Rate Control Methods.
@@ -73,12 +108,8 @@ Delta QP from the P-Frame QP to use for B-Frames. Used to further control compre
 **Warning:** *Incorrect values can cause slower encoding and worse quality! Modify with caution.*
 
 ## Deblocking Filter (Advanced)
-If enabled, sets a flag in the output that the individual h.264 blocks may be smoothing together to reduce the blocking artifacts. Only affects the edges of the blocks, which can improve overall visual quality.
 
 ## Enforce HRD Compatibility (Advanced)
-If enabled, limits the QP variation within a frame so that weaker devices and devices that use a stricter decoder can decode properly.
-
-**Warning:** *This setting will affect the overall quality and compression of the output negatively since changes can't be represented as good as with it disabled. Only enable if absolutely necessary.*
 
 ## Memory Type (Expert)
 Which Backend to use for the plugin, defaults to Host for maximum speed until OBS support for shared DirectX and OpenGL devices and surfaces is implemented.
@@ -102,6 +133,5 @@ Experimental parameter that allows you to override the automatically calculated 
 **Warning:** *Extreme impact on Quality and Compression! __No support if changed.__ Do not change this option unless you know what you are doing! Here there be dragons!*
 
 ## Context Adaptive Binary Arithmetic Coding (CABAC)
-Experimental parameter that allows enabling and disabling CABAC entropy coding. Not supported by many decoders, streaming servers, file formats (FLV, ...), protocols (RTMP, HTTP) and editing software. Only YouTube recommends using CABAC, but use with caution anyway.
 
 **Warning:** *Unexpected behavior may happen if you use this! __No support if changed.__ Do not change this option unless you know what you are doing! Here there be dragons!*
