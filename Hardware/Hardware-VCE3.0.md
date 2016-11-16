@@ -28,6 +28,7 @@ Tests were done without B-Pictures to achieve comparable values to other generat
 
 ## R9 285
 Card was connected with PCI-E 2.0 x4 instead of PCI-E 2.0 x16.
+
 | Resolution |    Speed | Balanced |  Quality |
 |:----------:|---------:|---------:|---------:|
 |   160x120  | 2390 FPS | 2268 FPS | 2058 FPS |
