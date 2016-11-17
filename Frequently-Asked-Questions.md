@@ -4,7 +4,7 @@ Ever wondered if the question you bugged someone with has already been answered?
 
 * [Q&A for the Basics](#basics)
 * [Q&A for Problems & Solutions](#problems--solutions)
-* [Q&A for Other Stuff](#other)
+* [Q&A for Other Stuff](#other-stuff)
 
 ## Basics
 * [Why does this plugin exist?](#q-why-does-this-plugin-exist)
@@ -13,7 +13,6 @@ Ever wondered if the question you bugged someone with has already been answered?
 * [Is this free? Can I use this in commercial environments?](#q-is-this-free-can-i-use-this-in-commercial-environments)
 * [I have the plugin, how do I use it now?](#q-i-have-the-plugin-how-do-i-use-it-now)
 * [There's too many options, what do they all do?](#q-theres-too-many-options-what-do-they-all-do)
-* [My settings keep getting changed!](#q-my-settings-keep-getting-changed)
 
 ### Q: Why does this plugin exist?
 This plugin exists because the default Media Foundation implementation had massively varying results, often underperforming on systems or outright refusing to work.
@@ -34,14 +33,8 @@ It's integrated with both Output Modes in OBS Studio. In simple mode select 'Har
 ### Q: There's too many options, what do they all do?
 Good that you asked, since starting with 1.4 you can now hover over the option itself to learn more about it in a tooltip. On versions before 1.4, this [wiki page](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Configuration) might be of help.
 
-### Q: My settings keep getting changed!
-You probably have a preset selected, which will constantly overwrite your settings with the ones from the preset. Some presets allow you to change the Bitrate within certain limits while others are more strict about that.
-
-* Twitch: Bitrate within 1 and 4 mbit
-* YouTube: Bitrate within 1 and 25 mbit
-* Recording: Bitrate must be above 10 mbit
-
 ## Problems & Solutions
+* [My settings keep getting changed!](#q-my-settings-keep-getting-changed)
 * [Colors in my Stream/Recording are wrong/too dark!](#q-colors-in-my-streamrecording-are-wrongtoo-dark)
 * [I want to get the same quality as x264!](#q-i-want-to-get-the-same-quality-as-x264)
 * [The output isn't in the same Framerate I set OBS Studio to!](#q-the-output-isnt-in-the-same-framerate-i-set-obs-studio-to)
@@ -51,7 +44,13 @@ You probably have a preset selected, which will constantly overwrite your settin
 * [OpenCL does not work!](#q-opencl-does-not-work)
 * [My stream/recording is pixelated!](#q-my-streamrecording-is-pixelatedblocky)
 * [The quality doesn't match the bitrate set!](#q-the-quality-doesnt-match-the-bitrate-set)
-* [The encoder is ignoring my settings!](#q-the-encoder-is-ignoring-my-settings)
+
+### Q: My settings keep getting changed!
+You probably have a preset selected, which will constantly overwrite your settings with the ones from the preset. Some presets allow you to change the Bitrate within certain limits while others are more strict about that.
+
+* Twitch: Bitrate within 1 and 4 mbit
+* YouTube: Bitrate within 1 and 25 mbit
+* Recording: Bitrate must be above 10 mbit
 
 ### Q: Colors in my Stream/Recording are wrong/too dark!
 The AMD encoder relies on OBS to feed it the proper color range and space, so you must make sure that YUV Color Range is set to Partial and YUV Color Space is set to .601 or .709, depending on resolution. The plugin actually tells OBS Studio what to use, but there are rare cases where it doesn't work right.
@@ -89,21 +88,26 @@ If you are using an APU with the stable (16.9.2 at the time of writing) drivers,
 ### Q: The quality doesn't match the bitrate set!
 You most likely have a VBV Buffer Strictness set too high or a VBV Buffer Size set too low, ideal values are around 70-85% or Bitrate/(FrameRate/4) kbits.
 
-### Q: The encoder is ignoring my settings!
-If you don't have a Preset selected and the encoder does this, you most likely failed to uninstall a Driver completely before. This happens and tools like DDU or AMDs Clean Uninstall Utlity won't be able to find the driver for removing it. I have written down the steps needed to solve this problem below:
+### Q: The encoder isn't using my settings!
+If you don't have a preset selected, you might have a broken AMD Driver install. These can happen and the simplest solution is to do a full clean uninstall. See the entry for this in [Other Stuff](#other-stuff).
 
-**Performing a clean Driver Install**
+## Other Stuff
+* [Q: How do I perform a full clean uninstall of the AMD Driver?](#q-how-do-i-perform-a-full-clean-uninstall-of-the-amd-driver)
 
-1. Uninstall the AMD Driver normally
-2. Make sure that the Video Adapter in the Device Manager says "Microsoft Basic Display Adapter"
-3. Reboot to Safe Mode
-4. Navigate to C:\Windows\System32\DriverStore\FileRepository
-5. Delete the folders containing ativce*.dat, amdave*.dll or ATIOD*.exe
-6. Reboot to Normal Mode
-7. Install latest AMD Driver again
-8. Reboot
+### Q: How do I perform a full clean uninstall of the AMD Driver?
+When everything else fails and you still experience issues with the AMD encoder, a full clean uninstall and reinstall will often help. Here's how to do it:
 
-## Other
+1. Uninstall the AMD driver normally.
+2. Reboot to Safe Mode.
+3. Navigate to C:\Windows\System32\DriverStore\FileRepository
+4. Search for ativce, amdave or ATIOD.
+5. If you get any results, right click on them and click "Open file location".
+6. Go up one directory, you should now have the directory selected that contains the file.
+7. If the directory starts with "c030", change the Security settings to allow "Everyone" full control.
+8. Delete the directory.
+9. Repeat 3-8 until no more results show up.
+10. Reboot to Normal Mode and hope you didn't mess up.
+11. Install the AMD Driver normally again.
 
 # This didn't help!
 Then continue on with [the Troubleshooting guide](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Troubleshooting-Guide)!
