@@ -13,6 +13,7 @@ Ever wondered if the question you bugged someone with has already been answered?
 * [Is this free? Can I use this in commercial environments?](#q-is-this-free-can-i-use-this-in-commercial-environments)
 * [I have the plugin, how do I use it now?](#q-i-have-the-plugin-how-do-i-use-it-now)
 * [There's too many options, what do they all do?](#q-theres-too-many-options-what-do-they-all-do)
+* [Is it possible to achieve x264 quality with this?](#q-is-it-possible-to-achieve-x264-quality-with-this)
 
 ### Q: Why does this plugin exist?
 This plugin exists because the default Media Foundation implementation had massively varying results, often underperforming on systems or outright refusing to work.
@@ -33,7 +34,11 @@ It's integrated with both Output Modes in OBS Studio. In simple mode select 'Har
 ### Q: There's too many options, what do they all do?
 Good that you asked, since starting with 1.4 you can now hover over the option itself to learn more about it in a tooltip. On versions before 1.4, this [wiki page](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Configuration) might be of help.
 
+### Q: Is it possible to achieve x264 quality with this?
+Unfortunately not yet. Hardware encoding is primarily meant for speed instead of quality, so it will be a long time before any vendor can match the quality of x264. If AMD, Intel or NVidia ever were to fully open source their encoder and allow outside people to create their own kernel/runtime, then we might see improvements in the future. At the moment, no vendor currently has their encoder fully open sourced.
+
 ## Problems & Solutions
+
 * [My settings keep getting changed!](#q-my-settings-keep-getting-changed)
 * [Colors in my Stream/Recording are wrong/too dark!](#q-colors-in-my-streamrecording-are-wrongtoo-dark)
 * [I want to get the same quality as x264!](#q-i-want-to-get-the-same-quality-as-x264)
@@ -56,7 +61,7 @@ You probably have a preset selected, which will constantly overwrite your settin
 The AMD encoder relies on OBS to feed it the proper color range and space, so you must make sure that YUV Color Range is set to Partial and YUV Color Space is set to .601 or .709, depending on resolution. The plugin actually tells OBS Studio what to use, but there are rare cases where it doesn't work right.
 
 ### Q: I want to get the same quality as x264!
-It's not possible to get the same quality as x264, but you can get very close by using B-Pictures if available and increasing the bitrate by ~200-500kbit over what you would have used for x264.
+It's not possible to get the same quality as x264, but you can get closer by increasing the bitrate slightly. An increase of ~200-500kbit over what you would have used for x264 should get you closer.
 
 ### Q: The output isn't in the same Framerate I set OBS Studio to!
 Make sure that you have disabled 'Frame Skipping' and that you don't get any 'Encoding overloaded!' messages, otherwise you might end up with a Variable Framerate file. The steps to solving the 'Encoding overloaded!' message usually include reducing the load on the encoder.
