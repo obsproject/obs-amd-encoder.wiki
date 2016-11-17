@@ -4,7 +4,7 @@ Ever wondered if the question you bugged someone with has already been answered?
 
 * [Q&A for the Basics](#basics)
 * [Q&A for Problems & Solutions](#problems--solutions)
-* [Q&A for Other Stuff](#other-stuff)
+* [Q&A for Other Stuff](#other)
 
 ## Basics
 * [Why does this plugin exist?](#q-why-does-this-plugin-exist)
