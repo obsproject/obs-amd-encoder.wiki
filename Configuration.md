@@ -28,14 +28,16 @@ Range: 10 - 100000.
 QP Values to use for Constant QP (CQP) rate control method.  
 Range: (best) 0 - 51 (worst).
 
+## Filler Data
+If enabled, tells Constant Bitrate (CBR) to fill up the remaining buffer with filler data so that it meets the 'Target Bitrate'. No effect on any other Rate Control Methods.
+
 ## Keyframe Interval
 The interval at which Keyframes appear, it is generally recommended to keep this at 2 for streaming and 1 for recording.
 
 ## Debug
+When enabled the encoder will log additional debug information. Keep this on disabled unless you're encountering issues and need support.
 
 # View Mode: Advanced
-## Target Bitrate
-## Peak Bitrate
 ## VBV Buffer
 ## VBV Buffer Strictness
 ## VBV Buffer Size
@@ -44,18 +46,11 @@ The interval at which Keyframes appear, it is generally recommended to keep this
 If enabled, sets a flag in the output that the individual h.264 blocks may be smoothing together to reduce the blocking artifacts. Only affects the edges of the blocks, which can improve overall visual quality.
 
 ## Device
+Which Device to use for encoding in a multi-GPU system. Very experimental at the moment.
 
 # View Mode: Expert
 ## Profile Level
-| Level | Resolution@FPS |
-| --- | --- |
-| Automatic | Automatically chooses best available (Recommended Setting). |
-| 4.1 | 1920x1080@30.0, 1280x720@68.3, 1024x768@80.0, 800x600@129.3, 640x480@172.0 |
-| 4.2 | 1920x1080@60.0, 1280x720@145.1, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
-| 5.0 | 1920x1080@72.3, 1280x720@163.8, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
-| 5.1 | 3840x2160@30.3, 1920x1080@120.5, 1280x720@172.0, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
-| 5.2 | 3840x2160@64.0, 1920x1080@172.0, 1280x720@172.0, 1024x768@172.0, 800x600@172.0, 640x480@172.0 |
-| ... | [For a full list, see Rec. ITU-T H.264 (02/2016), Page 304-306](https://www.itu.int/itu-t/recommendations/rec.aspx?rec=12904) |
+Which H.264 Profile Level to use for encoding, always leave this on Automatic. See [ITU-T H.264](https://www.itu.int/itu-t/recommendations/rec.aspx?rec=12904) for a list of supported Resolutions and Framerates.
 
 ## VBV Buffer Fullness
 VBV Buffer Fullness defines how full the VCE buffer is at the start of encoding.  
@@ -72,6 +67,7 @@ If enabled, limits the QP variation within a frame so that weaker devices and de
 Experimental parameter that allows enabling and disabling CABAC entropy coding. Not supported by many decoders, streaming servers, file formats (FLV, ...), protocols (RTMP, HTTP) and editing software. Only YouTube recommends using CABAC, but use with caution anyway.
 
 ## Use OpenCL
+If enabled, the encoder will use OpenCL for the transfer from and to GPU memory.
 
 # View Mode: Master
 Using this View Mode will disqualify you from any support. You have been warned.
@@ -82,13 +78,15 @@ Using this View Mode will disqualify you from any support. You have been warned.
 ## Intra-Refresh Number of Macroblocks Per Slot
 ## Scan Type
 ## Unlock Properties
+Unlocks Bitrate, Buffer Size and Keyframe Interval to their full range.
 
+----
 
+# WIP: To be rewritten below this line.
 
 ## Initial Buffer Fullness
 
 ## Filler Data
-If enabled, tells Constant Bitrate (CBR) to fill up the remaining buffer with filler data so that it meets the 'Target Bitrate'. No effect on any other Rate Control Methods.
 
 ## B-Picture Pattern (Advanced, only available if supported)
 Defines how many B-Pictures should be used to encode. Generally, more B-Pictures mean higher quality but slower encoding. For VCE 2 cards, it is recommended to set this to 0 as there is a Driver bug causing issues.  
