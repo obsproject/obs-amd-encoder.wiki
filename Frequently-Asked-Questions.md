@@ -49,6 +49,7 @@ Unfortunately not yet. Hardware encoding is primarily meant for speed instead of
 * [OpenCL does not work!](#q-opencl-does-not-work)
 * [My stream/recording is pixelated!](#q-my-streamrecording-is-pixelatedblocky)
 * [The quality doesn't match the bitrate set!](#q-the-quality-doesnt-match-the-bitrate-set)
+* [The encoder isn't using my settings!](#q-the-encoder-isnt-using-my-settings)
 
 ### Q: My settings keep getting changed!
 You probably have a preset selected, which will constantly overwrite your settings with the ones from the preset. Some presets allow you to change the Bitrate within certain limits while others are more strict about that.
