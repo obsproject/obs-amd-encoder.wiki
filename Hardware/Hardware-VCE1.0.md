@@ -1,5 +1,3 @@
-Is your GPU not listed? If you're on Version 1.1.3 or newer, submit an Issue with your GPU (and full vendor-specific name) and the lastest OBS log!
-
 # Capabilities
 * Acceleration: Hardware
 * Profiles: High, Main, Baseline
@@ -24,6 +22,7 @@ All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that
 
 * [HD 7950](#hd-7950)
 
+If your GPU is not yet listed, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.4.2.3/VCESpeedTest_2016-11-16.7z) and submit an Issue to have it listed.
 
 ## HD 7950
 | Resolution |    Speed | Balanced |  Quality |
