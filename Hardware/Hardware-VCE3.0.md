@@ -18,8 +18,7 @@
 * Interlaced Supported: No
 
 # Limits
-All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that you will achieve this value.  
-Tests were done without B-Pictures to achieve comparable values to other generations.
+All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that you will achieve this value. Tests were done without B-Pictures to achieve comparable values to other generations.
 
 * [R9 285](#r9-285)
 
