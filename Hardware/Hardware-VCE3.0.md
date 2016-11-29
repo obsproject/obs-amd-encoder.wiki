@@ -21,6 +21,7 @@
 All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that you will achieve this value. Tests were done without B-Pictures to achieve comparable values to other generations.
 
 * [R9 285](#r9-285)
+* [R9 380](#r9-380)
 * [R9 Fury X](#r9-fury-x)
 
 If your GPU is not yet listed, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.4.2.3/VCESpeedTest_2016-11-16.7z) and submit an Issue to have it listed.
@@ -55,6 +56,37 @@ If your GPU is not yet listed, you can [run the test yourself](https://github.co
 |  3440x1440 |  133 FPS |  107 FPS |   73 FPS |
 |  3840x2160 |   88 FPS |   67 FPS |   45 FPS |
 |  4096x2160 |   83 FPS |   63 FPS |   42 FPS |
+
+## R9 380
+| Resolution |    Speed | Balanced |  Quality |
+|:----------:|---------:|---------:|---------:|
+|   160x120  | 2366 FPS | 2283 FPS | 2054 FPS |
+|   240x160  | 2208 FPS | 1991 FPS | 1692 FPS |
+|   256x160  | 2179 FPS | 1999 FPS | 1628 FPS |
+|   320x240  | 1913 FPS | 1710 FPS | 1331 FPS |
+|   480x320  | 1540 FPS | 1347 FPS |  960 FPS |
+|   640x460  | 1167 FPS |  979 FPS |  632 FPS |
+|   640x480  | 1153 FPS |  969 FPS |  626 FPS |
+|   800x600  |  898 FPS |  731 FPS |  447 FPS |
+|   854x480  |        - |        - |        - |
+|   960x540  |  845 FPS |  686 FPS |  415 FPS |
+|  1024x768  |  654 FPS |  521 FPS |  304 FPS |
+|  1152x864  |  551 FPS |  434 FPS |  249 FPS |
+|  1280x720  |  570 FPS |  449 FPS |  259 FPS |
+|  1280x800  |  536 FPS |  423 FPS |  242 FPS |
+|  1280x1024 |  450 FPS |  352 FPS |  197 FPS |
+|  1366x768  |        - |        - |        - |
+|  1440x900  |  440 FPS |  342 FPS |  193 FPS |
+|  1600x1200 |  328 FPS |  252 FPS |  139 FPS |
+|  1920x1080 |  303 FPS |  232 FPS |  128 FPS |
+|  1920x1200 |  278 FPS |  213 FPS |  116 FPS |
+|  1920x1440 |  240 FPS |  184 FPS |  100 FPS |
+|  1920x1920 |  189 FPS |  143 FPS |   77 FPS |
+|  2048x1080 |  293 FPS |  226 FPS |  157 FPS |
+|  2560x1440 |  188 FPS |  144 FPS |   99 FPS |
+|  3440x1440 |  143 FPS |  109 FPS |   74 FPS |
+|  3840x2160 |   89 FPS |   67 FPS |   45 FPS |
+|  4096x2160 |   83 FPS |   63 FPS |   43 FPS |
 
 ## Fury X
 | Resolution |    Speed | Balanced |  Quality |
