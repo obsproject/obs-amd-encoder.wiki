@@ -21,12 +21,11 @@
 All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that you will achieve this value. Tests were done without B-Pictures to achieve comparable values to other generations.
 
 * [R9 285](#r9-285)
+* [R9 Fury X](#r9-fury-x)
 
 If your GPU is not yet listed, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.4.2.3/VCESpeedTest_2016-11-16.7z) and submit an Issue to have it listed.
 
 ## R9 285
-Card was connected with PCI-E 2.0 x4 instead of PCI-E 2.0 x16.
-
 | Resolution |    Speed | Balanced |  Quality |
 |:----------:|---------:|---------:|---------:|
 |   160x120  | 2390 FPS | 2268 FPS | 2058 FPS |
@@ -56,3 +55,34 @@ Card was connected with PCI-E 2.0 x4 instead of PCI-E 2.0 x16.
 |  3440x1440 |  133 FPS |  107 FPS |   73 FPS |
 |  3840x2160 |   88 FPS |   67 FPS |   45 FPS |
 |  4096x2160 |   83 FPS |   63 FPS |   42 FPS |
+
+## Fury X
+| Resolution |    Speed | Balanced |  Quality |
+|:----------:|---------:|---------:|---------:|
+|   160x120  | 2778 FPS | 2637 FPS | 2186 FPS |
+|   240x160  | 2489 FPS | 2091 FPS | 1830 FPS |
+|   256x160  | 1898 FPS | 1822 FPS | 1570 FPS |
+|   320x240  | 1864 FPS | 1435 FPS | 1234 FPS |
+|   480x320  | 1415 FPS | 1188 FPS |  784 FPs |
+|   640x460  |  929 FPS |  740 FPS |  449 FPS |
+|   640x480  |  920 FPS |  734 FPS |  442 FPS |
+|   800x600  |  642 FPS |  505 FPS |  294 FPS |
+|   854x480  |  735 FPS |  578 FPS |  339 FPS |
+|   960x540  |  607 FPS |  476 FPS |  276 FPS |
+|  1024x768  |  431 FPS |  334 FPS |  188 FPS |
+|  1152x864  |  351 FPS |  270 FPS |  150 FPS |
+|  1280x720  |  371 FPS |  286 FPS |  160 FPS |
+|  1280x800  |  343 FPS |  263 FPS |  146 FPS |
+|  1280x1024 |  275 FPS |  210 FPS |  115 FPS |
+|  1366x768  |  336 FPS |  257 FPS |  143 FPS |
+|  1440x900  |  272 FPS |  207 FPS |  114 FPS |
+|  1600x1200 |  192 FPS |  146 FPS |   79 FPS |
+|  1920x1080 |  179 FPS |  136 FPS |   73 FPS |
+|  1920x1200 |  162 FPS |  122 FPS |   66 FPS |
+|  1920x1440 |  137 FPS |  104 FPS |   56 FPS |
+|  1920x1920 |  104 FPS |   78 FPS |   42 FPS |
+|  2048x1080 |  169 FPS |  129 FPS |   88 FPS |
+|  2560x1440 |  105 FPS |   79 FPS |   54 FPS |
+|  3440x1440 |   78 FPS |   59 FPS |   40 FPS |
+|  3840x2160 |   47 FPS |  35 FPS  |   24 FPS |
+|  4096x2160 |   44 FPS |   33 FPS |   22 FPS |
