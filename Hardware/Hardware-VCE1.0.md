@@ -21,6 +21,7 @@
 All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that you will achieve this value.
 
 * [HD 7950](#hd-7950)
+* [HD 7970 Ghz Edition](#hd-7970-ghz-edition)
 
 If your GPU is not yet listed, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.4.2.3/VCESpeedTest_2016-11-16.7z) and submit an Issue to have it listed.
 
@@ -49,8 +50,29 @@ If your GPU is not yet listed, you can [run the test yourself](https://github.co
 |  1920x1200 |   80 FPS |   69 FPS |   41 FPS |
 |  1920x1440 |   66 FPS |   58 FPS |   34 FPS |
 |  1920x1920 |   50 FPS |   43 FPS |   26 FPS |
-|  2048x1080 |    - FPS |    - FPS |    - FPS |
-|  2560x1440 |    - FPS |    - FPS |    - FPS |
-|  3440x1440 |    - FPS |    - FPS |    - FPS |
-|  3840x2160 |    - FPS |    - FPS |    - FPS |
-|  4096x2160 |    - FPS |    - FPS |    - FPS |
+
+## HD 7970 Ghz Edition
+| Resolution |    Speed | Balanced |  Quality |
+|:----------:|---------:|---------:|---------:|
+|   160x120  | 2548 FPS | 2939 FPS | 2528 FPS |
+|   240x160  | 1990 FPS | 1933 FPS | 1539 FPS |
+|   256x160  | 1968 FPS | 1866 FPS | 1491 FPS |
+|   320x240  | 1454 FPS | 1343 FPS |  948 FPS |
+|   480x320  |  883 FPS |  799 FPS |  543 FPS |
+|   640x460  |  529 FSP |  469 FPS |  300 FPS |
+|   640x480  |  512 FPS |  455 FPS |  292 FPS |
+|   800x600  |  337 FPS |  299 FPS |  189 FPS |
+|   854x480  |  390 FPS |  350 FPS |  219 FPS |
+|   960x540  |  321 FPS |  283 FPS |  177 FPS |
+|  1024x768  |  220 FPS |  193 FPS |  119 FPS |
+|  1152x864  |  176 FPS |  154 FPS |   94 FPS |
+|  1280x720  |  190 FPS |  166 FPS |  102 FPS |
+|  1280x800  |  171 FPS |  150 FPS |   92 FPS |
+|  1280x1024 |  135 FPS |  118 FPS |   72 FPS |
+|  1366x768  |  161 FPS |  142 FPS |   90 FPS |
+|  1440x900  |  135 FPS |  119 FPS |   73 FPS |
+|  1600x1200 |   94 FPS |   82 FPS |   49 FPS |
+|  1920x1080 |   87 FPS |   76 FPS |   45 FPS |
+|  1920x1200 |   78 FPS |   68 FPS |   41 FPS |
+|  1920x1440 |   65 FPS |   57 FPS |   34 FPS |
+|  1920x1920 |   49 FPS |   43 FPS |   26 FPS |
