@@ -33,6 +33,7 @@ Ah well, here is what I'll need from you:
 * Currently Installed OBS Version
 * Currently Installed Plugin Version
 * Currently installed AMD Driver (if beta/preview version, include full download name)
+* Latest log file
 * Log Files for each Video included in the Issue with Debug Tracing active
 * Full Description of the Issue
 * If a crash happened, include the crash log.
