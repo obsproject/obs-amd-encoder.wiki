@@ -20,11 +20,38 @@
 # Limits
 All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that you will achieve this value.
 
+* [HD 7730](#hd-7730)
 * [HD 7750](#hd-7750)
 * [HD 7950](#hd-7950)
 * [HD 7970 Ghz Edition](#hd-7970-ghz-edition)
 
 If your GPU is not yet listed, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.4.2.3/VCESpeedTest_2016-11-16.7z) and submit an Issue to have it listed.
+
+## HD 7730
+| Resolution |    Speed | Balanced |  Quality |
+|:----------:|---------:|---------:|---------:|
+|   160x120  | 1132 FPS | 1785 FPS | 1639 FPS |
+|   240x160  | 1777 FPS | 2209 FPS | 1481 FPS |
+|   256x160  | 2214 FPS | 2040 FPS | 1483 FPS |
+|   320x240  | 1563 FPS | 1442 FPS | 1028 FPS |
+|   480x320  |  955 FPS |  810 FPS |  562 FPS |
+|   640x460  |  539 FPS |  474 FPS |  307 FPS |
+|   640x480  |  529 FPS |  472 FPS |  298 FPS |
+|   800x600  |  349 FPS |  306 FPS |  191 FPS |
+|   854x480  |  397 FPS |  353 FPS |  226 FPS |
+|   960x540  |  329 FPS |  291 FPS |  180 FPS |
+|  1024x768  |  226 FPS |  197 FPS |  121 FPS |
+|  1152x864  |  180 FPS |  157 FPS |   96 FPS |
+|  1280x720  |  194 FPS |  168 FPS |  104 FPS |
+|  1280x800  |  174 FPS |  153 FPS |   93 FPS |
+|  1280x1024 |  138 FPS |  120 FPS |   73 FPS |
+|  1366x768  |  166 FPS |  145 FPS |   89 FPS |
+|  1440x900  |  134 FPS |  117 FPS |   72 FPS |
+|  1600x1200 |   95 FPS |   83 FPS |   50 FPS |
+|  1920x1080 |   86 FPS |   75 FPS |   45 FPS |
+|  1920x1200 |   79 FPS |   69 FPS |   41 FPS |
+|  1920x1440 |   66 FPS |   57 FPS |   35 FPS |
+|  1920x1920 |   50 FPS |   43 FPS |   26 FPS |
 
 ## HD 7750
 | Resolution |    Speed | Balanced |  Quality |
