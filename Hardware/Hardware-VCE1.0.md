@@ -24,7 +24,7 @@ All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that
 * [HD 7750](#hd-7750)
 * [HD 7950](#hd-7950)
 * [HD 7970 Ghz Edition](#hd-7970-ghz-edition)
-* [R9 270X](#r9-270X)
+* [R9 270X](#r9-270x)
 * [R7 370](#r7-370)
 
 If your GPU is not yet listed, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.4.2.3/VCESpeedTest_2016-11-16.7z) and submit an Issue to have it listed.
