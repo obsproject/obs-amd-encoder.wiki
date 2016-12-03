@@ -6,11 +6,11 @@ Fully configures the Encoder for a specific use case, useful if you just want to
 
 ## Quality Preset
 Favor Speed, stay Balanced or favor Quality. All three options provide different results, with Speed being closer to x264 ultrafast and Quality being closer to x264 fast.  
-Options: (best) Quality, Balanced, Speed (worst)
+Options: (best, slowest) Quality, Balanced, Speed (worst, fastest)
 
 ## Profile
 Defines the H.264 Profile, which define encoding limits that the Encoder will rather strictly follow. Using the wrong Profile and Profile Level can result in drastic quality and streaming issues.  
-Profile: Main for Twitch, High for YouTube.  
+Options: (best) High, Constrained High, Main, Baseline, Constrained Baseline (worst)
 
 ## Rate Control Method
 Controls which rate control method is to be used. There are four total available RCMs:
@@ -22,7 +22,7 @@ Controls which rate control method is to be used. There are four total available
 
 ## Target Bitrate, Peak Bitrate
 Bitrate targets for Constant Bitrate (CBR) and Variable Bitrate (VBR, VBR_LAT).  
-Range: 10 - 100000.
+Range: 10 - 100000 kbit.
 
 ## I-/P-/B-Frame QP
 QP Values to use for Constant QP (CQP) rate control method.  
@@ -38,6 +38,9 @@ The interval at which Keyframes appear, it is generally recommended to keep this
 When enabled the encoder will log additional debug information. Keep this on disabled unless you're encountering issues and need support.
 
 # View Mode: Advanced
+## Minimum/Maximum QP
+
+
 ## VBV Buffer
 ## VBV Buffer Strictness
 ## VBV Buffer Size
