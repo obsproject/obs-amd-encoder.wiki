@@ -24,6 +24,7 @@ All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that
 * [HD 7750](#hd-7750)
 * [HD 7950](#hd-7950)
 * [HD 7970 Ghz Edition](#hd-7970-ghz-edition)
+* [R9 270X](#r9-270X)
 * [R7 370](#r7-370)
 
 If your GPU is not yet listed, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.4.2.3/VCESpeedTest_2016-11-16.7z) and submit an Issue to have it listed.
@@ -131,6 +132,32 @@ If your GPU is not yet listed, you can [run the test yourself](https://github.co
 |  1920x1200 |   78 FPS |   68 FPS |   41 FPS |
 |  1920x1440 |   65 FPS |   57 FPS |   34 FPS |
 |  1920x1920 |   49 FPS |   43 FPS |   26 FPS |
+
+## R9 270X
+| Resolution |    Speed | Balanced |  Quality |
+|:----------:|---------:|---------:|---------:|
+|   160x120  | 1772 FPS | 1772 FPS | 1705 FPS |
+|   240x160  | 2113 FPS | 2031 FPS | 1539 FPS |
+|   256x160  | 2040 FPS | 2015 FPS | 1505 FPS |
+|   320x240  | 1474 FPS | 1382 FPS |  994 FPS |
+|   480x320  |  931 FPS |  834 FPS |  561 FPS |
+|   640x460  |  554 FPS |  489 FPS |  309 FPS |
+|   640x480  |  534 FPS |  471 FPS |  298 FPS |
+|   800x600  |  350 FPS |  308 FPS |  193 FPS |
+|   854x480  |  404 FPS |  357 FPS |  226 FPS |
+|   960x540  |  332 FPS |  291 FPS |  180 FPS |
+|  1024x768  |  226 FPS |  197 FPS |  121 FPS |
+|  1152x864  |  181 FPS |  157 FPS |   96 FPS |
+|  1280x720  |  194 FPS |  170 FPS |  103 FPS |
+|  1280x800  |  176 FPS |  153 FPS |   93 FPS |
+|  1280x1024 |  139 FPS |  121 FPS |   73 FPS |
+|  1366x768  |  169 FPS |  148 FPS |   91 FPS |
+|  1440x900  |  138 FPS |  120 FPS |   73 FPS |
+|  1600x1200 |   96 FPS |   83 FPS |   50 FPS |
+|  1920x1080 |   88 FPS |   77 FPS |   46 FPS |
+|  1920x1200 |   80 FPS |   70 FPS |   42 FPS |
+|  1920x1440 |   67 FPS |   58 FPS |   35 FPS |
+|  1920x1920 |   50 FPS |   44 FPS |   26 FPS |
 
 ## R7 370
 | Resolution |    Speed | Balanced |  Quality |
