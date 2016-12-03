@@ -20,9 +20,36 @@
 # Limits
 All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that you will achieve this value. Tests were done with B-Pictures set to 0 to achieve comparable values.
 
+* [R9 290X](#r9-290x)
 * [R9 390](#r9-390)
 
 If your GPU is not yet listed, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.4.2.3/VCESpeedTest_2016-11-16.7z) and submit an Issue to have it listed.
+
+## R9 290X
+| Resolution |    Speed | Balanced |  Quality |
+|:----------:|---------:|---------:|---------:|
+|   160x120  | 2660 FPS | 2648 FPS | 2255 FPS |
+|   240x160  | 2077 FPS | 2035 FPS | 1611 FPS |
+|   256x160  | 2048 FPS | 1982 FPS | 1568 FPS |
+|   320x240  | 1439 FPS | 1381 FPS | 1003 FPS |
+|   480x320  |  910 FPS |  829 FPS |  567 FPS |
+|   640x460  |  553 FPS |  480 FPS |  311 FPS |
+|   640x480  |  536 FPS |  465 FPS |  301 FPS |
+|   800x600  |  344 FPS |  304 FPS |  195 FPS |
+|   854x480  |  397 FPS |  352 FPS |  227 FPS |
+|   960x540  |  334 FPS |  287 FPS |  182 FPS |
+|  1024x768  |  228 FPS |  195 FPS |  122 FPS |
+|  1152x864  |  182 FPS |  155 FPS |   97 FPS |
+|  1280x720  |  196 FPS |  167 FPS |  104 FPS |
+|  1280x800  |  177 FPS |  151 FPS |   94 FPS |
+|  1280x1024 |  140 FPS |  119 FPS |   74 FPS |
+|  1366x768  |  167 FPS |  146 FPS |   91 FPS |
+|  1440x900  |  135 FPS |  118 FPS |   74 FPS |
+|  1600x1200 |   96 FPS |   82 FPS |   50 FPS |
+|  1920x1080 |   89 FPS |   75 FPS |   46 FPS |
+|  1920x1200 |   80 FPS |   68 FPS |   42 FPS |
+|  1920x1440 |   67 FPS |   57 FPS |   35 FPS |
+|  1920x1920 |   51 FPS |   43 FPS |   26 FPS |
 
 ## R9 390
 | Resolution |    Speed | Balanced |   Quality |
@@ -49,8 +76,3 @@ If your GPU is not yet listed, you can [run the test yourself](https://github.co
 |  1920x1200 |   76 FPS |   72 FPS |    62 FPS |
 |  1920x1440 |   63 FPS |   60 FPS |    51 FPS |
 |  1920x1920 |   48 FPS |   45 FPS |    39 FPS |
-|  2048x1080 |    - FPS |    - FPS |     - FPS |
-|  2560x1440 |    - FPS |    - FPS |     - FPS |
-|  3440x1440 |    - FPS |    - FPS |     - FPS |
-|  3840x2160 |    - FPS |    - FPS |     - FPS |
-|  4096x2160 |    - FPS |    - FPS |     - FPS |
