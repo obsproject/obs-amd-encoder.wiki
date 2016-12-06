@@ -1,6 +1,6 @@
 AMD has release many cards over the years and that also means that there have been many iterations of the same technology to end up at something better and faster. For quick access, all currently known cards have been listed here.
 
-# GCN / VCE Support
+If your card is not listed or doesn't yet have it's FPS limits tested, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.4.2.3/VCESpeedTest_2016-11-16.7z) and submit an Issue to have it listed.
 
 ## [VCE 1.0](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Hardware-VCE1.0)
 The first generation Video Coding Engine which supported YUV 4:2:0 for I & P Frames and Scalable Profiles for SVC Temporal encoding.
