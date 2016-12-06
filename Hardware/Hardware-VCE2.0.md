@@ -20,10 +20,37 @@
 # Limits
 All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that you will achieve this value. Tests were done with B-Pictures set to 0 to achieve comparable values.
 
+* [R9 290](#r9-290)
 * [R9 290X](#r9-290x)
 * [R9 390](#r9-390)
 
 If your GPU is not yet listed, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.4.2.3/VCESpeedTest_2016-11-16.7z) and submit an Issue to have it listed.
+
+## R9 290
+| Resolution |    Speed | Balanced |  Quality |
+|:----------:|---------:|---------:|---------:|
+|   160x120  | 2421 FPS | 2359 FPS | 2067 FPS |
+|   240x160  | 1908 FPS | 1870 FPS | 1566 FPS |
+|   256x160  | 1954 FPS | 1851 FPS | 1473 FPS |
+|   320x240  | 1387 FPS | 1332 FPS |  972 FPS |
+|   480x320  |  885 FPS |  810 FPS |  560 FPS |
+|   640x460  |  546 FPS |  475 FPS |  309 FPS |
+|   640x480  |  530 FPS |  461 FPS |  299 FPS |
+|   800x600  |  341 FPS |  302 FPS |  194 FPS |
+|   854x480  |  393 FPS |  349 FPS |  226 FPS |
+|   960x540  |  331 FPS |  285 FPS |  181 FPS |
+|  1024x768  |  227 FPS |  194 FPS |  122 FPS |
+|  1152x864  |  181 FPS |  155 FPS |   97 FPS |
+|  1280x720  |  195 FPS |  167 FPS |  104 FPS |
+|  1280x800  |  176 FPS |  151 FPS |   94 FPS |
+|  1280x1024 |  139 FPS |  119 FPS |   74 FPS |
+|  1366x768  |  166 FPS |  145 FPS |   91 FPS |
+|  1440x900  |  135 FPS |  118 FPS |   73 FPS |
+|  1600x1200 |   96 FPS |   82 FPS |   50 FPS |
+|  1920x1080 |   88 FPS |   75 FPS |   46 FPS |
+|  1920x1200 |   80 FPS |   68 FPS |   42 FPS |
+|  1920x1440 |   67 FPS |   57 FPS |   35 FPS |
+|  1920x1920 |   50 FPS |   43 FPS |   26 FPS |
 
 ## R9 290X
 | Resolution |    Speed | Balanced |  Quality |
