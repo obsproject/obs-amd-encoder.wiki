@@ -20,6 +20,7 @@
 # Limits
 All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that you will achieve this value. Tests were done with B-Pictures set to 0 to achieve comparable values.
 
+* [R7 260X](#r7-260x)
 * [R9 290](#r9-290)
 * [R9 290X](#r9-290x)
 * [R9 390](#r9-390)
