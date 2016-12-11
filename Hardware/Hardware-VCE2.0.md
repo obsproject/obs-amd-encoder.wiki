@@ -26,6 +26,32 @@ All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that
 
 If your GPU is not yet listed, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.4.2.3/VCESpeedTest_2016-11-16.7z) and submit an Issue to have it listed.
 
+## R7 260X
+| Resolution |    Speed | Balanced |  Quality |
+|:----------:|---------:|---------:|---------:|
+|   160x120  | 2022 FPS | 1970 FPS | 1781 FPS |
+|   240x160  | 1710 FPS | 1611 FPS | 1381 FPS |
+|   256x160  | 1639 FPS | 1630 FPS | 1332 FPS |
+|   320x240  | 1233 FPS | 1202 FPS |  899 FPS |
+|   480x320  |  827 FPS |  753 FPS |  533 FPS |
+|   640x460  |  520 FPS |  455 FPS |  300 FPS |
+|   640x480  |  506 FPS |  443 FPS |  291 FPS |
+|   800x600  |  330 FPS |  293 FPS |  190 FPS |
+|   854x480  |  375 FPS |  325 FPS |  208 FPS |
+|   960x540  |  322 FPS |  278 FPS |  178 FPS |
+|  1024x768  |  222 FPS |  191 FPS |  120 FPS |
+|  1152x864  |  178 FPS |  153 FPS |   96 FPS |
+|  1280x720  |  192 FPS |  164 FPS |  103 FPS |
+|  1280x800  |  174 FPS |  149 FPS |   93 FPS |
+|  1280x1024 |  136 FPS |  117 FPS |   73 FPS |
+|  1366x768  |  161 FPS |  139 FPS |   88 FPS |
+|  1440x900  |  133 FPS |  116 FPS |   73 FPS |
+|  1600x1200 |   95 FPS |   81 FPS |   50 FPS |
+|  1920x1080 |   88 FPS |   75 FPS |   46 FPS |
+|  1920x1200 |   80 FPS |   68 FPS |   42 FPS |
+|  1920x1440 |   67 FPS |   57 FPS |   35 FPS |
+|  1920x1920 |   50 FPS |   43 FPS |   26 FPS |
+
 ## R9 290
 | Resolution |    Speed | Balanced |  Quality |
 |:----------:|---------:|---------:|---------:|
