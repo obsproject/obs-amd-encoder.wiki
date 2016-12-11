@@ -11,7 +11,7 @@ The first generation Video Coding Engine which supported YUV 4:2:0 for I & P Fra
 ## [VCE 2.0](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Hardware-VCE2.0)
 Second generation of the Video Coding Engine which added support for encoding B-Pictures.
 
-* HD 7790, HD 8770, R7 260, R7 260X, [R9 290](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE2.0#r9-290), [R9 290X](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE2.0#r9-290x), R9 295X2, R7 360, R9 360, [R9 390](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE2.0#r9-390), R9 390X, R9 M385, R9 M385X, R7 455
+* HD 7790, HD 8770, R7 260, [R7 260X](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE2.0#r7-260x), [R9 290](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE2.0#r9-290), [R9 290X](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE2.0#r9-290x), R9 295X2, R7 360, R9 360, [R9 390](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE2.0#r9-390), R9 390X, R9 M385, R9 M385X, R7 455
 * APUS: Steamroller-Kaveri (AX - 7xxx), Steamroller-Godavai (AX 7xxx), Jaguar-Kabini, Jaguar-Temash, Puma-Beema, Puma-Mullins
 
 ## [VCE 3.0](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Hardware-VCE3.0)
