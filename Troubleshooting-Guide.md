@@ -3,7 +3,7 @@ Having issues now, are we? Well, you came to the right page! This page will guid
 ## Step 1: Is your Hardware even supported?
 You can't use this with an Nvidia GPU or a Intel CPU alone. You need to have a supported device in your system and have the latest AMD driver installed. If your hardware is in the following page, it is supported: [Hardware Support](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware,-GCN-and-VCE-Limits)
 
-## Step 2: Upgrade your Drivers, upgrade your OBS, upgrade the Plugin!
+## Step 2: Update your Drivers, update your OBS, update the Plugin!
 Many issues can be fixed by simply upgrading to the latest version:
 
 * [Visual Studio 2015 Redistributables](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
