@@ -68,16 +68,7 @@ It's not possible to get the same quality as x264, but you can get closer by inc
 Make sure that you have disabled 'Frame Skipping' and that you don't get any 'Encoding overloaded!' messages, otherwise you might end up with a Variable Framerate file. The steps to solving the 'Encoding overloaded!' message usually include reducing the load on the encoder.
 
 ### Q: I have an APU, how do I use the latest Runtime?
-It is rather simple to use the latest runtime, however results may vary:
-
-1. Download the [latest Driver Package](https://support.amd.com/en-us/download)
-2. Extract it using an \Archive Manager like WinRar or 7-Zip
-3. The files you need are called amfrt32.dll and amfrt64.dll, you will find them in the extracted directory under /Packages/Drivers/Display/WT6A_INF/B307117. (The final directory may vary, 'B307117' is the one for 16.9.2)
-4. Copy amfrt32.dll to \<obs-studio installation folder\>/bin/32bit/.
-5. Copy amfrt64.dll to \<obs-studio installation folder\>/bin/64bit/.
-6. Start OBS Studio and verify that it worked, the log should have something like "\[AMF Encoder\] \<Plugin::AMD::AMF::AMF\> Runtime is on Version 1.3.0.5" at the top.
-
-Note that if you want to receive future updates through the driver themselves, you'll have to undo this.
+You should no longer do this, instead install the [latest stable driver from AMD](http://support.amd.com/en-us/download) and use it. Do not rely on the find driver for my hardware function, as it is often outdated and not actively maintained by AMD.
 
 ### Q: My stream/recording doesn't start!
 That means that one or more settings you have configured aren't supported on your system. The log file OBS Studio creates should give you an idea which option it is.
