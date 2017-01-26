@@ -20,7 +20,7 @@ This generation added support for 4K encoding at up to 90 FPS (measured) and ena
 * [R9 285](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE3.0#r9-285), [R9 380](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE3.0#r9-380), R9 380X, R9 M395X, R9 Fury, [R9 Fury X](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE3.0#r9-fury-x), [R9 Nano](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE3.0#r9-nano), Pro Duo
 
 ## [VCE 3.4](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Hardware-VCE3.4)
-VCE 3.4 adds HDR encoding (Rec. 2020 through 10-bit integer or 16-bit floats) and H.265/HEVC. Slightly worse in performance compared to VCE2.0 and does no longer support encoding B-Pictures with H.264.
+VCE 3.4 adds H265/HEVC, however massively gimps H264/AVC encoding. Slightly worse in performance compared to VCE2.0 and does no longer support encoding B-Pictures with H264/AVC.
 
 * [RX 460](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE3.4#rx-460), [RX 470](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE3.4#rx-470), [RX 480](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE3.4#rx-480)
 
