@@ -14,6 +14,7 @@ Ever wondered if the question you bugged someone with has already been answered?
 * [I have the plugin, how do I use it now?](#q-i-have-the-plugin-how-do-i-use-it-now)
 * [There's too many options, what do they all do?](#q-theres-too-many-options-what-do-they-all-do)
 * [Is it possible to achieve x264 quality with this?](#q-is-it-possible-to-achieve-x264-quality-with-this)
+* [Are other color formats than NV12 supported?](#q-are-other-color-formats-than-nv12-supported)
 
 ### Q: Why does this plugin exist?
 This plugin exists because the default Media Foundation implementation had massively varying results, often underperforming on systems or outright refusing to work.
@@ -36,6 +37,9 @@ Good that you asked, since starting with 1.4 you can now hover over the option i
 
 ### Q: Is it possible to achieve x264 quality with this?
 Unfortunately not yet. Hardware encoding is primarily meant for speed instead of quality, so it will be a long time before any vendor can match the quality of x264. If AMD, Intel or NVidia ever were to fully open source their encoder and allow outside people to create their own kernel/runtime, then we might see improvements in the future. At the moment, no vendor currently has their encoder fully open sourced.
+
+### Q: Are other color formats than NV12 supported?
+Supported yes, but the output will still be NV12. This is due to hardware restrictions according to Mikhail from AMD.
 
 ## Problems & Solutions
 
