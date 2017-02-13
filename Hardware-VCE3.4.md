@@ -89,9 +89,9 @@ If your GPU is not yet listed, you can [run the test yourself](https://github.co
 |  4096x2160 |   33 FPS |   24 FPS |   17 FPS |
 
 ## RX 480
-|            | AVC    |          |         | HEVC   |          |         |
 | Resolution | Speed  | Balanced | Quality | Speed  | Balanced | Quality |
 |:----------:|-------:|---------:|--------:|-------:|---------:|--------:|
+|            | AVC    |          |         | HEVC   |          |         |
 | 1:1        | -      | -        | -       | -      | -        | -       |
 |    256x256 | 1990,9 | 1765,0   | 1295,8  | 973,1  | 962,7    | 963,4   |
 |    512x512 | 888,1  | 681,3    | 415,9   | 493,7  | 491,4    | 489,4   |
