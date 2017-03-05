@@ -54,8 +54,8 @@ Supported yes, but the output will still be NV12. This is due to hardware restri
 * [My stream/recording is pixelated!](#q-my-streamrecording-is-pixelatedblocky)
 * [The quality doesn't match the bitrate set!](#q-the-quality-doesnt-match-the-bitrate-set)
 * [The encoder isn't using my settings!](#q-the-encoder-isnt-using-my-settings)
-* [I can't seek in the recorded file!](#q-I-can't-seek-in-the-recorded-file)
-* [The output doesn't play back properly!](#q-The-output-doesn't-play-back-properly)
+* [I can't seek in the recorded file!](#q-i-cant-seek-in-the-recorded-file)
+* [The output doesn't play back properly!](#q-the-output-doesnt-play-back-properly)
 
 ### Q: My settings keep getting changed!
 You probably have a preset selected, which will constantly overwrite your settings with the ones from the preset. Some presets allow you to change the Bitrate within certain limits while others are more strict about that.
