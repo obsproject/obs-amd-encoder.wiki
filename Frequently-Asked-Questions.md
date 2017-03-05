@@ -92,6 +92,10 @@ You most likely have a VBV Buffer Strictness set too high or a VBV Buffer Size s
 ### Q: The encoder isn't using my settings!
 If you don't have a preset selected, you might have a broken AMD Driver install. These can happen and the simplest solution is to do a full clean uninstall. See the entry for this in [Other Stuff](#other-stuff).
 
+### Q: I can't seek in the recorded file!
+#### Q: The output doesn't play back properly!
+There is currently a problem with Timestamps in OBS Studio, which causes improper audio and video synchronization. Players usually do not take lightly to this, while editing software is less affected. In order to fix this, you will need to re-mux the recorded file using OBS Studios remuxing tool, ffmpeg or any other tool that is capable of that.
+
 ## Other Stuff
 * [Q: How do I perform a full clean uninstall of the AMD Driver?](#q-how-do-i-perform-a-full-clean-uninstall-of-the-amd-driver)
 
