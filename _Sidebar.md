@@ -3,10 +3,9 @@
 
 # Guides
 * [Troubleshooting](Guide%3A-Troubleshooting)
-* [Getting Started](Guide%3A-Getting Started)
-* [Advanced Setup](Guide%3A-Advanced Setup)
-* [Supporting Users](Guide%3A-Supporting for Users)
-* [Supporting Guide](Supporting-Guide)
+* [Getting Started](Guide%3A-Getting-Started)
+* [Advanced Setup](Guide%3A-Advanced-Setup)
+* [Supporting Users](Guide%3A-Supporting-Users)
 
 # [Hardware Support](Hardware-Support)  
 * [VCE 1.0](Hardware-VCE1.0)
