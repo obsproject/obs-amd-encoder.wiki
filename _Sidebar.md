@@ -4,10 +4,11 @@
 * [Configuration](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Configuration)
 
 # Guides
-* [Getting Started](Guide: Getting Started)
-* [Advanced Setup](Guide: Advanced Setup)
-* [Supporting Users](Guide: Supporting for Users)
-* [Supporting Guide](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Supporting-Guide)
+* [Troubleshooting](Guide:-Troubleshooting)
+* [Getting Started](Guide:-Getting Started)
+* [Advanced Setup](Guide:-Advanced Setup)
+* [Supporting Users](Guide:-Supporting for Users)
+* [Supporting Guide](Supporting-Guide)
 
 # [Hardware Support](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware,-GCN-and-VCE-Limits)  
 * [VCE 1.0](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE1.0)
