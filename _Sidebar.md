@@ -3,9 +3,9 @@
 
 # Guides
 * [Troubleshooting](Guide%3A-Troubleshooting)
-* [Getting Started](Guide:-Getting Started)
-* [Advanced Setup](Guide:-Advanced Setup)
-* [Supporting Users](Guide:-Supporting for Users)
+* [Getting Started](Guide%3A-Getting Started)
+* [Advanced Setup](Guide%3A-Advanced Setup)
+* [Supporting Users](Guide%3A-Supporting for Users)
 * [Supporting Guide](Supporting-Guide)
 
 # [Hardware Support](Hardware-Support)  
