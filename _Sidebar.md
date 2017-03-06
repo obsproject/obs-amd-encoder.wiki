@@ -1,8 +1,8 @@
-# [Index](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki)
+# [Home](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki)
 * [Frequently Asked Questions](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Frequently-Asked-Questions)
 
 # Guides
-* [Troubleshooting](Guide:-Troubleshooting)
+* [Troubleshooting](Guide%3A-Troubleshooting)
 * [Getting Started](Guide:-Getting Started)
 * [Advanced Setup](Guide:-Advanced Setup)
 * [Supporting Users](Guide:-Supporting for Users)
