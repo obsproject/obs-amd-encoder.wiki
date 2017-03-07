@@ -30,7 +30,7 @@ A few ones that are often asked are:
 Often, others might have encountered the same Issue before or the Issue you are encountering is already being worked on. In these cases it helps to first look into the Issue Tracker and search for certain keywords of your issue (like stuttering, crash, intra-refresh, pre-pass, ...).
 
 ## 5. Verify that your Configuration works with your GPU!
-Sometimes it is a single option that causes an Issue, so you should start by verifying that it isn't due to this. First create a new OBS Profile and then try every single option you had set in your configuration after another. If it stops working during that, you know what option is the offender.
+Sometimes it is a single option that causes an Issue, so you should verify that it isn't due to this. First create a new OBS Profile and then try every single option you had set in your configuration after another. If it stops working during that, you know what option is the offender.
 
 # If nothing helped, report an Issue!
 Once you have done all of the above steps (everyone knows when you didn't) and you still have the Issue you encountered, it's time to report an Issue! Simply sign in (you can use any of the available OAuth-Providers for that, no need for another Account) and make a report with the following information:
