@@ -1,7 +1,7 @@
 Welcome to the Guide for when you need help solving an Issue you have. This page will guide you through the individual steps necessary to either fix your issue or have other people and the maintainers help you. Let's get started!
 
 ### Radeon HD Cards and APU Owners
-If the latest version does not work for you, you might have to [set the Application to use the proper GPU](https://community.amd.com/thread/209423). If it still doesn't work, there is nothing else left but to try the old Media SDK based version [1.2.0rc1](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/tags/1.2.0rc1).
+If the latest version does not work for you, you might have to [set the Application to use the proper GPU](https://community.amd.com/thread/209423). If it still doesn't work, there is nothing else left but to try the old Media SDK based version [1.2.0rc1](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/tag/1.2.0rc1).
 
 # The Troubleshooting Steps
 ## 1. Is your Hardware supported?
