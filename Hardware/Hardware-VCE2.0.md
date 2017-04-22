@@ -25,8 +25,6 @@ All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that
 * [R9 290X](#r9-290x)
 * [R9 390](#r9-390)
 
-If your GPU is not yet listed, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.4.2.3/VCESpeedTest_2016-11-16.7z) and submit an Issue to have it listed.
-
 ## R7 260X
 | Resolution |    Speed | Balanced |  Quality |
 |:----------:|---------:|---------:|---------:|
