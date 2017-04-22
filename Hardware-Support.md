@@ -2,27 +2,27 @@ AMD has release many cards over the years and that also means that there have be
 
 If your card is not listed or doesn't yet have it's FPS limits tested, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.9.9.6/AMFSpeedTest.zip) and submit an Issue to have it listed.
 
-## [VCE 1.0](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Hardware-VCE1.0)
+## [VCE 1.0](Hardware-VCE1.0)
 The first generation Video Coding Engine which supported YUV 4:2:0 for I & P Frames and Scalable Profiles for SVC Temporal encoding.
 
-* [HD 7730](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE1.0#hd-7730), [HD 7750](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE1.0#hd-7750), HD 7770, HD 7850, [HD 7870](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE1.0#hd-7870), HD 7870 XT, [HD 7950](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE1.0#hd-7950), HD 7950 Boost, HD 7970, [HD 7970 Ghz Edition](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE1.0#hd-7970-ghz-edition), HD 7990, HD 8570, HD 8670, HD 8730, HD 8760, HD 8870, HD 8950, HD 8970, HD 8990, R5 240, R7 240, R7 250, R7 250E, R7 250X, R7 265, R9 270, [R9 270X](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE1.0#r9-270x), R9 280, R9 280X, R5 330, R5 340, R7 340, R7 350, R7 370, R9 370, R9 370X, R5 M330, R5 M335, R7 M360, R9 M365X, R9 M370X, R9 M375, R9 M375X, R9 M380, R9 M390, R9 M390X, R9 M395, R5 430, R5 435, R7 430, R7 435, R7 450
+* [HD 7730](Hardware-VCE1.0#hd-7730), [HD 7750](Hardware-VCE1.0#hd-7750), HD 7770, HD 7850, [HD 7870](Hardware-VCE1.0#hd-7870), HD 7870 XT, [HD 7950](Hardware-VCE1.0#hd-7950), HD 7950 Boost, HD 7970, [HD 7970 Ghz Edition](Hardware-VCE1.0#hd-7970-ghz-edition), HD 7990, HD 8570, HD 8670, HD 8730, HD 8760, HD 8870, HD 8950, HD 8970, HD 8990, R5 240, R7 240, R7 250, R7 250E, R7 250X, R7 265, R9 270, [R9 270X](Hardware-VCE1.0#r9-270x), R9 280, R9 280X, R5 330, R5 340, R7 340, R7 350, R7 370, R9 370, R9 370X, R5 M330, R5 M335, R7 M360, R9 M365X, R9 M370X, R9 M375, R9 M375X, R9 M380, R9 M390, R9 M390X, R9 M395, R5 430, R5 435, R7 430, R7 435, R7 450
 * APUS: Piledriver based, Trinity (AX - 5xxx), Richland(Ax 6xxxx)
 
-## [VCE 2.0](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Hardware-VCE2.0)
+## [VCE 2.0](Hardware-VCE2.0)
 Second generation of the Video Coding Engine which added support for encoding B-Pictures.
 
-* HD 7790, HD 8770, R7 260, [R7 260X](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE2.0#r7-260x), [R9 290](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE2.0#r9-290), [R9 290X](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE2.0#r9-290x), R9 295X2, R7 360, R9 360, [R9 390](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE2.0#r9-390), R9 390X, R9 M385, R9 M385X, R7 455
+* HD 7790, HD 8770, R7 260, [R7 260X](Hardware-VCE2.0#r7-260x), [R9 290](Hardware-VCE2.0#r9-290), [R9 290X](Hardware-VCE2.0#r9-290x), R9 295X2, R7 360, R9 360, [R9 390](Hardware-VCE2.0#r9-390), R9 390X, R9 M385, R9 M385X, R7 455
 * APUS: Steamroller-Kaveri (AX - 7xxx), Steamroller-Godavai (AX 7xxx), Jaguar-Kabini, Jaguar-Temash, Puma-Beema, Puma-Mullins
 
-## [VCE 3.0](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Hardware-VCE3.0)
+## [VCE 3.0](Hardware-VCE3.0)
 This generation added support for 4K encoding at up to 90 FPS (measured) and enabled High-Quality scaling for different input and output sizes. Additionally a sub generation exists, which is used in Pirate Island cards.  
 
-* [R9 285](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE3.0#r9-285), [R9 380](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE3.0#r9-380), R9 380X, R9 M395X, R9 Fury, [R9 Fury X](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE3.0#r9-fury-x), [R9 Nano](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE3.0#r9-nano), Pro Duo
+* [R9 285](Hardware-VCE3.0#r9-285), [R9 380](Hardware-VCE3.0#r9-380), R9 380X, R9 M395X, R9 Fury, [R9 Fury X](Hardware-VCE3.0#r9-fury-x), [R9 Nano](Hardware-VCE3.0#r9-nano), Pro Duo
 
-## [VCE 3.4](https://github.com/Xaymar/OBS-AMD-Media-Framework/wiki/Hardware-VCE3.4)
+## [VCE 3.4](Hardware-VCE3.4)
 VCE 3.4 adds H265/HEVC, however massively gimps H264/AVC encoding. Slightly worse in performance compared to VCE2.0 and does no longer support encoding B-Pictures with H264/AVC.
 
-* [RX 460](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE3.4#rx-460), [RX 470](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE3.4#rx-470), [RX 480](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Hardware-VCE3.4#rx-480)
+* [RX 460](Hardware-VCE3.4#rx-460), [RX 470](Hardware-VCE3.4#rx-470), [RX 480](Hardware-VCE3.4#rx-480)
 
 # Sources
 
