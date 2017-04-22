@@ -22,12 +22,11 @@ All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that
 
 * [HD 7730](#hd-7730)
 * [HD 7750](#hd-7750)
+* [HD 7870](#hd-7870)
 * [HD 7950](#hd-7950)
 * [HD 7970 Ghz Edition](#hd-7970-ghz-edition)
 * [R9 270X](#r9-270x)
 * [R7 370](#r7-370)
-
-If your GPU is not yet listed, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.4.2.3/VCESpeedTest_2016-11-16.7z) and submit an Issue to have it listed.
 
 ## HD 7730
 | Resolution |    Speed | Balanced |  Quality |
@@ -80,6 +79,40 @@ If your GPU is not yet listed, you can [run the test yourself](https://github.co
 |  1920x1200 |   79 FPS |   69 FPS |   41 FPS |
 |  1920x1440 |   66 FPS |   58 FPS |   34 FPS |
 |  1920x1920 |   50 FPS |   43 FPS |   26 FPS |
+
+## HD 7870
+| Resolution | Speed  | Balanced | Quality | Speed  | Balanced | Quality |
+|:----------:|-------:|---------:|--------:|-------:|---------:|--------:|
+|            | AVC    |          |         | HEVC   |          |         |
+| 1:1        | -      | -        | -       | -      | -        | -       |
+|    256x256 | 1127,0 | 1385,1   | 1033,5  | N/A    | N/A      | N/A     |
+|    512x512 | 578,9  | 511,5    | 332,9   | N/A    | N/A      | N/A     |
+|  1024x1024 | 171,7  | 149,3    | 91,1    | N/A    | N/A      | N/A     |
+|  2048x2048 | N/A    | N/A      | N/A     | N/A    | N/A      | N/A     |
+| 4:3        | -      | -        | -       | -      | -        | -       |
+|    320x240 | 1356,0 | 1270,6   | 920,9   | N/A    | N/A      | N/A     |
+|    480x360 | 815,8  | 739,6    | 492,7   | N/A    | N/A      | N/A     |
+|    640x480 | 505,3  | 445,9    | 288,5   | N/A    | N/A      | N/A     |
+|    800x600 | 347,2  | 306,3    | 192,6   | N/A    | N/A      | N/A     |
+|   1024x768 | 226,3  | 197,4    | 118,7   | N/A    | N/A      | N/A     |
+|  1600x1200 | 95,6   | 83,1     | 50,2    | N/A    | N/A      | N/A     |
+| 5:4        | -      | -        | -       | -      | -        | -       |
+|   1152x864 | 180,5  | 157,5    | 96,0    | N/A    | N/A      | N/A     |
+|  1280x1024 | 138,7  | 120,6    | 73,1    | N/A    | N/A      | N/A     |
+| 16:9       | -      | -        | -       | -      | -        | -       |
+|    426x240 | 1207,8 | 1102,6   | 774,9   | N/A    | N/A      | N/A     |
+|    640x360 | 662,8  | 586,5    | 380,5   | N/A    | N/A      | N/A     |
+|    854x480 | 382,4  | 351,0    | 223,6   | N/A    | N/A      | N/A     |
+|    960x540 | 329,4  | 288,8    | 180,0   | N/A    | N/A      | N/A     |
+|   1280x720 | 194,4  | 169,4    | 103,6   | N/A    | N/A      | N/A     |
+|   1366x768 | 166,0  | 146,6    | 90,2    | N/A    | N/A      | N/A     |
+|  1920x1080 | 87,5   | 76,3     | 46,1    | N/A    | N/A      | N/A     |
+|  2560x1440 | N/A    | N/A      | N/A     | N/A    | N/A      | N/A     |
+|  3840x2160 | N/A    | N/A      | N/A     | N/A    | N/A      | N/A     |
+| 16:10      | -      | -        | -       | -      | -        | -       |
+|   1280x800 | 175,3  | 153,2    | 93,4    | N/A    | N/A      | N/A     |
+|   1440x900 | 136,1  | 119,3    | 73,0    | N/A    | N/A      | N/A     |
+|  1920x1200 | 80,0   | 69,5     | 41,8    | N/A    | N/A      | N/A     |
 
 ## HD 7950
 | Resolution |    Speed | Balanced |  Quality |
