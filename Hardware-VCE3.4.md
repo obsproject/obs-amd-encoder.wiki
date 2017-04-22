@@ -24,8 +24,6 @@ All FPS values are to be read as "up to \<x\> FPS". There are no guarantees that
 * [RX 470](#rx-470)
 * [RX 480](#rx-480)
 
-If your GPU is not yet listed, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.4.2.3/VCESpeedTest_2016-11-16.7z) and submit an Issue to have it listed.
-
 ## RX 460
 | Resolution |    Speed | Balanced |  Quality |
 |:----------:|---------:|---------:|---------:|
