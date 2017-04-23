@@ -50,6 +50,7 @@ Supported yes, but the output will still be NV12. This is due to hardware restri
 * [I have an APU, how do I use the latest Runtime?](#q-i-have-an-apu-how-do-i-use-the-latest-runtime)
 * [My stream/recording doesn't start!](#q-my-streamrecording-doesnt-start)
 * [I only have green blocks in my stream/recording!](#q-i-only-have-green-blocks-in-my-streamrecording)
+* [Q: FFMPEG shows an error that avcodec, avutil and avformat are missing after enabling OpenCL features!](#q-ffmpeg-shows-an-error-that avcodec-avutil-and-avformat-are-missing-after-enabling-opencl-features)
 * [OpenCL does not work!](#q-opencl-does-not-work)
 * [My stream/recording is pixelated!](#q-my-streamrecording-is-pixelatedblocky)
 * [The quality doesn't match the bitrate set!](#q-the-quality-doesnt-match-the-bitrate-set)
@@ -82,8 +83,9 @@ That means that one or more settings you have configured aren't supported on you
 ### Q: I only have green blocks in my stream/recording!
 Set Coding Type to 'Default'.
 
-### Q: OpenCL does not work!
-OpenCL relies on your systems opencl.dll, which can exist multiple times if you have a multi-GPU system (example: Intel CPU with dedicated AMD GPU). Uninstall any other GPU-Driver installed in your system so that only the critical ones remain. Ideally you will only have AMD GPU-Drivers installed.
+### Q: FFMPEG shows an error that avcodec, avutil and avformat are missing after enabling OpenCL features!
+#### Q: OpenCL does not work!
+The OpenCL support in the Plugin and AMF rely on your Systems OpenCL.dll, which is usually provided by the AMD Driver but there are rare exceptions. A known cause of these errors are the Intel GPU Drivers, which replace the AMD and Nvidia libraries with its own version that is extremely broken and causes all applications using it to experience very strange bugs. The only known fix is to run Display Driver Uninstaller and have it completely remove all traces of the Intel GPU Driver.
 
 ### Q: My stream/recording is pixelated/blocky!
 If you are using an APU with the stable (16.9.2 at the time of writing) drivers, make sure to set B-Pictures to 0, there is a bug with them which has been fixed in the latest drivers. Select View Mode 'Advanced' and then set B-Pictures Pattern to 0, then your stream/recording should be fine again.
