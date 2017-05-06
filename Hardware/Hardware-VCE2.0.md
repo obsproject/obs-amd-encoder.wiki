@@ -1,3 +1,5 @@
+The second version of the Video Coding Engine added B-Frames support and nothing else. It is identical in speed to most cards of the first version.
+
 # Capabilities
 * Acceleration: Hardware
 * Profiles: High, Main, Baseline
