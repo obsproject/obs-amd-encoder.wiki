@@ -1,3 +1,5 @@
+The first version that supported up to 4096x2160 encoding at reasonable speed and offered all the features of version 2.0 and 1.0.
+
 # Capabilities
 * Acceleration: Hardware
 * Profiles: High, Main, Baseline
