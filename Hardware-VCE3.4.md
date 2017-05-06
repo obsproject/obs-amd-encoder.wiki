@@ -1,3 +1,5 @@
+Version 3.4 added support for H265/HEVC encoding at the cost of reduced throughput in H264/AVC and H264/SVC encoding and also losing the ability to encode B-Frames.
+
 # Capabilities
 * Acceleration: Hardware
 * Profiles: High, Main, Baseline
