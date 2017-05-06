@@ -1,3 +1,5 @@
+The first version of the Video Coding Engine that has been released to the public. It supports H264 Advanced Video Coding and Scalable Video Coding encoding, the YUV 4:2:0 (I420, NV12) color format and has I- and P-Frames.
+
 # Capabilities
 * Acceleration: Hardware
 * Profiles: High, Main, Baseline
