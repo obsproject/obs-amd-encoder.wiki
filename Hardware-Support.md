@@ -4,7 +4,7 @@ The plugin requires that your AMD GPU or APU has support for the Video Coding En
 The first version of the Video Coding Engine that has been released to the public. It supports H264 Advanced Video Coding and Scalable Video Coding encoding, the YUV 4:2:0 (I420, NV12) color format and has I- and P-Frames.
 
 | Dedicated Cards |  |  |  |
-|------------------------------------|------------------------------------------------------------|------------------------------------|---------------|
+|---|---|---|---|
 | [HD 7730](Hardware-VCE1.0#hd-7730) | [HD 7750](Hardware-VCE1.0#hd-7750) | HD 7770 | HD 7850 |
 | [HD 7870](Hardware-VCE1.0#hd-7870) | HD 7870 XT | [HD 7950](Hardware-VCE1.0#hd-7950) | HD 7950 Boost |
 | HD 7970 | [HD 7970 Ghz Edition](Hardware-VCE1.0#hd-7970-ghz-edition) | HD 7990 | HD 8570 |
@@ -18,6 +18,8 @@ The first version of the Video Coding Engine that has been released to the publi
 | R9 M370X | R9 M375 | R9 M375X | R9 M380 |
 | R9 M390 | R9 M390X | R9 M395 | R5 430 |
 | R5 435 | R7 430 | R7 435 | R7 450 |
+
+Accelerated Processing Units supported: 
 
 ------
 
