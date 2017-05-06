@@ -3,13 +3,21 @@ The plugin requires that your AMD GPU or APU has support for the Video Coding En
 # [Version 1.0](Hardware-VCE1.0)
 The first version of the Video Coding Engine that has been released to the public. It supports H264 Advanced Video Coding and Scalable Video Coding encoding, the YUV 4:2:0 (I420, NV12) color format and has I- and P-Frames.
 
-| [HD 7730](Hardware-VCE1.0#hd-7730) | [HD 7750](Hardware-VCE1.0#hd-7750) | HD 7770                            | HD 7850       |
-|------------------------------------|------------------------------------|------------------------------------|---------------|
-| [HD 7870](Hardware-VCE1.0#hd-7870) | HD 7870 XT                         | [HD 7950](Hardware-VCE1.0#hd-7950) | HD 7950 Boost |
-|                                    |                                    |                                    |               |
-|                                    |                                    |                                    |               |
-
-
+|                                    |                                                            |                                    |               |
+|------------------------------------|------------------------------------------------------------|------------------------------------|---------------|
+| [HD 7730](Hardware-VCE1.0#hd-7730) | [HD 7750](Hardware-VCE1.0#hd-7750)                         | HD 7770                            | HD 7850       |
+| [HD 7870](Hardware-VCE1.0#hd-7870) | HD 7870 XT                                                 | [HD 7950](Hardware-VCE1.0#hd-7950) | HD 7950 Boost |
+| HD 7970                            | [HD 7970 Ghz Edition](Hardware-VCE1.0#hd-7970-ghz-edition) | HD 7990                            | HD 8570       |
+| HD 8670                            | HD 8730                                                    | HD 8760                            | HD 8870       |
+| HD 8950                            | HD 8970                                                    | HD 8990                            | R5 240        |
+| R7 240                             | R7 250                                                     | R7 250E                            | R7 250X       |
+| R7 265                             | R9 270                                                     | [R9 270X](Hardware-VCE1.0#r9-270x) | R9 280        |
+| R9 280X                            | R5 330                                                     | R5 340                             | R7 340        |
+| R7 350                             | R7 370                                                     | R9 370                             | R9 370X       |
+| R5 M330                            | R5 M335                                                    | R7 M360                            | R9 M365X      |
+| R9 M370X                           | R9 M375                                                    | R9 M375X                           | R9 M380       |
+| R9 M390                            | R9 M390X                                                   | R9 M395                            | R5 430        |
+| R5 435                             | R7 430                                                     | R7 435                             | R7 450        |
 
 
 ------
