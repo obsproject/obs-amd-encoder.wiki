@@ -1,4 +1,14 @@
-AMD has release many cards over the years and that also means that there have been many iterations of the same technology to end up at something better and faster. For quick access, all currently known cards have been listed here.
+The plugin requires that your AMD GPU or APU has support for the Video Coding Engine (at least Version 1.0) in addition to always requiring the latest (not the recommended) driver. For convenience all supported GPUs and APUs are listed here.
+
+# [Version 1.0](Hardware-VCE1.0)
+The first version of the Video Coding Engine that has been released to the public. It supports H264 Advanced Video Coding and Scalable Video Coding encoding, the YUV 4:2:0 (I420, NV12) color format and has I- and P-Frames.
+
+
+
+------
+
+
+
 
 If your card is not listed or doesn't yet have it's FPS limits tested, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.9.9.6/AMFSpeedTest.zip) and submit an Issue to have it listed.
 
