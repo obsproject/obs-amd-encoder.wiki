@@ -33,13 +33,13 @@ Often, others might have encountered the same Issue before or the Issue you are 
 Sometimes it is a single option that causes an Issue, so you should verify that it isn't due to this. First create a new OBS Profile and then try every single option you had set in your configuration after another. If it stops working during that, you know what option is the offender.
 
 # If nothing helped, report an Issue!
-Once you have done all of the above steps (everyone knows when you didn't) and you still have the Issue you encountered, it's time to report an Issue! Simply sign in (you can use any of the available OAuth-Providers for that, no need for another Account) and make a report with the following information:
+Once you have done all of the above steps (everyone knows when you didn't) and you still have the Issue you encountered, it's time to report an Issue! Simply sign in and make a report with the following information:
 
 * Full System Specifications (Motherboard, CPU, GPU, RAM, HDD/SSD, etc) ([Speccy](https://www.piriform.com/speccy) can generate this for you!)
 * Installed Open Broadcaster Software Studio Version
 * Installed Plugin Version
 * Installed AMD Driver Version (For Alpha/Beta/Preview versions include the full download name!)
-* The latest/current log file from Open Broadcaster Software Studio showing the Issue
+* The latest/current log file from Open Broadcaster Software Studio showing the Issue (start OBS with --verbose --log_unfiltered --unfiltered_log as parameter!)
 * Full Description of the Issue
 
 *If your Issue only appears in recorded/streamed content, the following will also be required:*
