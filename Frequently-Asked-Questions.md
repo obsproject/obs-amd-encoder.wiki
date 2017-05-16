@@ -98,7 +98,10 @@ If you don't have a preset selected, you might have a broken AMD Driver install.
 
 ### Q: I can't seek in the recorded file!
 #### Q: The output doesn't play back properly!
-There is currently a problem with Timestamps in OBS Studio, which causes improper audio and video synchronization. Players usually do not take lightly to this, while editing software is less affected. In order to fix this, you will need to re-mux the recorded file using OBS Studios remuxing tool, ffmpeg or any other tool that is capable of that.
+Depending on what codec you chose to encode with there are different reasons for this. With H264/AVC encoded content it means that for some reason OBS failed to mux the output properly and it needs to be remuxed for it to work. With H265/HEVC content it is due to AMD not providing VUI headers which would contain the necessary timestamps for proper seeking.
+
+### Q: The message 'Encoding overloaded!' shows up even though it used to work correctly!
+The primary reason for this is an unstable overclock which you will have to remove. Other reasons for this are that the system bus is overloaded (too many devices, for example capture cards love doing this), an application is currently using 100% of the GPU leaving no room for other applications or a broken card that you should have sent in for replacement way earlier.
 
 ## Other Stuff
 * [Q: How do I perform a full clean uninstall of the AMD Driver?](#q-how-do-i-perform-a-full-clean-uninstall-of-the-amd-driver)
