@@ -50,13 +50,14 @@ Supported yes, but the output will still be NV12. This is due to hardware restri
 * [I have an APU, how do I use the latest Runtime?](#q-i-have-an-apu-how-do-i-use-the-latest-runtime)
 * [My stream/recording doesn't start!](#q-my-streamrecording-doesnt-start)
 * [I only have green blocks in my stream/recording!](#q-i-only-have-green-blocks-in-my-streamrecording)
-* [Q: FFMPEG shows an error that avcodec, avutil and avformat are missing after enabling OpenCL features!](#q-ffmpeg-shows-an-error-that avcodec-avutil-and-avformat-are-missing-after-enabling-opencl-features)
+* [FFMPEG shows an error that avcodec, avutil and avformat are missing after enabling OpenCL features!](#q-ffmpeg-shows-an-error-that-avcodec-avutil-and-avformat-are-missing-after-enabling-opencl-features)
 * [OpenCL does not work!](#q-opencl-does-not-work)
 * [My stream/recording is pixelated!](#q-my-streamrecording-is-pixelatedblocky)
 * [The quality doesn't match the bitrate set!](#q-the-quality-doesnt-match-the-bitrate-set)
 * [The encoder isn't using my settings!](#q-the-encoder-isnt-using-my-settings)
 * [I can't seek in the recorded file!](#q-i-cant-seek-in-the-recorded-file)
 * [The output doesn't play back properly!](#q-the-output-doesnt-play-back-properly)
+* [The message 'Encoding overloaded!' shows up even though it used to work correctly!](#q-the-message-encoding-overloaded-shows-up-even-though-it-used-to-work-correctly)
 
 ### Q: My settings keep getting changed!
 You probably have a preset selected, which will constantly overwrite your settings with the ones from the preset. Some presets allow you to change the Bitrate within certain limits while others are more strict about that.
