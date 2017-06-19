@@ -12,12 +12,13 @@ In order to use the Encoder the following must be present and installed:
 
 # Guides
 
+
+## [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
+There are a lot of questions that are repeated to no end and this is where they are gathered so that we can just point the user there. If your question is really simple, you will very likely find it in here.
+
 ## [Troubleshooting](Guide%3A-Troubleshooting)
 If you are having issues with the encoder or OBS Studio while using the encoder, this is your first stop. It will tell you *exactly* what you need to do in order to get the basics out of the way. If you read it through to the end and actually follow the steps, the Frequently Asked Questions, and the instructions on how to submit an Issue you will significantly reduce the time it takes for us to help you.
 
-## 
-# [Frequently Asked Questions (FAQ)]()
-There are a lot of questions that are repeated to no end and this is where they are gathered so that we can just point the user there. 
 
 
 
