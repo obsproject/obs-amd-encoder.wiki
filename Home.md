@@ -2,6 +2,14 @@ This plugin for [Open Broadcaster Software Studio](https://obsproject.com/) inte
 
 It is based on [AMDs Advanced Media Framework](https://github.com/GPUOpen-LibrariesAndSDKs/AMF) which gives us extremely fast access to the Hardware encoder. Due to this the plugin is easily capable of encoding at 3840x2160 (4K) with 90 FPS or more<sup>1</sup>.
 
+## Requirements & Prerequisites
+In order to use the Encoder the following must be present and installed:
+
+* A supported [AMD Graphics Processing Unit or Accelerated Processing Unit](Hardware-Support).
+* The latest [AMD Driver](https://support.amd.com/en-us/download), including optional drivers. (Currently: 17.6.1)
+* [Open Broadcaster Software Studio](https://obsproject.com/) (**not Classic**).
+* The [Visual Studio 2015 Redistributables](https://www.microsoft.com/en-us/download/details.aspx?id=48145).
+
 # Guides
 
 ## [Troubleshooting](Guide%3A-Troubleshooting)
