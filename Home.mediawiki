@@ -1,4 +1,6 @@
-__TOC__
+{| style="float:right;"
+| __TOC__
+|}
 
 This plugin for [//obsproject.com/ Open Broadcaster Software Studio] integrates the AMD encoder (Video Coding Engine) seamlessly and has been included in the software since version 0.16.2, replacing the old Media Foundation based one.
 
