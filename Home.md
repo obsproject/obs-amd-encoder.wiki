@@ -12,7 +12,6 @@ In order to use the Encoder the following must be present and installed:
 
 # Guides
 
-
 ## [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions)
 There are a lot of questions that are repeated to no end and this is where they are gathered so that we can just point the user there. If your question is really simple, you will very likely find it in here.
 
@@ -20,14 +19,57 @@ There are a lot of questions that are repeated to no end and this is where they 
 If you are having issues with the encoder or OBS Studio while using the encoder, this is your first stop. It will tell you *exactly* what you need to do in order to get the basics out of the way. If you read it through to the end and actually follow the steps, the Frequently Asked Questions, and the instructions on how to submit an Issue you will significantly reduce the time it takes for us to help you.
 
 # Hardware Support
-Not all AMD cards have the Video Coding Engine and not all cards have the same one. 
+Most modern and high-performance AMD cards have support for the Video Coding Engine (and/or the HEVC encoding part). If you find your card on this list you are guaranteed some sort of VCE support and performance.
 
 ## [Video Coding Engine 1.0](Hardware-VCE1.0)
-The first version of the Video Coding Engine that has been released to the public. It supports H264 Advanced Video Coding and Scalable Video Coding encoding, the YUV 4:2:0 (I420, NV12) color format and has I- and P-Frames.
+The first public Video Coding Engine on an AMD card which can encode the two basic H264 codecs AVC (Advanced Video Coding) and SVC (Scalable Video Coding). It supports the NV12 color format, encodes I- & P-Frames, supports the Profiles Baseline, Main, and High (with the highest Profile Level being 5.1) and can at most encode resolutions up to 1920x1920.
 
-* Graphics Processing Units: [HD 7730](Hardware-VCE1.0#hd-7730), [HD 7750](Hardware-VCE1.0#hd-7750), HD 7770, HD 7850, [HD 7870](Hardware-VCE1.0#hd-7870), HD 7870 XT, [HD 7950](Hardware-VCE1.0#hd-7950), HD 7950 Boost, HD 7970, [HD 7970 Ghz Edition](Hardware-VCE1.0#hd-7970-ghz-edition), HD 7990, HD 8570, HD 8670, HD 8730, HD 8760, HD 8870, HD 8950, HD 8970, HD 8990, R5 240, R7 240, R7 250, R7 250E, R7 250X, R7 265, R9 270, [R9 270X](Hardware-VCE1.0#r9-270x), R9 280, R9 280X, R5 330, R5 340, R7 340, R7 350, R7 370, R9 370, R9 370X, R5 M330, R5 M335, R7 M360, R9 M365X, R9 M370X, R9 M375, R9 M375X, R9 M380, R9 M390, R9 M390X, R9 M395, R5 430, R5 435, R7 430, R7 435, R7 450
-* Accelerated Processing Units: Piledriver, Trinity, Richland
+|---|---|---|---|---|---|
+| HD 7730 | HD 7750 | HD 7770 | HD 7850 | HD 7870 | HD 7870 XT |
+| HD 7950 | HD 7950 Boost | HD 7970 | HD 7970 Ghz Edition | HD 7990 | HD 8570 |		
+| HD 8670 | HD 8730 | HD 8760 | HD 8870 | HD 8950 | HD 8970 |
+| HD 8990 | R5 240 | R7 240 | R7 250 | R7 250E | R7 250X |
+| R7 265 | R9 270 | R9 270X | R9 280 | R9 280X | R5 330 |
+| R5 340 | R7 340 | R7 350 | R7 370 | R9 370 | R9 370X |
+| R5 M330 | R5 M335 | R7 M360 | R9 M365X | R9 M370X | R9 M375 |
+| R9 M375X | R9 M380 | R9 M390 | R9 M390X | R9 M395 | R5 430 |
+| R5 435 | R7 430 | R7 435 | R7 450 |  |  |
 
+Accelerated Processing Units: Piledriver, Trinity, Richland
+
+### Maximum Encoding Framerate at common Resolutions
+| Resolution | Speed  | Balanced | Quality | Speed  | Balanced | Quality |
+|:----------:|-------:|---------:|--------:|-------:|---------:|--------:|
+|            | AVC    |          |         | HEVC   |          |         |
+| 1:1        | -      | -        | -       | -      | -        | -       |
+|    256x256 | 1127,0 | 1385,1   | 1033,5  |        |          |         |
+|    512x512 | 578,9  | 511,5    | 332,9   |        |          |         |
+|  1024x1024 | 171,7  | 149,3    | 91,1    |        |          |         |
+|  2048x2048 | N/A    | N/A      | N/A     |        |          |         |
+| 4:3        | -      | -        | -       | -      | -        | -       |
+|    320x240 | 1356,0 | 1270,6   | 920,9   |        |          |         |
+|    480x360 | 815,8  | 739,6    | 492,7   |        |          |         |
+|    640x480 | 505,3  | 445,9    | 288,5   |        |          |         |
+|    800x600 | 347,2  | 306,3    | 192,6   |        |          |         |
+|   1024x768 | 226,3  | 197,4    | 118,7   |        |          |         |
+|   1152x864 | 180,5  | 157,5    | 96,0    |        |          |         |
+|  1600x1200 | 95,6   | 83,1     | 50,2    |        |          |         |
+| 5:4        | -      | -        | -       | -      | -        | -       |
+|  1280x1024 | 138,7  | 120,6    | 73,1    |        |          |         |
+| 16:9       | -      | -        | -       | -      | -        | -       |
+|    426x240 | 1207,8 | 1102,6   | 774,9   |        |          |         |
+|    640x360 | 662,8  | 586,5    | 380,5   |        |          |         |
+|    854x480 | 382,4  | 351,0    | 223,6   |        |          |         |
+|    960x540 | 329,4  | 288,8    | 180,0   |        |          |         |
+|   1280x720 | 194,4  | 169,4    | 103,6   |        |          |         |
+|   1366x768 | 166,0  | 146,6    | 90,2    |        |          |         |
+|  1920x1080 | 87,5   | 76,3     | 46,1    |        |          |         |
+|  2560x1440 | N/A    | N/A      | N/A     |        |          |         |
+|  3840x2160 | N/A    | N/A      | N/A     |        |          |         |
+| 16:10, 8:5 | -      | -        | -       | -      | -        | -       |
+|   1280x800 | 175,3  | 153,2    | 93,4    |        |          |         |
+|   1440x900 | 136,1  | 119,3    | 73,0    |        |          |         |
+|  1920x1200 | 80,0   | 69,5     | 41,8    |        |          |         |
 
 ## [Video Coding Engine 2.0](Hardware-VCE2.0)
 The second version of the Video Coding Engine added B-Frames support and nothing else. It is identical in speed to most cards of the first version.
