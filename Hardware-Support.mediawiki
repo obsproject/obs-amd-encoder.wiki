@@ -107,8 +107,8 @@ The first version that supported up to 4096x2160 encoding at reasonable speed an
 
 == Devices ==
 {|
-| [R9 285](Hardware-VCE3.0#r9-285)
-| [R9 380](Hardware-VCE3.0#r9-380)
+| R9 285
+| R9 380
 | R9 380X
 | R9 M395X
 |
