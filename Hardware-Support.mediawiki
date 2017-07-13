@@ -141,3 +141,5 @@ If you have a GPU or APU with VCE support and it is not yet listed here or there
 - Wikipedia - https://en.wikipedia.org/wiki/Radeon_HD_8000_Series
 - Wikipedia - https://en.wikipedia.org/wiki/Radeon_HD_7000_Series
 - Github Issues
+
+__NOTOC__
