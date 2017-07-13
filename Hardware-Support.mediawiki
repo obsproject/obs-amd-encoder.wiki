@@ -76,12 +76,16 @@ The first version of the Video Coding Engine that has been released to the publi
 == Expected peak Framerate at Resolutions ==
 {|
 ! Resolution
-!colspan=3| H264/AVC
-!colspan=3| H265/HEVC
+!colspan="3"|H264/AVC
+!colspan="3"|H265/HEVC
 |-
-!colspan=7| 1:1
+!colspan="7"|1:1
 |-
-| 256x256 || 1127,0 || 1385,1 || 1033,5
+|256x256
+|1127,0
+|1385,1
+|1033,5
+|colspan="3"| 
 |}
 
 
