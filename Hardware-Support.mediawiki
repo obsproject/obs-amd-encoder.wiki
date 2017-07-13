@@ -70,7 +70,20 @@ The first version of the Video Coding Engine that has been released to the publi
 | Piledriver APU
 | Trinity APU
 | Richland APU
+|
 |}
+
+== Expected peak Framerate at Resolutions ==
+{|
+! Resolution
+!colspan=3| H264/AVC
+!colspan=3| H265/HEVC
+|-
+!colspan=7| 1:1
+|-
+| 256x256 || 1127,0 || 1385,1 || 1033,5
+|}
+
 
 = Video Coding Engine 2.0 =
 The second version of the Video Coding Engine added B-Frames support and nothing else. It is identical in speed to most cards of the first version.
