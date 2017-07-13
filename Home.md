@@ -24,6 +24,7 @@ Most modern and high-performance AMD cards have support for the Video Coding Eng
 ## [Video Coding Engine 1.0](Hardware-VCE1.0)
 The first public Video Coding Engine on an AMD card which can encode the two basic H264 codecs AVC (Advanced Video Coding) and SVC (Scalable Video Coding). It supports the NV12 color format, encodes I- & P-Frames, supports the Profiles Baseline, Main, and High (with the highest Profile Level being 5.1) and can at most encode resolutions up to 1920x1920.
 
+| Dedicated Cards |  |  |  |  |  |
 |---|---|---|---|---|---|
 | HD 7730 | HD 7750 | HD 7770 | HD 7850 | HD 7870 | HD 7870 XT |
 | HD 7950 | HD 7950 Boost | HD 7970 | HD 7970 Ghz Edition | HD 7990 | HD 8570 |		
