@@ -31,7 +31,9 @@ The first version of the Video Coding Engine that has been released to the publi
 
 == Expected peak Framerate at Resolutions ==
 {| class="wikitable" style="width: 100%; text-align: right !important;"
-!Resolution!colspan="3" style="text-align: center;"|H264/AVC!colspan="3" style="text-align: center;"|H265/HEVC
+!Resolution
+!colspan="3" style="text-align: center;"|H264/AVC
+!colspan="3" style="text-align: center;"|H265/HEVC
 |-
 ! !!Speed!!Balanced!!Quality!!Speed!!Balanced!!Quality
 |-
@@ -39,11 +41,11 @@ The first version of the Video Coding Engine that has been released to the publi
 |-
 |256x256
 |1127,0||1385,1||1033,5
-|colspan="3" style="text-align: center !important;"|N/A
+|colspan="3" style="text-align: center;"|N/A
 |-
 |512x512
 |578,9||511,5||332,9
-|colspan="3" style="text-align: center !important;"|N/A
+|colspan="3" style="text-align: center;"|N/A
 |-
 |1024x1024
 |171,7||149,3||91,1
@@ -153,29 +155,13 @@ The second version of the Video Coding Engine added B-Frames support and nothing
 
 == Devices ==
 {|
-| HD 7790
-| HD 8770
-| R7 260
-| R7 260X
-| R9 290
+|HD 7790||HD 8770||R7 260||R7 260X||R9 290
 |-
-| R9 290X
-| R9 295X2
-| R7 360
-| R9 360
-| R9 390
+|R9 290X||R9 295X2||R7 360||R9 360||R9 390
 |-
-| R9 390X
-| R9 M385
-| R9 M385X
-| R7 455
-| Steamroller-Kaveri
+|R9 390X||R9 M385||R9 M385X||R7 455||Steamroller-Kaveri
 |-
-| Steamroller-Godavi
-| Jaguar-Kabini
-| Jaguar-Temash
-| Puma-Beema
-| Puma-Mullins
+|Steamroller-Godavi||Jaguar-Kabini||Jaguar-Temash||Puma-Beema||Puma-Mullins
 |}
 
 = Video Coding Engine 3.0 =
@@ -183,11 +169,7 @@ The first version that supported up to 4096x2160 encoding at reasonable speed an
 
 == Devices ==
 {|
-| R9 285
-| R9 380
-| R9 380X
-| R9 M395X
-|
+|R9 285||R9 380||R9 380X||R9 M395X||
 |}
 
 == Video Coding Engine 3.1 ==
@@ -196,11 +178,7 @@ do this, however it was most likely to reduce the cost of the GPU.
 
 == Devices ==
 {|
-| R9 Fury
-| R9 Fury X
-| R9 Nano
-| Pro Duo
-|
+|R9 Fury||R9 Fury X||R9 Nano||Pro Duo||
 |}
 
 Accelerated Processing Units supported: Carrizo, Bristol Ridge, Toronto
@@ -210,11 +188,7 @@ Version 3.4 added support for H265/HEVC encoding at the cost of reduced throughp
 
 == Devices ==
 {|
-| RX 460
-| RX 470
-| RX 480
-|
-|
+|RX 460||RX 470||RX 480||||
 |}
 
 = Video Coding Engine 4.0 =
@@ -222,11 +196,7 @@ This version is supposedly used in the upcoming Vega graphics cards, not much is
 
 == Devices ==
 {|
-| Vega FE
-| RX Vega
-|
-|
-|
+|Vega FE||RX Vega||||||
 |}
 
 = Other Information =
