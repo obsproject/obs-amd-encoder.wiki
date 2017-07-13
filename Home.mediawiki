@@ -21,40 +21,6 @@ Most modern and high-performance AMD cards have support for the Video Coding Eng
 == [[Guide: Troubleshooting]] ==
 If you are having issues with the encoder or OBS Studio while using the encoder, this is your first stop. It will tell you '''exactly''' what you need to do in order to get the basics out of the way. If you read it through to the end and actually follow the steps, the Frequently Asked Questions and the instructions on how to submit an Issue you will significantly reduce the time it takes for us to help you.
 
-
-| Resolution | Speed  | Balanced | Quality | Speed  | Balanced | Quality |
-|:----------:|-------:|---------:|--------:|-------:|---------:|--------:|
-|            | AVC    |          |         | HEVC   |          |         |
-| 1:1        | -      | -        | -       | -      | -        | -       |
-|    256x256 | 1127,0 | 1385,1   | 1033,5  |        |          |         |
-|    512x512 | 578,9  | 511,5    | 332,9   |        |          |         |
-|  1024x1024 | 171,7  | 149,3    | 91,1    |        |          |         |
-|  2048x2048 | N/A    | N/A      | N/A     |        |          |         |
-| 4:3        | -      | -        | -       | -      | -        | -       |
-|    320x240 | 1356,0 | 1270,6   | 920,9   |        |          |         |
-|    480x360 | 815,8  | 739,6    | 492,7   |        |          |         |
-|    640x480 | 505,3  | 445,9    | 288,5   |        |          |         |
-|    800x600 | 347,2  | 306,3    | 192,6   |        |          |         |
-|   1024x768 | 226,3  | 197,4    | 118,7   |        |          |         |
-|   1152x864 | 180,5  | 157,5    | 96,0    |        |          |         |
-|  1600x1200 | 95,6   | 83,1     | 50,2    |        |          |         |
-| 5:4        | -      | -        | -       | -      | -        | -       |
-|  1280x1024 | 138,7  | 120,6    | 73,1    |        |          |         |
-| 16:9       | -      | -        | -       | -      | -        | -       |
-|    426x240 | 1207,8 | 1102,6   | 774,9   |        |          |         |
-|    640x360 | 662,8  | 586,5    | 380,5   |        |          |         |
-|    854x480 | 382,4  | 351,0    | 223,6   |        |          |         |
-|    960x540 | 329,4  | 288,8    | 180,0   |        |          |         |
-|   1280x720 | 194,4  | 169,4    | 103,6   |        |          |         |
-|   1366x768 | 166,0  | 146,6    | 90,2    |        |          |         |
-|  1920x1080 | 87,5   | 76,3     | 46,1    |        |          |         |
-|  2560x1440 | N/A    | N/A      | N/A     |        |          |         |
-|  3840x2160 | N/A    | N/A      | N/A     |        |          |         |
-| 16:10, 8:5 | -      | -        | -       | -      | -        | -       |
-|   1280x800 | 175,3  | 153,2    | 93,4    |        |          |         |
-|   1440x900 | 136,1  | 119,3    | 73,0    |        |          |         |
-|  1920x1200 | 80,0   | 69,5     | 41,8    |        |          |         |
-
 = Other Information =
 If you have a GPU or APU with VCE support and it is not yet listed here or there are no limits for it known, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.9.9.6/AMFSpeedTest.zip)! Once you have run the test, create an issue and it will be added to the wiki.
 
