@@ -37,14 +37,16 @@ The first version of the Video Coding Engine that has been released to the publi
 |-
 !colspan="7" style="text-align: center;"|1:1
 |-
-|256x256||1127,0||1385,1||1033,5|colspan="3" style="text-align: center !important;"|N/A
+|256x256
+|1127,0||1385,1||1033,5
+|colspan="3" style="text-align: center !important;"|N/A
 |-
-|512x512||578,9||511,5||332,9|colspan="3" style="text-align: center !important;"|N/A
+|512x512
+|578,9||511,5||332,9
+|colspan="3" style="text-align: center !important;"|N/A
 |-
 |1024x1024
-|171,7
-|149,3
-|91,1
+|171,7||149,3||91,1
 |colspan="3" style="text-align: center;"|N/A
 |-
 |2048x2048
@@ -53,97 +55,67 @@ The first version of the Video Coding Engine that has been released to the publi
 !colspan="7" style="text-align: center;"|4:3
 |-
 |320x240
-|1356,0
-|1270,6
-|920,9
+|1356,0||1270,6||920,9
 |colspan="3" style="text-align: center;"|N/A
 |-
 |480x360
-|815,8
-|739,6
-|492,7
+|815,8||739,6||492,7
 |colspan="3" style="text-align: center;"|N/A
 |-
 |640x480
-|505,3
-|445,9
-|288,5
+|505,3||445,9||288,5
 |colspan="3" style="text-align: center;"|N/A
 |-
 |800x600
-|347,2
-|306,3
-|192,6
+|347,2||306,3||192,6
 |colspan="3" style="text-align: center;"|N/A
 |-
 |1024x768
-|226,3
-|197,4
-|118,7
+|226,3||197,4||118,7
 |colspan="3" style="text-align: center;"|N/A
 |-
 |1152x864
-|180,5
-|157,5
-|96,0
+|180,5||157,5||96,0
 |colspan="3" style="text-align: center;"|N/A
 |-
 |1600x1200
-|95,6
-|83,1
-|50,2
+|95,6||83,1||50,2
 |colspan="3" style="text-align: center;"|N/A
 |-
 !colspan="7" style="text-align: center;"|5:4
 |-
 |1280x1024
-|138,7
-|120,6
-|73,1
+|138,7||120,6||73,1
 |colspan="3" style="text-align: center;"|N/A
 |-
 !colspan="7" style="text-align: center;"|16:9
 |-
 |426x240
-|1207,8
-|1102,6
-|774,9
+|1207,8||1102,6||774,9
 |colspan="3" style="text-align: center;"|N/A
 |-
 |640x360
-|662,8
-|586,5
-|380,5
+|662,8||586,5||380,5
 |colspan="3" style="text-align: center;"|N/A
 |-
 |854x480
-|382,4
-|351,0
-|223,6
+|382,4||351,0||223,6
 |colspan="3" style="text-align: center;"|N/A
 |-
 |960x540
-|329,4
-|288,8
-|180,0
+|329,4||288,8||180,0
 |colspan="3" style="text-align: center;"|N/A
 |-
 |1280x720
-|194,4
-|169,4
-|103,6
+|194,4||169,4||103,6
 |colspan="3" style="text-align: center;"|N/A
 |-
 |1366x768
-|166,0
-|146,6
-|90,2
+|166,0||146,6||90,2
 |colspan="3" style="text-align: center;"|N/A
 |-
 |1920x1080
-|87,5
-|76,3
-|46,1
+|87,5||76,3||46,1
 |colspan="3" style="text-align: center;"|N/A
 |-
 |2560x1440
@@ -155,21 +127,15 @@ The first version of the Video Coding Engine that has been released to the publi
 !colspan="7" style="text-align: center;"|8:5, 16:10
 |-
 |1280x800
-|175,3
-|153,2
-|93,4
+|175,3||153,2||93,4
 |colspan="3" style="text-align: center;"|N/A
 |-
 |1440x900
-|136,1
-|119,3
-|73,0
+|136,1||119,3||73,0
 |colspan="3" style="text-align: center;"|N/A
 |-
 |1920x1200
-|80,0
-|69,5
-|41,8
+|80,0||69,5||41,8
 |colspan="3" style="text-align: center;"|N/A
 |-
 !colspan="7" style="text-align: center;"|7:3, 21:9
@@ -181,7 +147,6 @@ The first version of the Video Coding Engine that has been released to the publi
 |2560x1080
 |colspan="6" style="text-align: center;"|N/A
 |}
-
 
 = Video Coding Engine 2.0 =
 The second version of the Video Coding Engine added B-Frames support and nothing else. It is identical in speed to most cards of the first version.
