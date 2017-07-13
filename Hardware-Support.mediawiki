@@ -74,7 +74,7 @@ The first version of the Video Coding Engine that has been released to the publi
 |}
 
 == Expected peak Framerate at Resolutions ==
-{| style="width: 100%; text-align: right;"
+{| class="wikitable" style="width: 100%; text-align: right;"
 ! Resolution
 !colspan="3" style="text-align: center;"|H264/AVC
 !colspan="3" style="text-align: center;"|H265/HEVC
