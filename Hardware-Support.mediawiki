@@ -206,7 +206,32 @@ The first version of the Video Coding Engine that has been released to the publi
 |-
 !colspan="7" style="text-align: center;"|8:5, 16:10
 |-
+|1280x800
+|175,3
+|153,2
+|93,4
+|colspan="3" style="text-align: center;"|N/A
+|-
+|1440x900
+|136,1
+|119,3
+|73,0
+|colspan="3" style="text-align: center;"|N/A
+|-
+|1920x1200
+|80,0
+|69,5
+|41,8
+|colspan="3" style="text-align: center;"|N/A
+|-
 !colspan="7" style="text-align: center;"|7:3, 21:9
+|-
+|1680x720
+|colspan="3" style="text-align: center;"|Untested
+|colspan="3" style="text-align: center;"|N/A
+|-
+|2560x1080
+|colspan="6" style="text-align: center;"|N/A
 |}
 
 
