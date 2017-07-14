@@ -3,7 +3,7 @@ The plugin requires that your AMD GPU or APU has support for the Video Coding En
 If you have a GPU or APU with VCE support and it is not yet listed here or there are no limits for it known, you can [//github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.9.9.6/AMFSpeedTest.zip run the test yourself]! Once you have run the test, create an issue and it will be added to the wiki.
 
 = [[Hardware VCE1.0|Video Coding Engine 1.0]] =
-The first version of the Video Coding Engine that has been released to the public. It supports H264 Advanced Video Coding and Scalable Video Coding encoding, the YUV 4:2:0 (I420, NV12) color format and has I- and P-Frames.
+The first public Video Coding Engine on an AMD card which can encode the two basic H264 codecs AVC (Advanced Video Coding) and SVC (Scalable Video Coding). It supports the NV12 color format, encodes I- & P-Frames, supports the Profiles Baseline, Main, and High (with the highest Profile Level being 5.1) and can at most encode resolutions up to 1920x1920.
 
 == Devices ==
 {|
