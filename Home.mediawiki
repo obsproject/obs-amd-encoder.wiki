@@ -21,9 +21,6 @@ Most modern and high-performance AMD cards have support for the Video Coding Eng
 == [[Guide: Troubleshooting]] ==
 If you are having issues with the encoder or OBS Studio while using the encoder, this is your first stop. It will tell you '''exactly''' what you need to do in order to get the basics out of the way. If you read it through to the end and actually follow the steps, the Frequently Asked Questions and the instructions on how to submit an Issue you will significantly reduce the time it takes for us to help you.
 
-= Other Information =
-If you have a GPU or APU with VCE support and it is not yet listed here or there are no limits for it known, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.9.9.6/AMFSpeedTest.zip)! Once you have run the test, create an issue and it will be added to the wiki.
-
 === Footnotes ===
 
 <sup>1</sup> Encoding at 3840x2160 90 FPS requires Hardware capable of both encoding and handling the data stream. It was tested on an ASUS Strix OC 2 CuCore R9 285 combined with an FX-6350 overclocked to 5.4 Ghz.
