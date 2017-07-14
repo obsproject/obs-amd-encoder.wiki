@@ -1,6 +1,6 @@
 The plugin requires that your AMD GPU or APU has support for the Video Coding Engine (at least Version 1.0) in addition to always requiring the latest (not the recommended) driver. For convenience all supported GPUs and APUs are listed here.
 
-= Video Coding Engine 1.0 =
+= [[Hardware VCE1.0|Video Coding Engine 1.0]] =
 The first version of the Video Coding Engine that has been released to the public. It supports H264 Advanced Video Coding and Scalable Video Coding encoding, the YUV 4:2:0 (I420, NV12) color format and has I- and P-Frames.
 
 == Devices ==
@@ -150,7 +150,7 @@ The first version of the Video Coding Engine that has been released to the publi
 |colspan="6" style="text-align: center;"|N/A
 |}
 
-= Video Coding Engine 2.0 =
+= [[Hardware VCE2.0|Video Coding Engine 2.0]] =
 The second version of the Video Coding Engine added B-Frames support and nothing else. It is identical in speed to most cards of the first version.
 
 == Devices ==
@@ -164,7 +164,7 @@ The second version of the Video Coding Engine added B-Frames support and nothing
 |Steamroller-Godavi||Jaguar-Kabini||Jaguar-Temash||Puma-Beema||Puma-Mullins
 |}
 
-= Video Coding Engine 3.0 =
+= [[Hardware VCE3.0|Video Coding Engine 3.0]] =
 The first version that supported up to 4096x2160 encoding at reasonable speed and offered all the features of version 2.0 and 1.0. 
 
 == Devices ==
@@ -172,7 +172,7 @@ The first version that supported up to 4096x2160 encoding at reasonable speed an
 |R9 285||R9 380||R9 380X||R9 M395X||
 |}
 
-== Video Coding Engine 3.1 ==
+= [[Hardware VCE3.0|Video Coding Engine 3.1]] =
 An iteration of the 3.0 version which has identical features, but lower maximum throughput. It is unknown why AMD chose to 
 do this, however it was most likely to reduce the cost of the GPU.
 
@@ -183,7 +183,7 @@ do this, however it was most likely to reduce the cost of the GPU.
 
 Accelerated Processing Units supported: Carrizo, Bristol Ridge, Toronto
 
-= Video Coding Engine 3.4 =
+= [[Hardware VCE3.4|Video Coding Engine 3.4]] =
 Version 3.4 added support for H265/HEVC encoding at the cost of reduced throughput in H264/AVC and H264/SVC encoding and also losing the ability to encode B-Frames.
 
 == Devices ==
@@ -191,7 +191,7 @@ Version 3.4 added support for H265/HEVC encoding at the cost of reduced throughp
 |RX 460||RX 470||RX 480||||
 |}
 
-= Video Coding Engine 4.0 =
+= [[Hardware VCE4.0|Video Coding Engine 4.0]] =
 This version is supposedly used in the upcoming Vega graphics cards, not much is known about them. Supposedly the first generation to support "Radeon Virtualized Encoding" (in Radeon Pro cards apparently) and massively faster. All this is unconfirmed as the cards have not been released yet.
 
 == Devices ==
