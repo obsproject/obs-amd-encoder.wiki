@@ -2,7 +2,7 @@ The plugin requires that your AMD GPU or APU has support for the Video Coding En
 
 If you have a GPU or APU with VCE support and it is not yet listed here or there are no limits for it known, you can [//github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.9.9.6/AMFSpeedTest.zip run the test yourself]! Once you have run the test, create an issue and it will be added to the wiki.
 
-= [[Hardware VCE1.0|Video Coding Engine 1.0]] =
+= Video Coding Engine 1.0 =
 The first public Video Coding Engine on an AMD card which can encode the two basic H264 codecs AVC (Advanced Video Coding) and SVC (Scalable Video Coding). It supports the NV12 color format, encodes I- & P-Frames, supports the Profiles Baseline, Main, and High (with the highest Profile Level being 5.1) and can at most encode resolutions up to 1920x1920.
 
 == Devices ==
@@ -31,7 +31,9 @@ The first public Video Coding Engine on an AMD card which can encode the two bas
 |R7 450||Piledriver||Trinity||Richland||
 |}
 
-== Peformance ==
+== [[Hardware VCE1.0|Capabilities|]] ==
+
+== Performance ==
 These values are expected peak throughput framerates with nothing else using the GPU and without the CPU to GPU latency.
 {| class="wikitable" style="width: 100%; text-align: right !important;"
 !Resolution
@@ -153,7 +155,7 @@ These values are expected peak throughput framerates with nothing else using the
 |colspan="6" style="text-align: center;"|N/A
 |}
 
-= [[Hardware VCE2.0|Video Coding Engine 2.0]] =
+= Video Coding Engine 2.0 =
 The second version of the Video Coding Engine added B-Frames support and nothing else. It is identical in speed to most cards of the first version.
 
 == Devices ==
@@ -167,7 +169,11 @@ The second version of the Video Coding Engine added B-Frames support and nothing
 |Steamroller-Godavi||Jaguar-Kabini||Jaguar-Temash||Puma-Beema||Puma-Mullins
 |}
 
-= [[Hardware VCE3.0|Video Coding Engine 3.0]] =
+== [[Hardware VCE2.0|Capabilities|]] ==
+
+== Performance ==
+
+= Video Coding Engine 3.0 =
 The first version that supported up to 4096x2160 encoding at reasonable speed and offered all the features of version 2.0 and 1.0. 
 
 == Devices ==
@@ -175,25 +181,38 @@ The first version that supported up to 4096x2160 encoding at reasonable speed an
 |R9 285||R9 380||R9 380X||R9 M395X||
 |}
 
-= [[Hardware VCE3.0|Video Coding Engine 3.1]] =
+== [[Hardware VCE3.0|Capabilities|]] ==
+
+== Performance ==
+
+= Hardware VCE3.0 =
 An iteration of the 3.0 version which has identical features, but lower maximum throughput. It is unknown why AMD chose to 
 do this, however it was most likely to reduce the cost of the GPU.
 
 == Devices ==
 {|
-|R9 Fury||R9 Fury X||R9 Nano||Pro Duo||
+|R9 Fury||R9 Fury X||R9 Nano||Pro Duo||Carrizo
+|-
+|Bristol Ridge||Toronto
 |}
 
-Accelerated Processing Units supported: Carrizo, Bristol Ridge, Toronto
+== [[Hardware VCE3.1|Capabilities|]] ==
 
-= [[Hardware VCE3.4|Video Coding Engine 3.4]] =
+== Performance ==
+
+= Video Coding Engine 3.4 =
 Version 3.4 added support for H265/HEVC encoding at the cost of reduced throughput in H264/AVC and H264/SVC encoding and also losing the ability to encode B-Frames.
 
 == Devices ==
 {|
 |RX 460||RX 470||RX 480||RX 560||RX 570
-|RX 580||
+|-
+|RX 580
 |}
+
+== [[Hardware VCE3.4|Capabilities|]] ==
+
+== Performance ==
 
 = [[Hardware VCE4.0|Video Coding Engine 4.0]] =
 This version is supposedly used in the upcoming Vega graphics cards, not much is known about them. Supposedly the first generation to support "Radeon Virtualized Encoding" (in Radeon Pro cards apparently) and massively faster. All this is unconfirmed as the cards have not been released yet.
@@ -217,3 +236,5 @@ If you have a GPU or APU with VCE support and it is not yet listed here or there
 - Wikipedia - https://en.wikipedia.org/wiki/Radeon_HD_8000_Series
 - Wikipedia - https://en.wikipedia.org/wiki/Radeon_HD_7000_Series
 - Github Issues
+
+__NOTOC__
