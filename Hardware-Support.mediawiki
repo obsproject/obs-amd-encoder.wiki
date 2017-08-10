@@ -185,7 +185,7 @@ The first version that supported up to 4096x2160 encoding at reasonable speed an
 
 == Performance ==
 
-= Hardware VCE3.0 =
+= Video Coding Engine 3.1 =
 An iteration of the 3.0 version which has identical features, but lower maximum throughput. It is unknown why AMD chose to 
 do this, however it was most likely to reduce the cost of the GPU.
 
@@ -193,7 +193,7 @@ do this, however it was most likely to reduce the cost of the GPU.
 {|
 |R9 Fury||R9 Fury X||R9 Nano||Pro Duo||Carrizo
 |-
-|Bristol Ridge||Toronto
+|Bristol Ridge||Toronto||Stoney Ridge
 |}
 
 == [[Hardware VCE3.1|Capabilities|]] ==
@@ -219,7 +219,7 @@ This version is supposedly used in the upcoming Vega graphics cards, not much is
 
 == Devices ==
 {|
-|Vega FE||RX Vega||||||
+|Vega FE||RX Vega||Raven Ridge?||||
 |}
 
 = Other Information =
