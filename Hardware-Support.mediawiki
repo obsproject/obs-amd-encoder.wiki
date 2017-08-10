@@ -31,7 +31,8 @@ The first public Video Coding Engine on an AMD card which can encode the two bas
 |R7 450||Piledriver||Trinity||Richland||
 |}
 
-== Expected peak Framerate at Resolutions ==
+== Peformance ==
+These values are expected peak throughput framerates with nothing else using the GPU and without the CPU to GPU latency.
 {| class="wikitable" style="width: 100%; text-align: right !important;"
 !Resolution
 !colspan="3" style="text-align: center;"|H264/AVC
