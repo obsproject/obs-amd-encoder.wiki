@@ -191,8 +191,8 @@ Version 3.4 added support for H265/HEVC encoding at the cost of reduced throughp
 
 == Devices ==
 {|
-|RX 460||RX 470||RX 480||RX 560||
-|RX 570||RX 580||||||
+|RX 460||RX 470||RX 480||RX 560||RX 570
+|RX 580||
 |}
 
 = [[Hardware VCE4.0|Video Coding Engine 4.0]] =
