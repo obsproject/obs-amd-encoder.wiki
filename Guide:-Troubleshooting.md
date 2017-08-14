@@ -39,7 +39,7 @@ Once you have done all of the above steps (everyone knows when you didn't) and y
 * Installed Open Broadcaster Software Studio Version
 * Installed Plugin Version
 * Installed AMD Driver Version (For Alpha/Beta/Preview versions include the full download name!)
-* The latest/current log file from Open Broadcaster Software Studio showing the Issue (start OBS with --verbose --log_unfiltered --unfiltered_log as parameter!)
+* The latest/current log file from Open Broadcaster Software Studio showing the Issue (start OBS with --verbose --log_unfiltered --unfiltered_log as parameter and tick the Debug option in the encoder!)
 * Full Description of the Issue
 
 *If your Issue only appears in recorded/streamed content, the following will also be required:*
