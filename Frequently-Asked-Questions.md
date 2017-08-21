@@ -39,10 +39,11 @@ Good that you asked, since starting with 1.4 you can now hover over the option i
 Unfortunately not yet. Hardware encoding is primarily meant for speed instead of quality, so it will be a long time before any vendor can match the quality of x264. If AMD, Intel or NVidia ever were to fully open source their encoder and allow outside people to create their own kernel/runtime, then we might see improvements in the future. At the moment, no vendor currently has their encoder fully open sourced.
 
 ### Q: Are other color formats than NV12 supported?
-Supported yes, but the output will still be NV12. This is due to hardware restrictions according to Mikhail from AMD.
+The Hardware encoder only supports NV12 at the moment, any other color format will have to be converted which usually results in less performance or outright broken experiences.
 
 ## Problems & Solutions
 
+* [OBS Studio crashes when i click Stream/Record!](#q-obs-studio-crashes-when-i-click-streamrecord)
 * [My settings keep getting changed!](#q-my-settings-keep-getting-changed)
 * [Colors in my Stream/Recording are wrong/too dark!](#q-colors-in-my-streamrecording-are-wrongtoo-dark)
 * [I want to get the same quality as x264!](#q-i-want-to-get-the-same-quality-as-x264)
@@ -58,6 +59,9 @@ Supported yes, but the output will still be NV12. This is due to hardware restri
 * [I can't seek in the recorded file!](#q-i-cant-seek-in-the-recorded-file)
 * [The output doesn't play back properly!](#q-the-output-doesnt-play-back-properly)
 * [The message 'Encoding overloaded!' shows up even though it used to work correctly!](#q-the-message-encoding-overloaded-shows-up-even-though-it-used-to-work-correctly)
+
+### Q: OBS Studio crashes when i click Stream/Record!
+Crashes usually indicate an unstable system or a Driver in an invalid state and can be fixed by restoring either to their proper state. An unstable system can be caused by Hardware, Overclocking, attached USB Devices or Windows itself while a Driver in an invalid state can be caused by Overclocking, Hardware failure, Windows Update and non-AMD GPU modding tools.
 
 ### Q: My settings keep getting changed!
 You probably have a preset selected, which will constantly overwrite your settings with the ones from the preset. Some presets allow you to change the Bitrate within certain limits while others are more strict about that.
