@@ -31,7 +31,17 @@ The first public Video Coding Engine on an AMD card which can encode the two bas
 |R7 450||Piledriver||Trinity||Richland||
 |}
 
-== [[Hardware VCE1.0|Capabilities|]] ==
+== Capabilities ==
+=== AVC/SVC (H264) ===
+* Type: Hardware Accelerated
+* Resolution 64x64 - 1920x1920
+* Interlacing: No
+* Max. Profile: High
+* Max. Level: 5.1
+* B-Frames: No
+* Max. Simultaneous Streams: 16
+* Formats: NV12 (Native/Output), YUV420P, YV12, BGRA, RGBA, ARGB
+* Backends: DirectX 11, OpenGL, OpenCL, Host
 
 == Performance ==
 These values are expected peak throughput framerates with nothing else using the GPU and without the CPU to GPU latency.
