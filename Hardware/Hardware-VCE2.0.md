@@ -1,4 +1,7 @@
-The second version of the Video Coding Engine added B-Frames support and nothing else. It is identical in speed to most cards of the first version.
+These values are barebone hardware access with no CPU/GPU transfer or synchronization tasks in between. Real world performance will likely be ~5% slower due to the synchronization and transfer tasks necessary.
+
+Back to: [[Hardware-Support|Hardware Support]]
+
 
 # Capabilities
 * Acceleration: Hardware
