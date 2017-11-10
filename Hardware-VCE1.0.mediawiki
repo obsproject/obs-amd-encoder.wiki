@@ -122,4 +122,4 @@ Back to: [[Hardware-Support|Hardware Support]]
 |colspan="6" style="text-align: center;"|N/A
 |}
 
-[Hardware Support](Back to Hardware Support)
+Back to: [[Hardware-Support|Hardware Support]]
