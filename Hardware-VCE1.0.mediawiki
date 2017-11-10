@@ -1,6 +1,6 @@
 These values are barebone hardware access with no CPU/GPU transfer or synchronization tasks in between. Real world performance will likely be ~5% slower due to the synchronization and transfer tasks necessary.
 
-Back to: [Hardware-Support Hardware Support)
+Back to: [Hardware-Support Hardware Support]
 
 {| class="wikitable" style="width: 100%; text-align: right !important;"
 !Resolution
