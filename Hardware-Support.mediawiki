@@ -14,11 +14,11 @@ The first public Video Coding Engine on an AMD card which can encode the two bas
 |-
 |HD 7990||HD 8670||HD 8730||HD 8760||HD 8870 
 |-
-|HD 8950||HD 8970||HD 8990||R5 240||R7 240
+|HD 8950||HD 8970||HD 8990||R7 250X||R7 260
 |-
-|R7 250||R7 250E||R7 250X||R7 265||R9 270
+|R7 260X||R7 265||R9 270||R9 270X
 |-
-|R9 270X||R9 280||R9 280X||R5 330||R5 340
+|R9 280||R9 280X||R5 330||R5 340
 |-
 |R7 340||R7 350||R7 370||R9 370||R9 370X
 |-
