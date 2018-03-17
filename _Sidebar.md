@@ -8,7 +8,7 @@
 * [Supporting Users](Guide%3A-Supporting-Users)
 
 # [Hardware Support](Hardware-Support)  
-* [VCE 1.0](Hardware-VCE1.0)
+* [VCE 1.0](Hardware-Support#video-coding-engine-10)
 * [VCE 2.0](Hardware-VCE2.0)
 * [VCE 3.0](Hardware-VCE3.0)
 * [VCE 3.4](Hardware-VCE3.4)
