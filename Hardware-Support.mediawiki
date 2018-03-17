@@ -5,7 +5,7 @@ If you have a GPU or APU with VCE support and it is not yet listed here or there
 = Video Coding Engine 1.0 =
 The first public Video Coding Engine on an AMD card which can encode the two basic H264 codecs AVC (Advanced Video Coding) and SVC (Scalable Video Coding). It supports the NV12 color format, encodes I- & P-Frames, supports the Profiles Baseline, Main, and High (with the highest Profile Level being 5.1) and can at most encode resolutions up to 1920x1920.
 
-== Devices ==
+=== Devices ===
 {|
 |-
 |HD 7730||HD 7750||HD 7770||HD 7850||HD 7870 
@@ -31,8 +31,8 @@ The first public Video Coding Engine on an AMD card which can encode the two bas
 |Trinity||Richland||
 |}
 
-== Capabilities ==
-=== AVC/SVC (H264) ===
+=== Capabilities ===
+===== AVC/SVC (H264) =====
 * Type: Hardware Accelerated
 * Resolution 64x64 - 1920x1920
 * Interlacing: No
@@ -43,7 +43,7 @@ The first public Video Coding Engine on an AMD card which can encode the two bas
 * Formats: NV12 (Native/Output), YUV420P, YV12, BGRA, RGBA, ARGB
 * Backends: DirectX 11, OpenGL, OpenCL, Host
 
-== Performance ==
+=== Performance ===
 Expected encoding throughput can be found on [[Hardware-VCE1.0|this page]].
 
 = Video Coding Engine 2.0 =
