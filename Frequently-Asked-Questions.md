@@ -7,30 +7,27 @@ Ever wondered if the question you bugged someone with has already been answered?
 * [Q&A for Other Stuff](#other-stuff)
 
 ## Basics
-* [Why does this plugin exist?](#q-why-does-this-plugin-exist)
-* [What does this allow me to do?](#q-what-does-this-allow-me-to-do)
-* [Do I need to manually install this plugin?](#q-do-i-need-to-manually-install-this-plugin)
+* [What does this plugin do and why do I need it?](#q-what-does-this-plugin-do-and-why-do-i-need-it)
 * [Is this free? Can I use this in commercial environments?](#q-is-this-free-can-i-use-this-in-commercial-environments)
 * [I have the plugin, how do I use it now?](#q-i-have-the-plugin-how-do-i-use-it-now)
 * [There's too many options, what do they all do?](#q-theres-too-many-options-what-do-they-all-do)
 * [Is it possible to achieve x264 quality with this?](#q-is-it-possible-to-achieve-x264-quality-with-this)
 * [Are other color formats than NV12 supported?](#q-are-other-color-formats-than-nv12-supported)
 
-### Q: Why does this plugin exist?
-This plugin exists because the default Media Foundation implementation had massively varying results, often underperforming on systems or outright refusing to work.
+### Q: What does this plugin do and why do I need it?
+#### Q: Why does this plugin exist?
+#### Q: What does this allow me to do?
+#### Q: Do I need to manually install this plugin?
+The AMF Encoder Plugin is meant as a replacement for the Media Foundation based AMD Encoder that often under-performed and didn't reach peak performance levels at all times. Since OBS Studio 0.16.x it has been merged into OBS Studio and has replaced the Media Foundation encoder entirely, and updates to the plugin are often merged into the next OBS Studio hotfix while also being released separately.
 
-### Q: What does this allow me to do?
-It allows you to use the dedicated hardware inside AMD APUs and GPUs for encoding your H.264 (AVC/SVC) and H.265 (HEVC) streams with next to no impact on the system.
-
-### Q: Do I need to manually install this plugin?
-Definitely not, OBS Studio 0.16.* and up always contain a plugin version fairly recent. There are times when the plugin version here is newer than the one in OBS, but usually things should work. If they don't, then yes you need to manually install this plugin.
+With this plugin you will be able to use your AMD GPU or APU to encode Video using H264 or H265, thus reducing your CPU usage drastically while also sacrificing some video quality. It is very flexible in terms of configuration and exposes all options available to developers as user-friendly and documented options to you.
 
 ### Q: Is this free? Can I use this in commercial environments?
 Yes, it is completely free as it is licensed under the [X11/MIT License](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/blob/master/LICENSE). You are free to modify and redistribute the software to others including commercial partners.  
 If you use this plugin for anything commercial, [send me a message](mailto://info@xaymar.com). I really want to see what you're using it for.
 
 ### Q: I have the plugin, how do I use it now?
-It's integrated with both Output Modes in OBS Studio. In simple mode select 'Hardware (AMD)', in advanced mode select 'H264 Encoder (AMD Advanced Media Framework)'. After you have done that, setting it up should be rather quick and easy.
+The plugin is integrated with both Output Modes in OBS Studio, which means that for 'Simple' mode you have to select 'Hardware (AMD)', while in advanced mode you have to select 'H264 Encoder (AMD Advanced Media Framework)' for Streaming. There is also a H265 Encoder if your GPU or APU supports it. Configuring is fairly simple and the H264 Encoder even comes with presets to base your configuration on.
 
 ### Q: There's too many options, what do they all do?
 Good that you asked, since starting with 1.4 you can now hover over the option itself to learn more about it in a tooltip. On versions before 1.4, this [wiki page](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Configuration) might be of help.
@@ -43,10 +40,9 @@ The Hardware encoder only supports NV12 at the moment, any other color format wi
 
 ## Problems & Solutions
 
-* [OBS Studio crashes when i click Stream/Record!](#q-obs-studio-crashes-when-i-click-streamrecord)
-* [My settings keep getting changed!](#q-my-settings-keep-getting-changed)
-* [Colors in my Stream/Recording are wrong/too dark!](#q-colors-in-my-streamrecording-are-wrongtoo-dark)
-* [I want to get the same quality as x264!](#q-i-want-to-get-the-same-quality-as-x264)
+* [Why is OBS Studio crashing when i click Stream/Record?](#q-why-is-obs-studio-crashing-when-i click-streamrecord)
+* [What is causing my settings to be changed?](#q-what-is-causing-my-settings-to-be-changed)
+* [Why does my stream/recording look darker or wrong?](#q-why-does-my-streamrecording-look-darker-or-wrong)
 * [The output isn't in the same Framerate I set OBS Studio to!](#q-the-output-isnt-in-the-same-framerate-i-set-obs-studio-to)
 * [I have an APU, how do I use the latest Runtime?](#q-i-have-an-apu-how-do-i-use-the-latest-runtime)
 * [My stream/recording doesn't start!](#q-my-streamrecording-doesnt-start)
@@ -59,8 +55,10 @@ The Hardware encoder only supports NV12 at the moment, any other color format wi
 * [I can't seek in the recorded file!](#q-i-cant-seek-in-the-recorded-file)
 * [The output doesn't play back properly!](#q-the-output-doesnt-play-back-properly)
 * [The message 'Encoding overloaded!' shows up even though it used to work correctly!](#q-the-message-encoding-overloaded-shows-up-even-though-it-used-to-work-correctly)
+* [Colors in my Stream/Recording are wrong/too dark!](#q-colors-in-my-streamrecording-are-wrongtoo-dark)
 
-### Q: OBS Studio crashes when i click Stream/Record!
+### Q: Why is OBS Studio crashing when i click Stream/Record?
+#### Q: OBS Studio crashes when i click Stream/Record!
 There are various reasons for crashes, most of them are from the system itself:
 
 - The Intel GPU Driver is known to crash, to solve this you have to [uninstall the Intel GPU Driver completely using Display Driver Uninstaller](#q-how-do-i-perform-a-full-clean-uninstall-of-the-amd-driver).
@@ -68,18 +66,18 @@ There are various reasons for crashes, most of them are from the system itself:
 - Overclocking, hardware or software modding and other unstable configuration changes are also known to cause crashes.
 - It might actually be a bug in the plugin or the software using the plugin.
 
-### Q: My settings keep getting changed!
-You probably have a preset selected, which will constantly overwrite your settings with the ones from the preset. Some presets allow you to change the Bitrate within certain limits while others are more strict about that.
+### Q: What is causing my settings to be changed?
+#### Q: My settings keep getting changed!
+If you have a Preset selected in the H264 Encoder, the Preset will constantly try to keep the new value within certain limits. The exact limits of the presets can be found in code, but if you want to get rid of these limits you will have to clear the Preset option. Once you cleared the Preset option you should be free to put in whatever you wish.
 
-* Twitch: Bitrate within 1 and 4 mbit
-* YouTube: Bitrate within 1 and 25 mbit
-* Recording: Bitrate must be above 10 mbit
+If this happens without a Preset selected, it is possible that the value is outside of the valid range for your GPU. In this case the Plugin itself and OBS Studio is trying to prevent you from putting in a wrong value.
 
-### Q: Colors in my Stream/Recording are wrong/too dark!
-The AMD encoder relies on OBS to feed it the proper color range and space, so you must make sure that YUV Color Range is set to Partial and YUV Color Space is set to .601 or .709, depending on resolution. The plugin actually tells OBS Studio what to use, but there are rare cases where it doesn't work right.
+### Q: Why does my stream/recording look darker or wrong?
+#### Q: Colors in my Stream/Recording are wrong/too dark!
+The plugin itself only supports what your currently installed driver also supports, which most often means NV12 in terms of Color Format. Color Conversion for Color Space and Color Range is done automatically, however depending on what your target is this can look different than expected:
 
-### Q: I want to get the same quality as x264!
-It's not possible to get the same quality as x264, but you can get closer by increasing the bitrate slightly. An increase of ~200-500kbit over what you would have used for x264 should get you closer.
+- For streaming, most sites do not support anything else than NV12 601 Partial. Streaming in a different color format, space or range will result in wrongly displayed colors, clipped bright and dark colors or even outright being dropped from the platform. Additionally the different color format, space and range might look worse for streaming.
+- For recording, some playback software ignores the color information written to the file (VLC, Windows Media Player, Video Player, ...).
 
 ### Q: The output isn't in the same Framerate I set OBS Studio to!
 Make sure that you have disabled 'Frame Skipping' and that you don't get any 'Encoding overloaded!' messages, otherwise you might end up with a Variable Framerate file. The steps to solving the 'Encoding overloaded!' message usually include reducing the load on the encoder.
