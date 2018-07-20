@@ -40,7 +40,7 @@ The Hardware encoder only supports NV12 at the moment, any other color format wi
 
 ## Problems & Solutions
 
-* [Why is OBS Studio crashing when i click Stream/Record?](#q-why-is-obs-studio-crashing-when-i click-streamrecord)
+* [Why is OBS Studio crashing when i click Stream/Record?](#q-why-is-obs-studio-crashing-when-i-click-streamrecord)
 * [What is causing my settings to be changed?](#q-what-is-causing-my-settings-to-be-changed)
 * [Why does my stream/recording look darker or wrong?](#q-why-does-my-streamrecording-look-darker-or-wrong)
 * [The output isn't in the same Framerate I set OBS Studio to!](#q-the-output-isnt-in-the-same-framerate-i-set-obs-studio-to)
