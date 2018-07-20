@@ -34,9 +34,9 @@ Ever wondered if the question you bugged someone with has already been answered?
 # Questions and Answers
 
 ### Q: What does this plugin do and why do I need it?
-#### Q: Why does this plugin exist?
-#### Q: What does this allow me to do?
-#### Q: Do I need to manually install this plugin?
+##### Q: Why does this plugin exist?
+##### Q: What does this allow me to do?
+##### Q: Do I need to manually install this plugin?
 The AMF Encoder Plugin is meant as a replacement for the Media Foundation based AMD Encoder that often under-performed and didn't reach peak performance levels at all times. Since OBS Studio 0.16.x it has been merged into OBS Studio and has replaced the Media Foundation encoder entirely, and updates to the plugin are often merged into the next OBS Studio hotfix while also being released separately.
 
 With this plugin you will be able to use your AMD GPU or APU to encode Video using H264 or H265, thus reducing your CPU usage drastically while also sacrificing some video quality. It is very flexible in terms of configuration and exposes all options available to developers as user-friendly and documented options to you.
@@ -58,7 +58,7 @@ Unfortunately not yet. Hardware encoding is primarily meant for speed instead of
 The Hardware encoder only supports NV12 at the moment, any other color format will have to be converted which usually results in less performance or outright broken experiences.
 
 ### Q: Why is OBS Studio crashing when i click Stream/Record?
-#### Q: OBS Studio crashes when i click Stream/Record!
+##### Q: OBS Studio crashes when i click Stream/Record!
 There are various reasons for crashes, most of them are from the system itself:
 
 - The Intel GPU Driver is known to crash, to solve this you have to [uninstall the Intel GPU Driver completely using Display Driver Uninstaller](#q-how-do-i-perform-a-full-clean-uninstall-of-the-amd-driver).
@@ -67,13 +67,13 @@ There are various reasons for crashes, most of them are from the system itself:
 - It might actually be a bug in the plugin or the software using the plugin.
 
 ### Q: What is causing my settings to be changed?
-#### Q: My settings keep getting changed!
+##### Q: My settings keep getting changed!
 If you have a Preset selected in the H264 Encoder, the Preset will constantly try to keep the new value within certain limits. The exact limits of the presets can be found in code, but if you want to get rid of these limits you will have to clear the Preset option. Once you cleared the Preset option you should be free to put in whatever you wish.
 
 If this happens without a Preset selected, it is possible that the value is outside of the valid range for your GPU. In this case the Plugin itself and OBS Studio is trying to prevent you from putting in a wrong value.
 
 ### Q: Why does my stream/recording look darker or wrong?
-#### Q: Colors in my Stream/Recording are wrong/too dark!
+##### Q: Colors in my Stream/Recording are wrong/too dark!
 The plugin itself only supports what your currently installed driver also supports, which most often means NV12 in terms of Color Format. Color Conversion for Color Space and Color Range is done automatically, however depending on what your target is this can look different than expected:
 
 - For streaming, most sites do not support anything else than NV12 601 Partial. Streaming in a different color format, space or range will result in wrongly displayed colors, clipped bright and dark colors or even outright being dropped from the platform. Additionally the different color format, space and range might look worse for streaming.
@@ -92,7 +92,7 @@ That means that one or more settings you have configured aren't supported on you
 Set Coding Type to 'Default'.
 
 ### Q: FFMPEG shows an error that avcodec, avutil and avformat are missing after enabling OpenCL features!
-#### Q: OpenCL does not work!
+##### Q: OpenCL does not work!
 The OpenCL support in the Plugin and AMF rely on your Systems OpenCL.dll, which is usually provided by the AMD Driver but there are rare exceptions. A known cause of these errors are the Intel GPU Drivers, which replace the AMD and Nvidia libraries with its own version that is extremely broken and causes all applications using it to experience very strange bugs. The only known fix is to run Display Driver Uninstaller and have it completely remove all traces of the Intel GPU Driver.
 
 ### Q: My stream/recording is pixelated/blocky!
@@ -105,7 +105,7 @@ You most likely have a VBV Buffer Strictness set too high or a VBV Buffer Size s
 If you don't have a preset selected, you might have a broken AMD Driver install. These can happen and the simplest solution is to do a full clean uninstall. See the entry for this in [Other Stuff](#other-stuff).
 
 ### Q: I can't seek in the recorded file!
-#### Q: The output doesn't play back properly!
+##### Q: The output doesn't play back properly!
 Depending on what codec you chose to encode with there are different reasons for this. With H264/AVC encoded content it means that for some reason OBS failed to mux the output properly and it needs to be remuxed for it to work. With H265/HEVC content it is due to AMD not providing VUI headers which would contain the necessary timestamps for proper seeking.
 
 ### Q: The message 'Encoding overloaded!' shows up even though it used to work correctly!
