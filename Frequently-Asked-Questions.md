@@ -1,18 +1,37 @@
 Ever wondered if the question you bugged someone with has already been answered? Wonder no longer! This page is the page for questions that have been asked over and over again!
 
-# Questions & Answers
-
-* [Q&A for the Basics](#basics)
-* [Q&A for Problems & Solutions](#problems--solutions)
-* [Q&A for Other Stuff](#other-stuff)
-
 ## Basics
+
 * [What does this plugin do and why do I need it?](#q-what-does-this-plugin-do-and-why-do-i-need-it)
 * [Is this free? Can I use this in commercial environments?](#q-is-this-free-can-i-use-this-in-commercial-environments)
 * [I have the plugin, how do I use it now?](#q-i-have-the-plugin-how-do-i-use-it-now)
 * [There's too many options, what do they all do?](#q-theres-too-many-options-what-do-they-all-do)
 * [Is it possible to achieve x264 quality with this?](#q-is-it-possible-to-achieve-x264-quality-with-this)
 * [Are other color formats than NV12 supported?](#q-are-other-color-formats-than-nv12-supported)
+
+## Problems & Solutions
+
+* [Why is OBS Studio crashing when i click Stream/Record?](#q-why-is-obs-studio-crashing-when-i-click-streamrecord)
+* [What is causing my settings to be changed?](#q-what-is-causing-my-settings-to-be-changed)
+* [Why does my stream/recording look darker or wrong?](#q-why-does-my-streamrecording-look-darker-or-wrong)
+* [The output isn't in the same Framerate I set OBS Studio to!](#q-the-output-isnt-in-the-same-framerate-i-set-obs-studio-to)
+* [My stream/recording doesn't start!](#q-my-streamrecording-doesnt-start)
+* [I only have green blocks in my stream/recording!](#q-i-only-have-green-blocks-in-my-streamrecording)
+* [FFMPEG shows an error that avcodec, avutil and avformat are missing after enabling OpenCL features!](#q-ffmpeg-shows-an-error-that-avcodec-avutil-and-avformat-are-missing-after-enabling-opencl-features)
+* [OpenCL does not work!](#q-opencl-does-not-work)
+* [My stream/recording is pixelated!](#q-my-streamrecording-is-pixelatedblocky)
+* [The quality doesn't match the bitrate set!](#q-the-quality-doesnt-match-the-bitrate-set)
+* [The encoder isn't using my settings!](#q-the-encoder-isnt-using-my-settings)
+* [I can't seek in the recorded file!](#q-i-cant-seek-in-the-recorded-file)
+* [The output doesn't play back properly!](#q-the-output-doesnt-play-back-properly)
+* [The message 'Encoding overloaded!' shows up even though it used to work correctly!](#q-the-message-encoding-overloaded-shows-up-even-though-it-used-to-work-correctly)
+* (Deprecated) [I have an APU, how do I use the latest Runtime?](#q-i-have-an-apu-how-do-i-use-the-latest-runtime)
+
+## Other Stuff
+
+* [Q: How do I perform a full clean uninstall of the AMD Driver?](#q-how-do-i-perform-a-full-clean-uninstall-of-the-amd-driver)
+
+# Questions and Answers
 
 ### Q: What does this plugin do and why do I need it?
 #### Q: Why does this plugin exist?
@@ -37,25 +56,6 @@ Unfortunately not yet. Hardware encoding is primarily meant for speed instead of
 
 ### Q: Are other color formats than NV12 supported?
 The Hardware encoder only supports NV12 at the moment, any other color format will have to be converted which usually results in less performance or outright broken experiences.
-
-## Problems & Solutions
-
-* [Why is OBS Studio crashing when i click Stream/Record?](#q-why-is-obs-studio-crashing-when-i-click-streamrecord)
-* [What is causing my settings to be changed?](#q-what-is-causing-my-settings-to-be-changed)
-* [Why does my stream/recording look darker or wrong?](#q-why-does-my-streamrecording-look-darker-or-wrong)
-* [The output isn't in the same Framerate I set OBS Studio to!](#q-the-output-isnt-in-the-same-framerate-i-set-obs-studio-to)
-* [I have an APU, how do I use the latest Runtime?](#q-i-have-an-apu-how-do-i-use-the-latest-runtime)
-* [My stream/recording doesn't start!](#q-my-streamrecording-doesnt-start)
-* [I only have green blocks in my stream/recording!](#q-i-only-have-green-blocks-in-my-streamrecording)
-* [FFMPEG shows an error that avcodec, avutil and avformat are missing after enabling OpenCL features!](#q-ffmpeg-shows-an-error-that-avcodec-avutil-and-avformat-are-missing-after-enabling-opencl-features)
-* [OpenCL does not work!](#q-opencl-does-not-work)
-* [My stream/recording is pixelated!](#q-my-streamrecording-is-pixelatedblocky)
-* [The quality doesn't match the bitrate set!](#q-the-quality-doesnt-match-the-bitrate-set)
-* [The encoder isn't using my settings!](#q-the-encoder-isnt-using-my-settings)
-* [I can't seek in the recorded file!](#q-i-cant-seek-in-the-recorded-file)
-* [The output doesn't play back properly!](#q-the-output-doesnt-play-back-properly)
-* [The message 'Encoding overloaded!' shows up even though it used to work correctly!](#q-the-message-encoding-overloaded-shows-up-even-though-it-used-to-work-correctly)
-* [Colors in my Stream/Recording are wrong/too dark!](#q-colors-in-my-streamrecording-are-wrongtoo-dark)
 
 ### Q: Why is OBS Studio crashing when i click Stream/Record?
 #### Q: OBS Studio crashes when i click Stream/Record!
@@ -110,9 +110,6 @@ Depending on what codec you chose to encode with there are different reasons for
 
 ### Q: The message 'Encoding overloaded!' shows up even though it used to work correctly!
 The primary reason for this is an unstable overclock which you will have to remove. Other reasons for this are that the system bus is overloaded (too many devices, for example capture cards love doing this), an application is currently using 100% of the GPU leaving no room for other applications or a broken card that you should have sent in for replacement way earlier.
-
-## Other Stuff
-* [Q: How do I perform a full clean uninstall of the AMD Driver?](#q-how-do-i-perform-a-full-clean-uninstall-of-the-amd-driver)
 
 ### Q: How do I perform a full clean uninstall of the AMD Driver?
 1. Download and Install Display Driver Uninstaller from [here](https://www.wagnardsoft.com/forums/viewtopic.php?f=5&t=1158).
