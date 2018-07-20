@@ -112,19 +112,17 @@ The primary reason for this is an unstable overclock which you will have to remo
 * [Q: How do I perform a full clean uninstall of the AMD Driver?](#q-how-do-i-perform-a-full-clean-uninstall-of-the-amd-driver)
 
 ### Q: How do I perform a full clean uninstall of the AMD Driver?
-When everything else fails and you still experience issues with the AMD encoder, a full clean uninstall and reinstall will often help. Here's how to do it:
-
-1. Uninstall the AMD driver normally.
-2. Reboot to Safe Mode.
-3. Navigate to C:\Windows\System32\DriverStore\FileRepository
-4. Search for ativce, amdave or ATIOD.
-5. If you get any results, right click on them and click "Open file location".
-6. Go up one directory, you should now have the directory selected that contains the file.
-7. If the directory starts with "c030", change the Security settings to allow "Everyone" full control.
-8. Delete the directory.
-9. Repeat 3-8 until no more results show up.
-10. Reboot to Normal Mode and hope you didn't mess up.
-11. Install the AMD Driver normally again.
+1. Download and Install Display Driver Uninstaller from [here](https://www.wagnardsoft.com/forums/viewtopic.php?f=5&t=1158).
+2. Download all GPU and Chipset drivers that you will need for your system to work from the manufacturers (AMD, Intel, Nvidia).
+3. Reboot into safe mode, see [here](https://support.microsoft.com/en-us/help/12376/windows-10-start-your-pc-in-safe-mode) for a guide for Windows 10.
+4. Once in safe mode, launch Display Driver Uninstaller.
+5. Run the cleaning for Intel without restarting.
+6. Run the cleaning for Nvidia without restarting.
+7. Run the cleaning for AMD with restarting.
+8. Once back in Windows, first install any chipset drivers, then install the AMD GPU Driver.
+9. Reboot again.
+10. (Optional) Install any Nvidia GPU Driver that is needed.
+11. Test out the AMD Encoder without the Intel GPU Driver installed.
 
 # This didn't help!
 Then continue on with [the Troubleshooting guide](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Troubleshooting-Guide)!
