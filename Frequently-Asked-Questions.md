@@ -61,7 +61,12 @@ The Hardware encoder only supports NV12 at the moment, any other color format wi
 * [The message 'Encoding overloaded!' shows up even though it used to work correctly!](#q-the-message-encoding-overloaded-shows-up-even-though-it-used-to-work-correctly)
 
 ### Q: OBS Studio crashes when i click Stream/Record!
-Crashes usually indicate an unstable system or a Driver in an invalid state and can be fixed by restoring either to their proper state. An unstable system can be caused by Hardware, Overclocking, attached USB Devices or Windows itself while a Driver in an invalid state can be caused by Overclocking, Hardware failure, Windows Update and non-AMD GPU modding tools.
+There are various reasons for crashes, most of them are from the system itself:
+
+- The Intel GPU Driver is known to crash, to solve this you have to [uninstall the Intel GPU Driver completely using Display Driver Uninstaller](#q-how-do-i-perform-a-full-clean-uninstall-of-the-amd-driver).
+- Sometimes AMD optional Drivers introduce crashes, in these cases it is recommended to go back to the latest stable driver and report these crashes to AMD using their Driver tool.
+- Overclocking, hardware or software modding and other unstable configuration changes are also known to cause crashes.
+- It might actually be a bug in the plugin or the software using the plugin.
 
 ### Q: My settings keep getting changed!
 You probably have a preset selected, which will constantly overwrite your settings with the ones from the preset. Some presets allow you to change the Bitrate within certain limits while others are more strict about that.
