@@ -49,7 +49,9 @@ If you use this plugin for anything commercial, [send me a message](mailto://inf
 The plugin is integrated with both Output Modes in OBS Studio, which means that for 'Simple' mode you have to select 'Hardware (AMD)', while in advanced mode you have to select 'H264 Encoder (AMD Advanced Media Framework)' for Streaming. There is also a H265 Encoder if your GPU or APU supports it. Configuring is fairly simple and the H264 Encoder even comes with presets to base your configuration on.
 
 ### Q: There's too many options, what do they all do?
-Good that you asked, since starting with 1.4 you can now hover over the option itself to learn more about it in a tooltip. On versions before 1.4, this [wiki page](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Configuration) might be of help.
+The plugin has help tool-tips for all options for the Encoder, which explain the very basics of what an option does. For a deeper understanding, please consider reading the H264 or H265 specification and the plugins Source Code.
+
+For users that are for some reason stuck on 1.4.x or earlier, you can find information on this [wiki page](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/wiki/Configuration). Please be aware that those plugin versions are not supported.
 
 ### Q: Is it possible to achieve x264 quality with this?
 It is not possible to be exactly identical to x264, but the AMD Encoder usually has similar quality to x264 superfast. Nvidia's H264 encoder is equal or often beats x264 veryfast, and Intels QSV H264 Encoder is also equal to x264 superfast on Haswell, but may have improved since then. As hardware vendors usually keep this feature locked down we are unlikely to see any improvements from strict open source implemented in their hardware.
