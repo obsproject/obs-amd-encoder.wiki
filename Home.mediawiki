@@ -8,7 +8,7 @@ In order to use the Encoder the following must be present and installed:
 * Any supported AMD Graphics Processing Unit or Accelerated Processing Unit.
 * Latest offical [//support.amd.com/en-us/download AMD Driver], including optional drivers (At the time of writing: 18.8.2).
 * Latest version of [//obsproject.com/ Open Broadcaster Software Studio] (not Classic).
-* The [//www.microsoft.com/en-us/download/details.aspx?id=48145 Visual Studio 2015 Redistributables].
+* The [//support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads Microsoft Visual Studio 2017 Redistributables (32 and 64-bit)].
 
 = Help & Guides =
 
