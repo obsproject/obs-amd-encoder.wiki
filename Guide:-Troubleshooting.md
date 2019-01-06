@@ -10,9 +10,9 @@ This plugin will only work together with an AMD GPU and APU and will disable its
 ## 2. Do you have the latest Updates installed?
 A lot of the plugin relies on you keeping everything up-to-date and there is not much support for older Drivers. Therefore you **must** have everything updated to their latest, most recent Version:
 
-* [Visual Studio 2015 Redistributables](https://www.microsoft.com/en-us/download/details.aspx?id=48145)
+* [Visual C++ 2017 Redistributables](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads) (x86 & x64)
 * [AMD Graphics Driver](https://support.amd.com/en-us/download)
-* [Open Broadcaster Software Studio](https://obsproject.com/download#mp)
+* [Open Broadcaster Software Studio](https://obsproject.com/download)
 * [AMD Advanced Media Framework Plugin](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/tags)
 
 It is okay to install Plugin updates over the Open Broadcaster Software Studio installation, this will not cause any known issues.
