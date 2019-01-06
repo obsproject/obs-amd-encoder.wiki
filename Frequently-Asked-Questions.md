@@ -42,8 +42,7 @@ The AMF Encoder Plugin is meant as a replacement for the Media Foundation based 
 With this plugin you will be able to use your AMD GPU or APU to encode Video using H264 or H265, thus reducing your CPU usage drastically while also sacrificing some video quality. It is very flexible in terms of configuration and exposes all options available to developers as user-friendly and documented options to you.
 
 ### Q: Is this free? Can I use this in commercial environments?
-Yes, it is completely free as it is licensed under the [X11/MIT License](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/blob/master/LICENSE). You are free to modify and redistribute the software to others including commercial partners.  
-If you use this plugin for anything commercial, [send me a message](mailto://info@xaymar.com). I really want to see what you're using it for.
+Yes, it is completely free as it is licensed under the [GPLv2](https://github.com/obsproject/obs-amd-encoder/blob/master/LICENSE). You are free to modify and redistribute the software to others including commercial partners. If you're using this plugin, feel free to [send me a message](mailto://info@xaymar.com) about what you're using it for. I'd love to see what you are using this plugin for!
 
 ### Q: I have the plugin, how do I use it now?
 The plugin is integrated with both Output Modes in OBS Studio, which means that for 'Simple' mode you have to select 'Hardware (AMD)', while in advanced mode you have to select 'H264 Encoder (AMD Advanced Media Framework)' for Streaming. There is also a H265 Encoder if your GPU or APU supports it. Configuring is fairly simple and the H264 Encoder even comes with presets to base your configuration on.
