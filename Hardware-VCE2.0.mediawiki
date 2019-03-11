@@ -120,3 +120,5 @@ Back to: [[Hardware-Support|Hardware Support]]
 |2560x1080
 |colspan="6" style="text-align: center;"|N/A
 |}
+
+Back to: [[Hardware-Support|Hardware Support]]
