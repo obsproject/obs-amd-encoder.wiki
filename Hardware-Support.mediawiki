@@ -49,7 +49,7 @@ Expected encoding throughput can be found on [[Hardware-VCE1.0|this page]].
 = Video Coding Engine 2.0 =
 This generation added the ability to encode B-Frames and increased the overall throughput of the encoder, but was otherwise identical to the first generation.
 
-== Devices ===
+== Devices ==
 {|
 |HD 7790||HD 8770||R7 260||R7 260X||R9 290
 |-
@@ -197,7 +197,7 @@ The current and last VCE generation before AMD switched to the VCN naming scheme
 Expected encoding throughput can be found on [[Hardware-VCE4.0|this page]].
 
 = Sources =
-* [https://www.reddit.com/r/Amd/comments/4y10gr/today_we_released_a_new_version_of_the_amd_media/d6kkje0](/u/AMD_Robert talking about limits)
+* [[https://www.reddit.com/r/Amd/comments/4y10gr/today_we_released_a_new_version_of_the_amd_media/d6kkje0|/u/AMD_Robert talking about limits]]
 * Wikipedia: https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units
 * Wikipedia: https://en.wikipedia.org/wiki/Video_Coding_Engine
 * Wikipedia: https://en.wikipedia.org/wiki/Graphics_Core_Next
