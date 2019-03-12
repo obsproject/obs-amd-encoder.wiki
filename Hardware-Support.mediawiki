@@ -198,12 +198,12 @@ Expected encoding throughput can be found on [[Hardware-VCE4.0|this page]].
 
 = Sources =
 * [https://www.reddit.com/r/Amd/comments/4y10gr/today_we_released_a_new_version_of_the_amd_media/d6kkje0 /u/AMD_Robert talking about limits]
-* Wikipedia: https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units
-* Wikipedia: https://en.wikipedia.org/wiki/Video_Coding_Engine
-* Wikipedia: https://en.wikipedia.org/wiki/Graphics_Core_Next
-* Wikipedia: https://en.wikipedia.org/wiki/AMD_Radeon_400_series
-* Wikipedia: https://en.wikipedia.org/wiki/AMD_Radeon_300_series
-* Wikipedia: https://en.wikipedia.org/wiki/AMD_Radeon_200_series
-* Wikipedia: https://en.wikipedia.org/wiki/Radeon_HD_8000_Series
-* Wikipedia: https://en.wikipedia.org/wiki/Radeon_HD_7000_Series
+* [https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units List of AMD Graphics Processing Units (Wikipedia)]
+* [https://en.wikipedia.org/wiki/Video_Coding_Engine Video Coding Engine (Wikipedia)]
+* [https://en.wikipedia.org/wiki/Graphics_Core_Next Graphics Core Next (Wikipedia)]
+* [https://en.wikipedia.org/wiki/AMD_Radeon_400_series AMD Radeon 400 Series (Wikipedia)]
+* [https://en.wikipedia.org/wiki/AMD_Radeon_300_series AMD Radeon 300 Series (Wikipedia)]
+* [https://en.wikipedia.org/wiki/AMD_Radeon_200_series AMD Radeon 200 Series (Wikipedia)]
+* [https://en.wikipedia.org/wiki/Radeon_HD_8000_Series Radeon HD 8000 Series (Wikipedia)]
+* [https://en.wikipedia.org/wiki/Radeon_HD_7000_Series Radeon HD 7000 Series (Wikipedia)]
 * Github Issues
