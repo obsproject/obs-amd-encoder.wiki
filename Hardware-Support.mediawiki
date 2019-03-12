@@ -390,19 +390,15 @@ These values are expected peak throughput framerates with nothing else using the
 |colspan="6" style="text-align: center;"|N/A
 |}
 
-= Other Information =
-If you have a GPU or APU with VCE support and it is not yet listed here or there are no limits for it known, you can [run the test yourself](https://github.com/Xaymar/obs-studio_amf-encoder-plugin/releases/download/1.9.9.6/AMFSpeedTest.zip)! Once you have run the test, create an issue and it will be added to the wiki.
 
-== Sources ==
-- [/u/AMD_Robert talking about limits](https://www.reddit.com/r/Amd/comments/4y10gr/today_we_released_a_new_version_of_the_amd_media/d6kkje0)
-- Wikipedia - https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units
-- Wikipedia - https://en.wikipedia.org/wiki/Video_Coding_Engine
-- Wikipedia - https://en.wikipedia.org/wiki/Graphics_Core_Next
-- Wikipedia - https://en.wikipedia.org/wiki/AMD_Radeon_400_series
-- Wikipedia - https://en.wikipedia.org/wiki/AMD_Radeon_300_series
-- Wikipedia - https://en.wikipedia.org/wiki/AMD_Radeon_200_series
-- Wikipedia - https://en.wikipedia.org/wiki/Radeon_HD_8000_Series
-- Wikipedia - https://en.wikipedia.org/wiki/Radeon_HD_7000_Series
-- Github Issues
-
-__NOTOC__
+= Sources =
+* [/u/AMD_Robert talking about limits](https://www.reddit.com/r/Amd/comments/4y10gr/today_we_released_a_new_version_of_the_amd_media/d6kkje0)
+* Wikipedia - https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units
+* Wikipedia - https://en.wikipedia.org/wiki/Video_Coding_Engine
+* Wikipedia - https://en.wikipedia.org/wiki/Graphics_Core_Next
+* Wikipedia - https://en.wikipedia.org/wiki/AMD_Radeon_400_series
+* Wikipedia - https://en.wikipedia.org/wiki/AMD_Radeon_300_series
+* Wikipedia - https://en.wikipedia.org/wiki/AMD_Radeon_200_series
+* Wikipedia - https://en.wikipedia.org/wiki/Radeon_HD_8000_Series
+* Wikipedia - https://en.wikipedia.org/wiki/Radeon_HD_7000_Series
+* Github Issues
