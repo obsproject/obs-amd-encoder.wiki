@@ -160,7 +160,7 @@ Version 3.4 added support for H265/HEVC encoding at the cost of reduced throughp
 === Performance ===
 Expected encoding throughput can be found on [[Hardware-VCE3.4|this page]].
 
-= [[Hardware VCE4.0|Video Coding Engine 4.0]] =
+= Video Coding Engine 4.0 =
 The current and last VCE generation before AMD switched to the VCN naming scheme, further adding more confusion in the future by starting at 1.0 again.
 
 == Devices ==
