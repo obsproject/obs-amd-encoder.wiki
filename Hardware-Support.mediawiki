@@ -134,8 +134,8 @@ Version 3.4 added support for H265/HEVC encoding at the cost of reduced throughp
 |RX 550||RX 560||RX 570||RX 580
 |}
 
-=== Capabilities ===
-===== AVC/SVC (H264) =====
+== Capabilities ==
+=== AVC/SVC (H264) ===
 * Type: Hardware Accelerated
 * Resolution 64x64 - 4096x2160
 * Interlacing: No
@@ -146,7 +146,7 @@ Version 3.4 added support for H265/HEVC encoding at the cost of reduced throughp
 * Formats: NV12 (Native/Output), YUV420P, YV12, BGRA, RGBA, ARGB
 * Backends: Vulkan, DirectX 11, OpenGL, OpenCL
 
-===== HEVC (H265) =====
+=== HEVC (H265) ===
 * Type: Hardware Accelerated
 * Resolution 192x128 - 4096x2176
 * Interlacing: No
@@ -157,7 +157,7 @@ Version 3.4 added support for H265/HEVC encoding at the cost of reduced throughp
 * Formats: NV12 (Native/Output), YUV420P, YV12, BGRA, RGBA, ARGB
 * Backends: Vulkan, DirectX 11, OpenGL, OpenCL
 
-=== Performance ===
+== [[Hardware-VCE3.4|Performance]] ==
 Expected encoding throughput can be found on [[Hardware-VCE3.4|this page]].
 
 = Video Coding Engine 4.0 =
