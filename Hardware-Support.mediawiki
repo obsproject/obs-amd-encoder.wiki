@@ -197,7 +197,7 @@ The current and last VCE generation before AMD switched to the VCN naming scheme
 Expected encoding throughput can be found on [[Hardware-VCE4.0|this page]].
 
 = Sources =
-* [[https://www.reddit.com/r/Amd/comments/4y10gr/today_we_released_a_new_version_of_the_amd_media/d6kkje0|/u/AMD_Robert talking about limits]]
+* [https://www.reddit.com/r/Amd/comments/4y10gr/today_we_released_a_new_version_of_the_amd_media/d6kkje0 /u/AMD_Robert talking about limits]
 * Wikipedia: https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units
 * Wikipedia: https://en.wikipedia.org/wiki/Video_Coding_Engine
 * Wikipedia: https://en.wikipedia.org/wiki/Graphics_Core_Next
