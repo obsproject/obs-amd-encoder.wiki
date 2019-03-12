@@ -392,13 +392,13 @@ These values are expected peak throughput framerates with nothing else using the
 
 
 = Sources =
-* [/u/AMD_Robert talking about limits](https://www.reddit.com/r/Amd/comments/4y10gr/today_we_released_a_new_version_of_the_amd_media/d6kkje0)
-* Wikipedia - https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units
-* Wikipedia - https://en.wikipedia.org/wiki/Video_Coding_Engine
-* Wikipedia - https://en.wikipedia.org/wiki/Graphics_Core_Next
-* Wikipedia - https://en.wikipedia.org/wiki/AMD_Radeon_400_series
-* Wikipedia - https://en.wikipedia.org/wiki/AMD_Radeon_300_series
-* Wikipedia - https://en.wikipedia.org/wiki/AMD_Radeon_200_series
-* Wikipedia - https://en.wikipedia.org/wiki/Radeon_HD_8000_Series
-* Wikipedia - https://en.wikipedia.org/wiki/Radeon_HD_7000_Series
-* Github Issues
+* /u/AMD_Robert talking about limits: https://www.reddit.com/r/Amd/comments/4y10gr/today_we_released_a_new_version_of_the_amd_media/d6kkje0
+* Wikipedia: https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units
+* Wikipedia: https://en.wikipedia.org/wiki/Video_Coding_Engine
+* Wikipedia: https://en.wikipedia.org/wiki/Graphics_Core_Next
+* Wikipedia: https://en.wikipedia.org/wiki/AMD_Radeon_400_series
+* Wikipedia: https://en.wikipedia.org/wiki/AMD_Radeon_300_series
+* Wikipedia: https://en.wikipedia.org/wiki/AMD_Radeon_200_series
+* Wikipedia: https://en.wikipedia.org/wiki/Radeon_HD_8000_Series
+* Wikipedia: https://en.wikipedia.org/wiki/Radeon_HD_7000_Series
+* Many Github Issues
