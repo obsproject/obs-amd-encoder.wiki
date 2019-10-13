@@ -8,6 +8,7 @@ Ever wondered if the question you bugged someone with has already been answered?
 * [There's too many options, what do they all do?](#q-theres-too-many-options-what-do-they-all-do)
 * [Is it possible to achieve x264 quality with this?](#q-is-it-possible-to-achieve-x264-quality-with-this)
 * [Are other color formats than NV12 supported?](#q-are-other-color-formats-than-nv12-supported)
+* [Why are older Drivers no longer supported?](#Q-why-are-older-drivers-no-longer-supported)
 
 ## Problems & Solutions
 
@@ -57,6 +58,9 @@ It is not possible to be exactly identical to x264, but the AMD Encoder usually 
 
 ### Q: Are other color formats than NV12 supported?
 The Hardware encoder only supports NV12 at the moment, any other color format will have to be converted which usually results in less performance or outright broken experiences.
+
+### Q: Why are older Drivers no longer supported?
+Due to an increase in crash reports usually from users with old or even ancient (>1 year out of date) drivers, the decision was made to no longer load the plugin on those systems. This also reduced the amount of code necessary to maintain as backwards compatability is only necessary for the UI instead of both the UI and the encoder.
 
 ### Q: Why is OBS Studio crashing when i click Stream/Record?
 ##### Q: OBS Studio crashes when i click Stream/Record!
