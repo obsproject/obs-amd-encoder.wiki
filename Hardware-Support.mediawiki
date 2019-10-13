@@ -196,6 +196,26 @@ The current and last VCE generation before AMD switched to the VCN naming scheme
 == [[Hardware-VCE4.0|Performance]] ==
 Expected encoding throughput can be found on [[Hardware-VCE4.0|this page]].
 
+= Video Core Next 1.0 =
+
+
+== Devices ==
+{|
+|RX 5700||RX 5700 XT||RX 5700 XT AE||
+|-
+|Raven Ridge?
+|}
+
+== Capabilities == 
+=== AVC/SVC (H264) ===
+* Unknown
+
+=== HEVC (H265) ===
+* Unknown
+
+== [[Hardware-VCN1.0|Performance]] ==
+Expected encoding throughput can be found on [[Hardware-VCN1.0|this page]].
+
 = Sources =
 * [https://www.reddit.com/r/Amd/comments/4y10gr/today_we_released_a_new_version_of_the_amd_media/d6kkje0 /u/AMD_Robert talking about limits]
 * [https://en.wikipedia.org/wiki/List_of_AMD_graphics_processing_units List of AMD Graphics Processing Units (Wikipedia)]
